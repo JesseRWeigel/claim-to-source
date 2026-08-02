@@ -179,13 +179,38 @@ else
   pass "no absolute home paths in tracked files"
 fi
 # Case-sensitive on purpose: AWS key ids are uppercase by definition, and a
-# case-insensitive sweep matches ordinary base64.
-if git ls-files -z | xargs -0 grep -nIE \
-   'sk-[A-Za-z0-9_-]{20,}|AIza[0-9A-Za-z_-]{35}|gh[pousr]_[A-Za-z0-9]{36,}|AKIA[0-9A-Z]{16}' \
-   2>/dev/null; then
+# case-insensitive sweep matches ordinary base64. The leading (^|[^A-Za-z0-9-]) matters
+# too: a bare sk- matched the middle of the URL slug
+# "lowered-risk-developing-multiple-chronic-conditions" in a real committed page.
+SECRET_RE='(^|[^A-Za-z0-9-])sk-[A-Za-z0-9_-]{20,}|AIza[0-9A-Za-z_-]{35}|gh[pousr]_[A-Za-z0-9]{36,}|AKIA[0-9A-Z]{16}'
+if git ls-files -z | xargs -0 grep -nIE "$SECRET_RE" 2>/dev/null; then
   bad "a tracked file contains a credential-shaped string"
 else
   pass "no credential-shaped strings in tracked files"
+fi
+# The scan needs its own control. A regex that matches nothing reports exactly the same
+# clean result as a repository with no secrets in it. The bait is assembled at runtime from
+# a template so no complete credential pattern is ever written to disk.
+BAIT_DIR=$(mktemp -d)
+python3 - "$BAIT_DIR" <<'PYBAIT'
+import pathlib, sys
+out = pathlib.Path(sys.argv[1])
+parts = {"a": "sk-", "b": "A" * 24, "c": "ghp_", "d": "b" * 36, "e": "AKIA", "f": "Q" * 16}
+(out / "bait.txt").write_text(
+    f"key={parts['a']}{parts['b']}\ntoken={parts['c']}{parts['d']}\naws={parts['e']}{parts['f']}\n"
+)
+(out / "clean.txt").write_text("lowered-risk-developing-multiple-chronic-conditions\n")
+PYBAIT
+# grep -c prints a count even when it exits 1, so `|| echo 0` would append a second
+# number and turn "0" into "0 0", which then fails a numeric comparison for the wrong
+# reason. That happened here.
+hits=$(grep -cIE "$SECRET_RE" "$BAIT_DIR/bait.txt" 2>/dev/null)
+misfires=$(grep -cIE "$SECRET_RE" "$BAIT_DIR/clean.txt" 2>/dev/null)
+rm -rf "$BAIT_DIR"
+if [ "$hits" -ge 3 ] && [ "$misfires" = 0 ]; then
+  pass "the credential scan catches all three bait patterns and does not fire on a URL slug"
+else
+  bad "the credential scan matched $hits/3 bait lines and misfired $misfires times, so a clean result from it means nothing"
 fi
 big=$(git ls-files | xargs -r du -k 2>/dev/null | awk '$1 > 1024 {print $2}')
 if [ -z "$big" ]; then pass "no tracked file over 1 MB"; else bad "large tracked files: $big"; fi

@@ -296,11 +296,11 @@ scripts/
 ```
 $ bash scripts/verify.sh
 1. unit tests, hermetic
-Ran 98 tests in 0.285s
+Ran 104 tests in 0.362s
 
 OK
   ok    unit tests
-  ok    98 tests ran, which is the number this script expects
+  ok    104 tests ran, which is the number this script expects
 
 2. end to end exit codes, replayed from the committed Europe PMC cache
   ok    a mouse study reported as a human result (exit 1)
@@ -312,6 +312,10 @@ OK
   ok    four claims that cannot be checked are exit 2, not exit 1 (exit 2)
   ok    the faithful control article passes (exit 0)
   ok    a missing article file is a tool error (exit 3)
+
+2b. a real published article, offline, from the committed snapshot
+  ok    the NIH release is exit 2 (nothing unsupported, most claims uncited) (exit 2)
+  ok    no false DIRECTION_CONTRADICTED on the real article
 
 3. the corpus is not one-sided
   {'SUPPORTED': 5, 'NOT SUPPORTED': 11, 'NOT CHECKED': 4}
@@ -338,6 +342,7 @@ docs/index.html and the README corpus block match a fresh run
   ok    no tracked file carries a NUL or other control byte, so the text scans below can read every one
   ok    no absolute home paths in tracked files
   ok    no credential-shaped strings in tracked files
+  ok    the credential scan catches all three bait patterns and does not fire on a URL slug
   ok    no tracked file over 1 MB
 
 8. the page in a real browser
@@ -391,9 +396,11 @@ BROWSER PASS
   PASS  the sabotage was caught
 --- attack: Verdict gets a truth value again
   PASS  the sabotage was caught
+--- attack: the contradiction detector stops requiring topical overlap
+  PASS  the sabotage was caught
 --- attack: the page stops regenerating from a real run
   PASS  the sabotage was caught
-7 attacks, 0 problem(s)
+8 attacks, 0 problem(s)
   ok    every sabotage changed real output and every one was caught
 
 VERIFY OK
