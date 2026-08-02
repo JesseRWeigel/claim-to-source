@@ -295,6 +295,24 @@ and when the source states the baseline the useful number is exactly computable.
 {table}
 <p class="meta">from the source: &ldquo;{e(example_quote)}&rdquo;</p>
 
+<h2>What happened on a real article</h2>
+<p>Written fixtures only test what their author already thought of, so the tool was pointed
+at six live NIH news releases. One of them is kept in the repository because of what it
+found.</p>
+<p><strong>A false accusation, at confidence 0.80.</strong> The release reports the
+lifestyle arm of a diabetes-prevention follow-up accurately. The abstract of that paper
+also contains the sentence &ldquo;There was no difference between participants in the
+metformin and placebo groups&rdquo;, about an arm the release makes no claim about. The
+contradiction check fired on any null sentence anywhere in an abstract, and so told a
+reader that an accurate press release contradicted its own source. It now requires the null
+sentence to share a distinctive term with the claim, and a regression test holds that in
+place alongside a control proving the check still fires on a claim that really is about
+the metformin arm.</p>
+<p><strong>Eight of ten claims came back NOT CHECKED, and that is the honest answer.</strong>
+A press release puts its reference in a line at the foot of the page, not beside each
+sentence, and the proximity rule will not reach that far. A tool willing to guess would
+have attributed ten claims to one paper and judged every one of them.</p>
+
 <h2>Every claim, every verdict</h2>
 {"".join(articles)}
 

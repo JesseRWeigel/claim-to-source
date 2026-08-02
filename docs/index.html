@@ -128,6 +128,24 @@ and when the source states the baseline the useful number is exactly computable.
 <div class="numbers"><table><tbody><tr><th>what the article says</th><td>50% lower risk</td></tr><tr><th>baseline in the source</th><td>2.19% per year (1 in 46)</td></tr><tr><th>what the article&#x27;s number implies</th><td>1.095% per year</td></tr><tr><th>change implied, in points</th><td>1.095</td></tr><tr><th>people affected per 10,000</th><td>110</td></tr><tr><th>one event per</th><td>91 people</td></tr><tr><th>what the study itself found</th><td>2.19% to 1.65% per year, a difference of 0.54 points</td></tr></tbody></table></div>
 <p class="meta">from the source: &ldquo;The intervention was stopped early after a median follow-up of 3.26 years owing to a significantly lower rate of the primary composite outcome in the intensive-treatment group than in the standard-treatment group (1.65% per year vs. 2.19% per year; hazard ratio with intensive treatment, 0.75; 95% confidence interval [CI], 0.64 to 0.89; P&lt;0.001).&rdquo;</p>
 
+<h2>What happened on a real article</h2>
+<p>Written fixtures only test what their author already thought of, so the tool was pointed
+at six live NIH news releases. One of them is kept in the repository because of what it
+found.</p>
+<p><strong>A false accusation, at confidence 0.80.</strong> The release reports the
+lifestyle arm of a diabetes-prevention follow-up accurately. The abstract of that paper
+also contains the sentence &ldquo;There was no difference between participants in the
+metformin and placebo groups&rdquo;, about an arm the release makes no claim about. The
+contradiction check fired on any null sentence anywhere in an abstract, and so told a
+reader that an accurate press release contradicted its own source. It now requires the null
+sentence to share a distinctive term with the claim, and a regression test holds that in
+place alongside a control proving the check still fires on a claim that really is about
+the metformin arm.</p>
+<p><strong>Eight of ten claims came back NOT CHECKED, and that is the honest answer.</strong>
+A press release puts its reference in a line at the foot of the page, not beside each
+sentence, and the proximity rule will not reach that far. A tool willing to guess would
+have attributed ten claims to one paper and judged every one of them.</p>
+
 <h2>Every claim, every verdict</h2>
 <div class="article"><h3>causal-from-cohort.html</h3><p class="counts">3 claims &middot; 1 supported &middot; 2 not supported &middot; 0 not checked &middot; 0 omission(s) &middot; exit 1</p><div class="claim bad">
 <p><span class="tag bad">x NOT SUPPORTED</span> <span class="mono">CAUSAL_FROM_OBSERVATIONAL</span> <span class="meta">confidence 0.75</span></p>
