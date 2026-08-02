@@ -1,0 +1,7 @@
+{
+ "attempt": 2,
+ "done_reason": "stop",
+ "label": "SUPPORTED",
+ "model": "gemma4:26b-a4b-it-q4_K_M",
+ "quote": "Inverse associations were observed for deaths due to heart disease, respiratory disease, stroke, injuries and accidents, diabetes, and infections, but not for deaths due to cancer."
+}
