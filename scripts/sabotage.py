@@ -115,6 +115,18 @@ ATTACKS = [
         ],
     },
     {
+        "name": "the contradiction detector stops requiring topical overlap",
+        "file": "claim_to_source/detect.py",
+        "old": "    if not best_shared:\n        return None",
+        "new": "    if not best_shared:\n        best_quote = profile.null_quotes[0]",
+        "probe": CLI + ["fixtures/real/nih-prediabetes-multimorbidity.html"],
+        "expect": "a faithful NIH press release is accused of contradicting its own source",
+        "must_appear": "DIRECTION_CONTRADICTED",
+        "checks": [
+            [sys.executable, "-m", "unittest", "tests.test_real_article", "-q"],
+        ],
+    },
+    {
         "name": "the page stops regenerating from a real run",
         "file": "scripts/build_page.py",
         "old": '    parts.append(f\'<p>{e(v["explanation"])}</p>\')',

@@ -74,6 +74,20 @@ _METHOD_ONLY_RE = re.compile(
     re.I,
 )
 
+# Press-release boilerplate. Not exhaustive, and deliberately narrow: an over-eager filter
+# would silently drop real claims, which is worse than reporting an institutional blurb.
+# Found by running the tool against real NIH news releases, where "About the National
+# Institute on Aging (NIA): NIA seeks to understand the nature of aging..." was extracted
+# and judged as a health claim.
+_BOILERPLATE_RE = re.compile(
+    r"^About (?:the )?[A-Z][^:]{0,80}:"
+    r"|^For more information"
+    r"|is the nation's medical research agency"
+    r"|Turning Discovery Into Health"
+    r"|^NIH\.\.\.",
+    re.I,
+)
+
 SKIP_TAGS = {"figcaption"}
 
 # Two narrow inheritance rules, both of which can attribute a claim to a source, so both
@@ -136,6 +150,8 @@ def looks_like_claim(sentence: str) -> bool:
     if len(sentence.split()) < 4:
         return False
     if _METHOD_ONLY_RE.search(sentence):
+        return False
+    if _BOILERPLATE_RE.search(sentence):
         return False
     if not _HEALTH_RE.search(sentence):
         return False

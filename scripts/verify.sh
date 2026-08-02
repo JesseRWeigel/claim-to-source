@@ -25,7 +25,7 @@ expect_exit() {
 echo "1. unit tests, hermetic"
 # The count is asserted so a test file that stops being collected is visible rather than
 # quietly halving the suite.
-EXPECTED_TESTS=98
+EXPECTED_TESTS=104
 out=$(python3 -m unittest discover -s tests -t . -q 2>&1)
 code=$?
 ran=$(printf '%s\n' "$out" | sed -n 's/^Ran \([0-9]*\) tests.*/\1/p')
@@ -50,6 +50,18 @@ expect_exit 2 "four claims that cannot be checked are exit 2, not exit 1" \
                                                            "${CLI[@]}" fixtures/articles/unchecked.html
 expect_exit 0 "the faithful control article passes"        "${CLI[@]}" fixtures/articles/well-sourced.html
 expect_exit 3 "a missing article file is a tool error"     "${CLI[@]}" fixtures/articles/nope.html
+
+echo
+echo "2b. a real published article, offline, from the committed snapshot"
+# fixtures/real/ holds one NIH news release. It found a false positive that none of the
+# written fixtures did, so it is checked on every run rather than kept as an anecdote.
+expect_exit 2 "the NIH release is exit 2 (nothing unsupported, most claims uncited)" \
+  "${CLI[@]}" fixtures/real/nih-prediabetes-multimorbidity.html
+if "${CLI[@]}" fixtures/real/nih-prediabetes-multimorbidity.html 2>&1 | grep -q "DIRECTION_CONTRADICTED"; then
+  bad "the tool accuses a faithful press release of contradicting its own source"
+else
+  pass "no false DIRECTION_CONTRADICTED on the real article"
+fi
 
 echo
 echo "3. the corpus is not one-sided"

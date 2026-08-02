@@ -16,6 +16,7 @@ import re
 from typing import List, Optional
 
 from .claims import Claim
+from .entail import anchor_terms, content_terms
 from .evidence import SourceProfile
 from .numbers import (
     compare_magnitude,
@@ -164,12 +165,29 @@ def detect_causal_overreach(
 def detect_contradiction(
     claim: Claim, context: str, profile: SourceProfile
 ) -> Optional[Finding]:
-    """The source found nothing, the article says it found something."""
-    if not profile.null_result or not profile.null_quote:
+    """The source found nothing, the article says it found something.
+
+    The null sentence has to be about the same thing as the claim. Measured on a real NIH
+    press release: the DPPOS abstract says "There was no difference between participants in
+    the metformin and placebo groups", and the release's claim was about the lifestyle arm.
+    Firing on any null sentence anywhere in the abstract accused a faithful press release of
+    contradicting its own source. So the null sentence must share a distinctive term with
+    the claim, and among several null sentences the best-overlapping one is used.
+    """
+    if not profile.null_result or not profile.null_quotes:
         return None
     if claim.negated or claim.associational:
         return None
     if not claim.causal:
+        return None
+
+    claim_anchors = anchor_terms(claim.text)
+    best_quote, best_shared = "", set()
+    for sent in profile.null_quotes:
+        shared = claim_anchors & content_terms(sent)
+        if len(shared) > len(best_shared):
+            best_quote, best_shared = sent, shared
+    if not best_shared:
         return None
     rel = find_relative_claim(claim.text)
     direction = "an effect" if rel is None else f"an effect of {rel.as_percent()}"
@@ -180,9 +198,9 @@ def detect_contradiction(
             f"the article asserts {direction}; the cited study reports that it did not "
             f"find one"
         ),
-        source_quote=profile.null_quote,
+        source_quote=best_quote,
         article_quote=claim.text,
-        numbers={},
+        numbers={"shared_terms": sorted(best_shared)},
     )
 
 

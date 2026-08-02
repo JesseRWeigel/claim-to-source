@@ -125,6 +125,41 @@ TOTAL                        20 claims   5 supported  11 not supported   4 not c
 
 <!-- corpus:end -->
 
+## What a real article looks like
+
+The eight fixture articles are written, and a written fixture only ever tests what its
+author already thought of. So the tool was pointed at six live NIH news releases, which are
+US government works in the public domain. One of them is committed at
+`fixtures/real/nih-prediabetes-multimorbidity.html` because of what it found.
+
+```
+$ python3 -m claim_to_source fixtures/real/nih-prediabetes-multimorbidity.html
+10 claims: 2 supported, 0 not supported, 8 not checked, 0 omission(s) noted
+```
+
+Two things came out of that run, and neither would have come out of the written corpus.
+
+**A false accusation, at confidence 0.80.** The release faithfully reports the lifestyle
+arm of the DPPOS follow-up. The abstract of that paper also contains the sentence "There
+was no difference between participants in the metformin and placebo groups", about an arm
+the release makes no claim about. `detect_contradiction` fired on any null sentence
+anywhere in an abstract, so it told a reader that an accurate press release contradicted
+its own source. The detector now requires the null sentence to share a distinctive term
+with the claim, and `tests/test_real_article.py` holds that fix in place with a control
+that proves the detector still fires on a claim that really is about the metformin arm.
+
+**Eight of ten claims came back NOT CHECKED, and that is the honest answer.** A press
+release puts its reference in a line at the foot of the page, not beside each sentence, and
+the proximity rule will not reach that far. A tool willing to guess would have attributed
+ten claims to one paper and judged them all. The distinction this project is built around
+is what stops that: eight sentences the tool could not check are reported as eight
+sentences the tool could not check.
+
+The run also extracted institutional boilerplate ("About the National Institute on Aging
+(NIA): NIA seeks to understand the nature of aging...") as a health claim. There is now a
+narrow boilerplate filter, tested alongside a control that a real sentence starting with
+"About half of participants" is still extracted.
+
 ## Using it
 
 ```bash
@@ -223,7 +258,7 @@ skip sections quietly.
   hazard ratios; the bug was in the checker, whose naive `<[^>]+>` had swallowed the text
   between a bare `P<0.001` and the next real tag. The tool was right. That is what an
   independent check is for.
-* `scripts/sabotage.sh` breaks the implementation in specific ways, on a throwaway copy,
+* `scripts/sabotage.py` breaks the implementation in specific ways, on a throwaway copy,
   and requires the suite to notice each one. It prints the changed output first, so a
   sabotage that turned out to be a no-op cannot be mistaken for a gap in the checks.
 * A live Europe PMC lookup and a live Ollama call, both of which must run. If either is
@@ -247,10 +282,11 @@ claim_to_source/
 scripts/
   verify.sh              the verify command
   independent_check.py   a recount that shares no code with the above
-  sabotage.sh            proves the checks have teeth
+  sabotage.py            proves the checks have teeth
   build_page.py          regenerates docs/index.html and this README's corpus block
   check_page.mjs         loads the page in a real browser
   record_model_answers.py
+  splice_status.py       pastes a real verify run into the README
 ```
 
 ## Status

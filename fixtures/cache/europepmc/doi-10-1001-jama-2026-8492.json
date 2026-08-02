@@ -1,0 +1,4342 @@
+{
+ "query": "DOI:\"10.1001/jama.2026.8492\"",
+ "result": {
+  "abstractText": "<h4>Importance</h4>Studying how to prevent or delay not just 1 disease but multiple chronic conditions is of great importance for public health; however, few interventions have demonstrated success during long-term follow-up.<h4>Objective</h4>To examine the association of lifestyle or metformin compared with placebo on long-term multimorbidity in adults with prediabetes.<h4>Design, setting, and participants</h4>Observational follow-up cohort study of a randomized clinical trial conducted at 27 sites in the United States from June 1, 1996, to December 31, 2021. From June 1, 1996, through May 28, 1999, 3234 adults at high risk of diabetes enrolled in the 3-year Diabetes Prevention Program (DPP). They were subsequently enrolled in the DPP Outcomes Study (DPPOS). Of this cohort, Centers for Medicare & Medicaid Services (CMS) morbidity data were available through 2021 for 1173 participants who provided consent. Data were analyzed from June 5, 2024, to November 7, 2025.<h4>Exposures</h4>Participants in DPP were randomly assigned to intensive lifestyle intervention, metformin, or placebo. During DPPOS, medications were unmasked with discontinuation of placebo; metformin was continued. Group booster classes were offered to the lifestyle group semiannually and all participants were offered lifestyle classes quarterly until 2014.<h4>Main outcomes and measures</h4>The primary outcome was multimorbidity (presence of ≥2 of 15 prevalent conditions, defined in CMS' Chronic Condition Data Warehouse and adapted for Medicare Advantage encounters). Cox proportional hazard models were applied to estimate associations between randomized treatment groups and time to development of outcomes.<h4>Results</h4>Of the 1173 participants (median age, 74 years [IQR, 70-80]; 795 [68%] were female), 997 (85%) experienced greater than or equal to 2 conditions (median, 5 [IQR, 3-7]) by the end of follow-up (316 of 385 [82%], 327 of 385 [85%], and 350 of 403 [87%], respectively, among lifestyle, metformin, and placebo groups). The risk of multimorbidity was lower among lifestyle compared with placebo participants (hazard ratio [HR], 0.79; 95% CI, 0.68-0.93) after adjustment for relevant covariates. There was no difference between participants in the metformin and placebo groups (HR, 0.91; 95% CI, 0.78-1.07). These relationships persisted when diabetes was excluded from the multimorbidity definition. When restricted to dyads of the costliest conditions, the association with lifestyle vs placebo yielded an HR of 0.57 (95% CI, 0.38-0.85).<h4>Conclusions and relevance</h4>Among adults with prediabetes at baseline, lifestyle intervention, but not metformin, was associated with a lower burden of multimorbidity. Lifestyle programs may persistently lower the development of chronic conditions.<h4>Trial registration</h4>ClinicalTrials.gov Identifier: DPP, NCT00004992; DPPOS, NCT00038727.",
+  "affiliation": "Division of Geriatrics and Clinical Gerontology, National Institute on Aging, Bethesda, Maryland.",
+  "authMan": "N",
+  "authorList": {
+   "author": [
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Division of Geriatrics and Clinical Gerontology, National Institute on Aging, Bethesda, Maryland."
+       }
+      ]
+     },
+     "firstName": "Marcel E",
+     "fullName": "Salive ME",
+     "initials": "ME",
+     "lastName": "Salive"
+    },
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Biostatistics Center, Milken Institute School of Public Health, George Washington University, Bethesda, Maryland."
+       }
+      ]
+     },
+     "firstName": "Ashley H",
+     "fullName": "Tjaden AH",
+     "initials": "AH",
+     "lastName": "Tjaden"
+    },
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Biostatistics Center, Milken Institute School of Public Health, George Washington University, Bethesda, Maryland."
+       }
+      ]
+     },
+     "firstName": "Jesse R",
+     "fullName": "Ames JR",
+     "initials": "JR",
+     "lastName": "Ames"
+    },
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Division of Endocrinology, Albert Einstein College of Medicine, Bronx, New York."
+       },
+       {
+        "affiliation": "Fleischer Institute for Diabetes and Metabolism, Albert Einstein College of Medicine, Bronx, New York."
+       }
+      ]
+     },
+     "firstName": "Jill P",
+     "fullName": "Crandall JP",
+     "initials": "JP",
+     "lastName": "Crandall"
+    },
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Lifecourse Epidemiology of Adiposity and Diabetes (LEAD) Center, Colorado School of Public Health, University of Colorado Anschutz Medical Campus, Aurora."
+       }
+      ]
+     },
+     "firstName": "Dana",
+     "fullName": "Dabelea D",
+     "initials": "D",
+     "lastName": "Dabelea"
+    },
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Department of Medicine, University of Texas Health Center San Antonio, San Antonio."
+       }
+      ]
+     },
+     "firstName": "Helen P",
+     "fullName": "Hazuda HP",
+     "initials": "HP",
+     "lastName": "Hazuda"
+    },
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Division of Cancer Prevention, National Cancer Institute, Rockville, Maryland."
+       }
+      ]
+     },
+     "firstName": "Brandy M",
+     "fullName": "Heckman-Stoddard BM",
+     "initials": "BM",
+     "lastName": "Heckman-Stoddard"
+    },
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Division of Health Policy and Management, School of Public Health, University of Minnesota, Minneapolis."
+       }
+      ]
+     },
+     "firstName": "Peter J",
+     "fullName": "Huckfeldt PJ",
+     "initials": "PJ",
+     "lastName": "Huckfeldt"
+    },
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Division of Metabolism, Endocrinology, and Diabetes, Department of Internal Medicine, University of Michigan, Ann Arbor."
+       }
+      ]
+     },
+     "firstName": "Shihchen",
+     "fullName": "Kuo S",
+     "initials": "S",
+     "lastName": "Kuo"
+    },
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Department of Epidemiology, University of Pittsburgh School of Medicine, Pittsburgh, Pennsylvania."
+       }
+      ]
+     },
+     "firstName": "Elsa S",
+     "fullName": "Strotmeyer ES",
+     "initials": "ES",
+     "lastName": "Strotmeyer"
+    },
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Biostatistics Center and Department of Biostatistics and Bioinformatics, Milken Institute School of Public Health, George Washington University, Bethesda, Maryland."
+       }
+      ]
+     },
+     "firstName": "Marinella",
+     "fullName": "Temprosa M",
+     "initials": "M",
+     "lastName": "Temprosa"
+    },
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Department of Psychiatry, University of Pittsburgh School of Medicine, Pittsburgh, Pennsylvania."
+       }
+      ]
+     },
+     "firstName": "Elizabeth M",
+     "fullName": "Venditti EM",
+     "initials": "EM",
+     "lastName": "Venditti"
+    },
+    {
+     "collectiveName": "DPP Research Group"
+    }
+   ]
+  },
+  "authorString": "Salive ME, Tjaden AH, Ames JR, Crandall JP, Dabelea D, Hazuda HP, Heckman-Stoddard BM, Huckfeldt PJ, Kuo S, Strotmeyer ES, Temprosa M, Venditti EM, DPP Research Group.",
+  "citedByCount": 0,
+  "dataLinksTagsList": {
+   "dataLinkstag": [
+    "supporting_data"
+   ]
+  },
+  "dateOfCreation": "2026-06-15",
+  "dateOfRevision": "2026-07-26",
+  "doi": "10.1001/jama.2026.8492",
+  "electronicPublicationDate": "2026-06-15",
+  "epmcAuthMan": "N",
+  "firstIndexDate": "2026-06-16",
+  "firstPublicationDate": "2026-06-15",
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Subscription required",
+     "availabilityCode": "S",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.1001/jama.2026.8492"
+    }
+   ]
+  },
+  "grantsList": {
+   "grant": [
+    {
+     "acronym": "DK",
+     "agency": "NIDDK NIH HHS",
+     "grantId": "U01 DK048411",
+     "orderIn": 0
+    },
+    {
+     "acronym": "DK",
+     "agency": "NIDDK NIH HHS",
+     "grantId": "U01 DK048412",
+     "orderIn": 0
+    },
+    {
+     "acronym": "DK",
+     "agency": "NIDDK NIH HHS",
+     "grantId": "U01 DK048468",
+     "orderIn": 0
+    },
+    {
+     "acronym": "DK",
+     "agency": "NIDDK NIH HHS",
+     "grantId": "U01 DK048349",
+     "orderIn": 0
+    },
+    {
+     "acronym": "DK",
+     "agency": "NIDDK NIH HHS",
+     "grantId": "U01 DK048387",
+     "orderIn": 0
+    },
+    {
+     "acronym": "DK",
+     "agency": "NIDDK NIH HHS",
+     "grantId": "U01 DK048339",
+     "orderIn": 0
+    },
+    {
+     "acronym": "DK",
+     "agency": "NIDDK NIH HHS",
+     "grantId": "U01 DK048397",
+     "orderIn": 0
+    },
+    {
+     "acronym": "DK",
+     "agency": "NIDDK NIH HHS",
+     "grantId": "U01 DK048443",
+     "orderIn": 0
+    },
+    {
+     "acronym": "DK",
+     "agency": "NIDDK NIH HHS",
+     "grantId": "U01 DK048514",
+     "orderIn": 0
+    },
+    {
+     "acronym": "DK",
+     "agency": "NIDDK NIH HHS",
+     "grantId": "U01 DK048404",
+     "orderIn": 0
+    },
+    {
+     "acronym": "DK",
+     "agency": "NIDDK NIH HHS",
+     "grantId": "U01 DK048407",
+     "orderIn": 0
+    },
+    {
+     "acronym": "DK",
+     "agency": "NIDDK NIH HHS",
+     "grantId": "U01 DK048375",
+     "orderIn": 0
+    },
+    {
+     "acronym": "DK",
+     "agency": "NIDDK NIH HHS",
+     "grantId": "U01 DK048377",
+     "orderIn": 0
+    },
+    {
+     "acronym": "DK",
+     "agency": "NIDDK NIH HHS",
+     "grantId": "U01 DK048380",
+     "orderIn": 0
+    },
+    {
+     "acronym": "DK",
+     "agency": "NIDDK NIH HHS",
+     "grantId": "U01 DK048400",
+     "orderIn": 0
+    },
+    {
+     "acronym": "DK",
+     "agency": "NIDDK NIH HHS",
+     "grantId": "U01 DK048437",
+     "orderIn": 0
+    },
+    {
+     "acronym": "DK",
+     "agency": "NIDDK NIH HHS",
+     "grantId": "U01 DK048485",
+     "orderIn": 0
+    },
+    {
+     "acronym": "AG",
+     "agency": "NIA NIH HHS",
+     "grantId": "U19 AG078558",
+     "orderIn": 0
+    },
+    {
+     "acronym": "DK",
+     "agency": "NIDDK NIH HHS",
+     "grantId": "U01 DK048381",
+     "orderIn": 0
+    },
+    {
+     "acronym": "DK",
+     "agency": "NIDDK NIH HHS",
+     "grantId": "U01 DK048406",
+     "orderIn": 0
+    },
+    {
+     "acronym": "DK",
+     "agency": "NIDDK NIH HHS",
+     "grantId": "U01 DK048413",
+     "orderIn": 0
+    },
+    {
+     "acronym": "DK",
+     "agency": "NIDDK NIH HHS",
+     "grantId": "U01 DK048434",
+     "orderIn": 0
+    },
+    {
+     "acronym": "DK",
+     "agency": "NIDDK NIH HHS",
+     "grantId": "U01 DK048489",
+     "orderIn": 0
+    }
+   ]
+  },
+  "hasBook": "N",
+  "hasData": "Y",
+  "hasDbCrossReferences": "N",
+  "hasEvaluations": "N",
+  "hasLabsLinks": "N",
+  "hasPDF": "N",
+  "hasReferences": "Y",
+  "hasSuppl": "N",
+  "hasTMAccessionNumbers": "Y",
+  "hasTextMinedTerms": "Y",
+  "id": "42295772",
+  "inEPMC": "N",
+  "inPMC": "N",
+  "investigatorList": {
+   "investigator": [
+    {
+     "firstName": "George A",
+     "fullName": "Bray GA",
+     "initials": "GA",
+     "lastName": "Bray"
+    },
+    {
+     "firstName": "Kishore M",
+     "fullName": "Gadde KM",
+     "initials": "KM",
+     "lastName": "Gadde"
+    },
+    {
+     "firstName": "Iris W",
+     "fullName": "Culbert IW",
+     "initials": "IW",
+     "lastName": "Culbert"
+    },
+    {
+     "firstName": "Jennifer",
+     "fullName": "Arceneaux J",
+     "initials": "J",
+     "lastName": "Arceneaux"
+    },
+    {
+     "firstName": "Annie",
+     "fullName": "Chatellier A",
+     "initials": "A",
+     "lastName": "Chatellier"
+    },
+    {
+     "firstName": "Amber",
+     "fullName": "Dragg A",
+     "initials": "A",
+     "lastName": "Dragg"
+    },
+    {
+     "firstName": "Catherine M",
+     "fullName": "Champagne CM",
+     "initials": "CM",
+     "lastName": "Champagne"
+    },
+    {
+     "firstName": "Crystal",
+     "fullName": "Duncan C",
+     "initials": "C",
+     "lastName": "Duncan"
+    },
+    {
+     "firstName": "Barbara",
+     "fullName": "Eberhardt B",
+     "initials": "B",
+     "lastName": "Eberhardt"
+    },
+    {
+     "firstName": "Frank",
+     "fullName": "Greenway F",
+     "initials": "F",
+     "lastName": "Greenway"
+    },
+    {
+     "firstName": "Fonda G",
+     "fullName": "Guillory FG",
+     "initials": "FG",
+     "lastName": "Guillory"
+    },
+    {
+     "firstName": "April A",
+     "fullName": "Herbert AA",
+     "initials": "AA",
+     "lastName": "Herbert"
+    },
+    {
+     "firstName": "Michael L",
+     "fullName": "Jeffirs ML",
+     "initials": "ML",
+     "lastName": "Jeffirs"
+    },
+    {
+     "firstName": "Betty M",
+     "fullName": "Kennedy BM",
+     "initials": "BM",
+     "lastName": "Kennedy"
+    },
+    {
+     "firstName": "Erma",
+     "fullName": "Levy E",
+     "initials": "E",
+     "lastName": "Levy"
+    },
+    {
+     "firstName": "Monica",
+     "fullName": "Lockett M",
+     "initials": "M",
+     "lastName": "Lockett"
+    },
+    {
+     "firstName": "Jennifer C",
+     "fullName": "Lovejoy JC",
+     "initials": "JC",
+     "lastName": "Lovejoy"
+    },
+    {
+     "firstName": "Laura H",
+     "fullName": "Morris LH",
+     "initials": "LH",
+     "lastName": "Morris"
+    },
+    {
+     "firstName": "Lee E",
+     "fullName": "Melancon LE",
+     "initials": "LE",
+     "lastName": "Melancon"
+    },
+    {
+     "firstName": "Donna H",
+     "fullName": "Ryan DH",
+     "initials": "DH",
+     "lastName": "Ryan"
+    },
+    {
+     "firstName": "Deborah A",
+     "fullName": "Sanford DA",
+     "initials": "DA",
+     "lastName": "Sanford"
+    },
+    {
+     "firstName": "Kenneth G",
+     "fullName": "Smith KG",
+     "initials": "KG",
+     "lastName": "Smith"
+    },
+    {
+     "firstName": "Lisa L",
+     "fullName": "Smith LL",
+     "initials": "LL",
+     "lastName": "Smith"
+    },
+    {
+     "firstName": "Julia A",
+     "fullName": "St Amant JA",
+     "initials": "JA",
+     "lastName": "St Amant"
+    },
+    {
+     "firstName": "Richard T",
+     "fullName": "Tulley RT",
+     "initials": "RT",
+     "lastName": "Tulley"
+    },
+    {
+     "firstName": "Paula C",
+     "fullName": "Vicknair PC",
+     "initials": "PC",
+     "lastName": "Vicknair"
+    },
+    {
+     "firstName": "Donald",
+     "fullName": "Williamson D",
+     "initials": "D",
+     "lastName": "Williamson"
+    },
+    {
+     "firstName": "Jeffery J",
+     "fullName": "Zachwieja JJ",
+     "initials": "JJ",
+     "lastName": "Zachwieja"
+    },
+    {
+     "firstName": "Kenneth S",
+     "fullName": "Polonsky KS",
+     "initials": "KS",
+     "lastName": "Polonsky"
+    },
+    {
+     "firstName": "Janet",
+     "fullName": "Tobian J",
+     "initials": "J",
+     "lastName": "Tobian"
+    },
+    {
+     "firstName": "David A",
+     "fullName": "Ehrmann DA",
+     "initials": "DA",
+     "lastName": "Ehrmann"
+    },
+    {
+     "firstName": "Margaret J",
+     "fullName": "Matulik MJ",
+     "initials": "MJ",
+     "lastName": "Matulik"
+    },
+    {
+     "firstName": "Karla A",
+     "fullName": "Temple KA",
+     "initials": "KA",
+     "lastName": "Temple"
+    },
+    {
+     "firstName": "Bart",
+     "fullName": "Clark B",
+     "initials": "B",
+     "lastName": "Clark"
+    },
+    {
+     "firstName": "Kirsten",
+     "fullName": "Czech K",
+     "initials": "K",
+     "lastName": "Czech"
+    },
+    {
+     "firstName": "Catherine",
+     "fullName": "DeSandre C",
+     "initials": "C",
+     "lastName": "DeSandre"
+    },
+    {
+     "firstName": "Brittnie",
+     "fullName": "Dotson B",
+     "initials": "B",
+     "lastName": "Dotson"
+    },
+    {
+     "firstName": "Ruthanne",
+     "fullName": "Hilbrich R",
+     "initials": "R",
+     "lastName": "Hilbrich"
+    },
+    {
+     "firstName": "Wylie",
+     "fullName": "McNabb W",
+     "initials": "W",
+     "lastName": "McNabb"
+    },
+    {
+     "firstName": "Ann R",
+     "fullName": "Semenske AR",
+     "initials": "AR",
+     "lastName": "Semenske"
+    },
+    {
+     "firstName": "Celeste C",
+     "fullName": "Thomas CC",
+     "initials": "CC",
+     "lastName": "Thomas"
+    },
+    {
+     "firstName": "Jose F",
+     "fullName": "Caro JF",
+     "initials": "JF",
+     "lastName": "Caro"
+    },
+    {
+     "firstName": "Kevin",
+     "fullName": "Furlong K",
+     "initials": "K",
+     "lastName": "Furlong"
+    },
+    {
+     "firstName": "Barry J",
+     "fullName": "Goldstein BJ",
+     "initials": "BJ",
+     "lastName": "Goldstein"
+    },
+    {
+     "firstName": "Pamela G",
+     "fullName": "Watson PG",
+     "initials": "PG",
+     "lastName": "Watson"
+    },
+    {
+     "firstName": "Kellie A",
+     "fullName": "Smith KA",
+     "initials": "KA",
+     "lastName": "Smith"
+    },
+    {
+     "firstName": "Jewel",
+     "fullName": "Mendoza J",
+     "initials": "J",
+     "lastName": "Mendoza"
+    },
+    {
+     "firstName": "Marsha",
+     "fullName": "Simmons M",
+     "initials": "M",
+     "lastName": "Simmons"
+    },
+    {
+     "firstName": "Wendi",
+     "fullName": "Wildman W",
+     "initials": "W",
+     "lastName": "Wildman"
+    },
+    {
+     "firstName": "Renee",
+     "fullName": "Liberoni R",
+     "initials": "R",
+     "lastName": "Liberoni"
+    },
+    {
+     "firstName": "John",
+     "fullName": "Spandorfer J",
+     "initials": "J",
+     "lastName": "Spandorfer"
+    },
+    {
+     "firstName": "Constance",
+     "fullName": "Pepe C",
+     "initials": "C",
+     "lastName": "Pepe"
+    },
+    {
+     "firstName": "Richard P",
+     "fullName": "Donahue RP",
+     "initials": "RP",
+     "lastName": "Donahue"
+    },
+    {
+     "firstName": "Ronald B",
+     "fullName": "Goldberg RB",
+     "initials": "RB",
+     "lastName": "Goldberg"
+    },
+    {
+     "firstName": "Ronald",
+     "fullName": "Prineas R",
+     "initials": "R",
+     "lastName": "Prineas"
+    },
+    {
+     "firstName": "Jeanette",
+     "fullName": "Calles J",
+     "initials": "J",
+     "lastName": "Calles"
+    },
+    {
+     "firstName": "Anna",
+     "fullName": "Giannella A",
+     "initials": "A",
+     "lastName": "Giannella"
+    },
+    {
+     "firstName": "Patricia",
+     "fullName": "Rowe P",
+     "initials": "P",
+     "lastName": "Rowe"
+    },
+    {
+     "firstName": "Juliet",
+     "fullName": "Sanguily J",
+     "initials": "J",
+     "lastName": "Sanguily"
+    },
+    {
+     "firstName": "Paul",
+     "fullName": "Cassanova-Romero P",
+     "initials": "P",
+     "lastName": "Cassanova-Romero"
+    },
+    {
+     "firstName": "Sumaya",
+     "fullName": "Castillo-Florez S",
+     "initials": "S",
+     "lastName": "Castillo-Florez"
+    },
+    {
+     "firstName": "Hermes J",
+     "fullName": "Florez HJ",
+     "initials": "HJ",
+     "lastName": "Florez"
+    },
+    {
+     "firstName": "Rajesh",
+     "fullName": "Garg R",
+     "initials": "R",
+     "lastName": "Garg"
+    },
+    {
+     "firstName": "Lascelles",
+     "fullName": "Kirby L",
+     "initials": "L",
+     "lastName": "Kirby"
+    },
+    {
+     "firstName": "Olga",
+     "fullName": "Lara O",
+     "initials": "O",
+     "lastName": "Lara"
+    },
+    {
+     "firstName": "Carmen",
+     "fullName": "Larreal C",
+     "initials": "C",
+     "lastName": "Larreal"
+    },
+    {
+     "firstName": "Valerie",
+     "fullName": "McLymont V",
+     "initials": "V",
+     "lastName": "McLymont"
+    },
+    {
+     "firstName": "Jadell",
+     "fullName": "Mendez J",
+     "initials": "J",
+     "lastName": "Mendez"
+    },
+    {
+     "firstName": "Arlette",
+     "fullName": "Perry A",
+     "initials": "A",
+     "lastName": "Perry"
+    },
+    {
+     "firstName": "Patrice",
+     "fullName": "Saab P",
+     "initials": "P",
+     "lastName": "Saab"
+    },
+    {
+     "firstName": "Bertha",
+     "fullName": "Veciana B",
+     "initials": "B",
+     "lastName": "Veciana"
+    },
+    {
+     "firstName": "Steven M",
+     "fullName": "Haffner SM",
+     "initials": "SM",
+     "lastName": "Haffner"
+    },
+    {
+     "firstName": "Maria G",
+     "fullName": "Montez MG",
+     "initials": "MG",
+     "lastName": "Montez"
+    },
+    {
+     "firstName": "Kathy",
+     "fullName": "Hattaway K",
+     "initials": "K",
+     "lastName": "Hattaway"
+    },
+    {
+     "firstName": "Juan",
+     "fullName": "Isaac J",
+     "initials": "J",
+     "lastName": "Isaac"
+    },
+    {
+     "firstName": "Carlos",
+     "fullName": "Lorenzo C",
+     "initials": "C",
+     "lastName": "Lorenzo"
+    },
+    {
+     "firstName": "Arlene",
+     "fullName": "Martinez A",
+     "initials": "A",
+     "lastName": "Martinez"
+    },
+    {
+     "firstName": "Monica",
+     "fullName": "Salazar M",
+     "initials": "M",
+     "lastName": "Salazar"
+    },
+    {
+     "firstName": "Tatiana",
+     "fullName": "Walker T",
+     "initials": "T",
+     "lastName": "Walker"
+    },
+    {
+     "firstName": "Richard F",
+     "fullName": "Hamman RF",
+     "initials": "RF",
+     "lastName": "Hamman"
+    },
+    {
+     "firstName": "Patricia V",
+     "fullName": "Nash PV",
+     "initials": "PV",
+     "lastName": "Nash"
+    },
+    {
+     "firstName": "Sheila C",
+     "fullName": "Steinke SC",
+     "initials": "SC",
+     "lastName": "Steinke"
+    },
+    {
+     "firstName": "Lisa",
+     "fullName": "Testaverde L",
+     "initials": "L",
+     "lastName": "Testaverde"
+    },
+    {
+     "firstName": "Jennifer",
+     "fullName": "Truong J",
+     "initials": "J",
+     "lastName": "Truong"
+    },
+    {
+     "firstName": "Denise R",
+     "fullName": "Anderson DR",
+     "initials": "DR",
+     "lastName": "Anderson"
+    },
+    {
+     "firstName": "Larry B",
+     "fullName": "Ballonoff LB",
+     "initials": "LB",
+     "lastName": "Ballonoff"
+    },
+    {
+     "firstName": "Alexis",
+     "fullName": "Bouffard A",
+     "initials": "A",
+     "lastName": "Bouffard"
+    },
+    {
+     "firstName": "Brian",
+     "fullName": "Bucca B",
+     "initials": "B",
+     "lastName": "Bucca"
+    },
+    {
+     "firstName": "B",
+     "fullName": "NedCalonge B",
+     "initials": "B",
+     "lastName": "NedCalonge"
+    },
+    {
+     "firstName": "Lynne",
+     "fullName": "Delve L",
+     "initials": "L",
+     "lastName": "Delve"
+    },
+    {
+     "firstName": "Martha",
+     "fullName": "Farago M",
+     "initials": "M",
+     "lastName": "Farago"
+    },
+    {
+     "firstName": "James O",
+     "fullName": "Hill JO",
+     "initials": "JO",
+     "lastName": "Hill"
+    },
+    {
+     "firstName": "Shelley R",
+     "fullName": "Hoyer SR",
+     "initials": "SR",
+     "lastName": "Hoyer"
+    },
+    {
+     "firstName": "Tonya",
+     "fullName": "Jenkins T",
+     "initials": "T",
+     "lastName": "Jenkins"
+    },
+    {
+     "firstName": "Bonnie T",
+     "fullName": "Jortberg BT",
+     "initials": "BT",
+     "lastName": "Jortberg"
+    },
+    {
+     "firstName": "Dione",
+     "fullName": "Lenz D",
+     "initials": "D",
+     "lastName": "Lenz"
+    },
+    {
+     "firstName": "Marsha",
+     "fullName": "Miller M",
+     "initials": "M",
+     "lastName": "Miller"
+    },
+    {
+     "firstName": "Thomas",
+     "fullName": "Nilan T",
+     "initials": "T",
+     "lastName": "Nilan"
+    },
+    {
+     "firstName": "Leigh",
+     "fullName": "Perreault L",
+     "initials": "L",
+     "lastName": "Perreault"
+    },
+    {
+     "firstName": "David W",
+     "fullName": "Price DW",
+     "initials": "DW",
+     "lastName": "Price"
+    },
+    {
+     "firstName": "Judith G",
+     "fullName": "Regensteiner JG",
+     "initials": "JG",
+     "lastName": "Regensteiner"
+    },
+    {
+     "firstName": "Emily B",
+     "fullName": "Schroeder EB",
+     "initials": "EB",
+     "lastName": "Schroeder"
+    },
+    {
+     "firstName": "Helen",
+     "fullName": "Seagle H",
+     "initials": "H",
+     "lastName": "Seagle"
+    },
+    {
+     "firstName": "Carissa M",
+     "fullName": "Smith CM",
+     "initials": "CM",
+     "lastName": "Smith"
+    },
+    {
+     "firstName": "Brent",
+     "fullName": "VanDorsten B",
+     "initials": "B",
+     "lastName": "VanDorsten"
+    },
+    {
+     "firstName": "Edward S",
+     "fullName": "Horton ES",
+     "initials": "ES",
+     "lastName": "Horton"
+    },
+    {
+     "firstName": "Medha",
+     "fullName": "Munshi M",
+     "initials": "M",
+     "lastName": "Munshi"
+    },
+    {
+     "firstName": "Kathleen E",
+     "fullName": "Lawton KE",
+     "initials": "KE",
+     "lastName": "Lawton"
+    },
+    {
+     "firstName": "Sharon D",
+     "fullName": "Jackson SD",
+     "initials": "SD",
+     "lastName": "Jackson"
+    },
+    {
+     "firstName": "Catherine S",
+     "fullName": "Poirier CS",
+     "initials": "CS",
+     "lastName": "Poirier"
+    },
+    {
+     "firstName": "Kati",
+     "fullName": "Swift K",
+     "initials": "K",
+     "lastName": "Swift"
+    },
+    {
+     "firstName": "Ronald A",
+     "fullName": "Arky RA",
+     "initials": "RA",
+     "lastName": "Arky"
+    },
+    {
+     "firstName": "Marybeth",
+     "fullName": "Bryant M",
+     "initials": "M",
+     "lastName": "Bryant"
+    },
+    {
+     "firstName": "Jacqueline P",
+     "fullName": "Burke JP",
+     "initials": "JP",
+     "lastName": "Burke"
+    },
+    {
+     "firstName": "Enrique",
+     "fullName": "Caballero E",
+     "initials": "E",
+     "lastName": "Caballero"
+    },
+    {
+     "firstName": "Karen M",
+     "fullName": "Callaphan KM",
+     "initials": "KM",
+     "lastName": "Callaphan"
+    },
+    {
+     "firstName": "Barbara",
+     "fullName": "Fargnoli B",
+     "initials": "B",
+     "lastName": "Fargnoli"
+    },
+    {
+     "firstName": "Therese",
+     "fullName": "Franklin T",
+     "initials": "T",
+     "lastName": "Franklin"
+    },
+    {
+     "firstName": "Om P",
+     "fullName": "Ganda OP",
+     "initials": "OP",
+     "lastName": "Ganda"
+    },
+    {
+     "firstName": "Ashley",
+     "fullName": "Guidi A",
+     "initials": "A",
+     "lastName": "Guidi"
+    },
+    {
+     "firstName": "Mathew",
+     "fullName": "Guido M",
+     "initials": "M",
+     "lastName": "Guido"
+    },
+    {
+     "firstName": "Alan M",
+     "fullName": "Jacobsen AM",
+     "initials": "AM",
+     "lastName": "Jacobsen"
+    },
+    {
+     "firstName": "Lyn M",
+     "fullName": "Kula LM",
+     "initials": "LM",
+     "lastName": "Kula"
+    },
+    {
+     "firstName": "Margaret",
+     "fullName": "Kocal M",
+     "initials": "M",
+     "lastName": "Kocal"
+    },
+    {
+     "firstName": "Lori",
+     "fullName": "Lambert L",
+     "initials": "L",
+     "lastName": "Lambert"
+    },
+    {
+     "firstName": "Sarah",
+     "fullName": "Ledbury S",
+     "initials": "S",
+     "lastName": "Ledbury"
+    },
+    {
+     "firstName": "Maureen A",
+     "fullName": "Malloy MA",
+     "initials": "MA",
+     "lastName": "Malloy"
+    },
+    {
+     "firstName": "Roeland J",
+     "fullName": "W RJ",
+     "initials": "RJ",
+     "lastName": "W"
+    },
+    {
+     "firstName": "Maryanne",
+     "fullName": "Nicosia M",
+     "initials": "M",
+     "lastName": "Nicosia"
+    },
+    {
+     "firstName": "Cathryn F",
+     "fullName": "Oldmixon CF",
+     "initials": "CF",
+     "lastName": "Oldmixon"
+    },
+    {
+     "firstName": "Jocelyn",
+     "fullName": "Pan J",
+     "initials": "J",
+     "lastName": "Pan"
+    },
+    {
+     "firstName": "Marizel",
+     "fullName": "Quitingon M",
+     "initials": "M",
+     "lastName": "Quitingon"
+    },
+    {
+     "firstName": "Riley",
+     "fullName": "Rainville R",
+     "initials": "R",
+     "lastName": "Rainville"
+    },
+    {
+     "firstName": "Stacy",
+     "fullName": "Rubtchinsky S",
+     "initials": "S",
+     "lastName": "Rubtchinsky"
+    },
+    {
+     "firstName": "Ellen W",
+     "fullName": "Seely EW",
+     "initials": "EW",
+     "lastName": "Seely"
+    },
+    {
+     "firstName": "Jessica",
+     "fullName": "Sansoucy J",
+     "initials": "J",
+     "lastName": "Sansoucy"
+    },
+    {
+     "firstName": "Dana",
+     "fullName": "Schweizer D",
+     "initials": "D",
+     "lastName": "Schweizer"
+    },
+    {
+     "firstName": "Donald",
+     "fullName": "Simonson D",
+     "initials": "D",
+     "lastName": "Simonson"
+    },
+    {
+     "firstName": "Fannie",
+     "fullName": "Smith F",
+     "initials": "F",
+     "lastName": "Smith"
+    },
+    {
+     "firstName": "Caren G",
+     "fullName": "Solomon CG",
+     "initials": "CG",
+     "lastName": "Solomon"
+    },
+    {
+     "firstName": "Jeanne",
+     "fullName": "Spellman J",
+     "initials": "J",
+     "lastName": "Spellman"
+    },
+    {
+     "firstName": "James",
+     "fullName": "Warram J",
+     "initials": "J",
+     "lastName": "Warram"
+    },
+    {
+     "firstName": "Steven E",
+     "fullName": "Kahn SE",
+     "initials": "SE",
+     "lastName": "Kahn"
+    },
+    {
+     "firstName": "Brenda K",
+     "fullName": "Montgomery BK",
+     "initials": "BK",
+     "lastName": "Montgomery"
+    },
+    {
+     "firstName": "Basma",
+     "fullName": "Fattaleh B",
+     "initials": "B",
+     "lastName": "Fattaleh"
+    },
+    {
+     "firstName": "Celeste",
+     "fullName": "Colegrove C",
+     "initials": "C",
+     "lastName": "Colegrove"
+    },
+    {
+     "firstName": "Wilfred",
+     "fullName": "Fujimoto W",
+     "initials": "W",
+     "lastName": "Fujimoto"
+    },
+    {
+     "firstName": "Robert H",
+     "fullName": "Knopp RH",
+     "initials": "RH",
+     "lastName": "Knopp"
+    },
+    {
+     "firstName": "Edward W",
+     "fullName": "Lipkin EW",
+     "initials": "EW",
+     "lastName": "Lipkin"
+    },
+    {
+     "firstName": "Michelle",
+     "fullName": "Marr M",
+     "initials": "M",
+     "lastName": "Marr"
+    },
+    {
+     "firstName": "Ivy",
+     "fullName": "Morgan-Taggart I",
+     "initials": "I",
+     "lastName": "Morgan-Taggart"
+    },
+    {
+     "firstName": "Anne",
+     "fullName": "Murillo A",
+     "initials": "A",
+     "lastName": "Murillo"
+    },
+    {
+     "firstName": "Kayla",
+     "fullName": "O'Neal K",
+     "initials": "K",
+     "lastName": "O'Neal"
+    },
+    {
+     "firstName": "Dace",
+     "fullName": "Trence D",
+     "initials": "D",
+     "lastName": "Trence"
+    },
+    {
+     "firstName": "Lonnese",
+     "fullName": "Taylor L",
+     "initials": "L",
+     "lastName": "Taylor"
+    },
+    {
+     "firstName": "April",
+     "fullName": "Thomas A",
+     "initials": "A",
+     "lastName": "Thomas"
+    },
+    {
+     "firstName": "Elaine C",
+     "fullName": "Tsai EC",
+     "initials": "EC",
+     "lastName": "Tsai"
+    },
+    {
+     "firstName": "Samuel",
+     "fullName": "Dagogo-Jack S",
+     "initials": "S",
+     "lastName": "Dagogo-Jack"
+    },
+    {
+     "firstName": "Abbas E",
+     "fullName": "Kitabchi AE",
+     "initials": "AE",
+     "lastName": "Kitabchi"
+    },
+    {
+     "firstName": "Mary E",
+     "fullName": "Murphy ME",
+     "initials": "ME",
+     "lastName": "Murphy"
+    },
+    {
+     "firstName": "Laura",
+     "fullName": "Taylor L",
+     "initials": "L",
+     "lastName": "Taylor"
+    },
+    {
+     "firstName": "Jennifer",
+     "fullName": "Dolgoff J",
+     "initials": "J",
+     "lastName": "Dolgoff"
+    },
+    {
+     "firstName": "William B",
+     "fullName": "Applegate WB",
+     "initials": "WB",
+     "lastName": "Applegate"
+    },
+    {
+     "firstName": "Michael",
+     "fullName": "Bryer-Ash M",
+     "initials": "M",
+     "lastName": "Bryer-Ash"
+    },
+    {
+     "firstName": "Debra",
+     "fullName": "Clark D",
+     "initials": "D",
+     "lastName": "Clark"
+    },
+    {
+     "firstName": "Sandra L",
+     "fullName": "Frieson SL",
+     "initials": "SL",
+     "lastName": "Frieson"
+    },
+    {
+     "firstName": "Uzoma",
+     "fullName": "Ibebuogu U",
+     "initials": "U",
+     "lastName": "Ibebuogu"
+    },
+    {
+     "firstName": "Raed",
+     "fullName": "Imseis R",
+     "initials": "R",
+     "lastName": "Imseis"
+    },
+    {
+     "firstName": "Helen",
+     "fullName": "Lambeth H",
+     "initials": "H",
+     "lastName": "Lambeth"
+    },
+    {
+     "firstName": "Lynne C",
+     "fullName": "Lichtermann LC",
+     "initials": "LC",
+     "lastName": "Lichtermann"
+    },
+    {
+     "firstName": "Hooman",
+     "fullName": "Oktaei H",
+     "initials": "H",
+     "lastName": "Oktaei"
+    },
+    {
+     "firstName": "Harriet",
+     "fullName": "Ricks H",
+     "initials": "H",
+     "lastName": "Ricks"
+    },
+    {
+     "firstName": "Lily M",
+     "fullName": "Rutledge LM",
+     "initials": "LM",
+     "lastName": "Rutledge"
+    },
+    {
+     "firstName": "Amy R",
+     "fullName": "Sherman AR",
+     "initials": "AR",
+     "lastName": "Sherman"
+    },
+    {
+     "firstName": "Clara M",
+     "fullName": "Smith CM",
+     "initials": "CM",
+     "lastName": "Smith"
+    },
+    {
+     "firstName": "Judith E",
+     "fullName": "Soberman JE",
+     "initials": "JE",
+     "lastName": "Soberman"
+    },
+    {
+     "firstName": "Beverly",
+     "fullName": "Williams-Cleaves B",
+     "initials": "B",
+     "lastName": "Williams-Cleaves"
+    },
+    {
+     "firstName": "Avnisha",
+     "fullName": "Patel A",
+     "initials": "A",
+     "lastName": "Patel"
+    },
+    {
+     "firstName": "Ebenezer A",
+     "fullName": "Nyenwe EA",
+     "initials": "EA",
+     "lastName": "Nyenwe"
+    },
+    {
+     "firstName": "Ethel Faye",
+     "fullName": "Hampton EF",
+     "initials": "EF",
+     "lastName": "Hampton"
+    },
+    {
+     "firstName": "Boyd E",
+     "fullName": "Metzger BE",
+     "initials": "BE",
+     "lastName": "Metzger"
+    },
+    {
+     "firstName": "Mark E",
+     "fullName": "Molitch ME",
+     "initials": "ME",
+     "lastName": "Molitch"
+    },
+    {
+     "firstName": "Amisha",
+     "fullName": "Wallia A",
+     "initials": "A",
+     "lastName": "Wallia"
+    },
+    {
+     "firstName": "Mariana K",
+     "fullName": "Johnson MK",
+     "initials": "MK",
+     "lastName": "Johnson"
+    },
+    {
+     "firstName": "Daphne T",
+     "fullName": "Adelman DT",
+     "initials": "DT",
+     "lastName": "Adelman"
+    },
+    {
+     "firstName": "Catherine",
+     "fullName": "Behrends C",
+     "initials": "C",
+     "lastName": "Behrends"
+    },
+    {
+     "firstName": "Michelle",
+     "fullName": "Cook M",
+     "initials": "M",
+     "lastName": "Cook"
+    },
+    {
+     "firstName": "Marian",
+     "fullName": "Fitzgibbon M",
+     "initials": "M",
+     "lastName": "Fitzgibbon"
+    },
+    {
+     "firstName": "Mimi M",
+     "fullName": "Giles MM",
+     "initials": "MM",
+     "lastName": "Giles"
+    },
+    {
+     "firstName": "Deloris",
+     "fullName": "Heard D",
+     "initials": "D",
+     "lastName": "Heard"
+    },
+    {
+     "firstName": "Cheryl K",
+     "fullName": "Johnson CK",
+     "initials": "CK",
+     "lastName": "Johnson"
+    },
+    {
+     "firstName": "Diane",
+     "fullName": "Larsen D",
+     "initials": "D",
+     "lastName": "Larsen"
+    },
+    {
+     "firstName": "Anne",
+     "fullName": "Lowe A",
+     "initials": "A",
+     "lastName": "Lowe"
+    },
+    {
+     "firstName": "Megan",
+     "fullName": "Lyman M",
+     "initials": "M",
+     "lastName": "Lyman"
+    },
+    {
+     "firstName": "David",
+     "fullName": "McPherson D",
+     "initials": "D",
+     "lastName": "McPherson"
+    },
+    {
+     "firstName": "Samsam C",
+     "fullName": "Penn SC",
+     "initials": "SC",
+     "lastName": "Penn"
+    },
+    {
+     "firstName": "Thomas",
+     "fullName": "Pitts T",
+     "initials": "T",
+     "lastName": "Pitts"
+    },
+    {
+     "firstName": "Renee",
+     "fullName": "Reinhart R",
+     "initials": "R",
+     "lastName": "Reinhart"
+    },
+    {
+     "firstName": "Susan",
+     "fullName": "Roston S",
+     "initials": "S",
+     "lastName": "Roston"
+    },
+    {
+     "firstName": "Pamela A",
+     "fullName": "Schinleber PA",
+     "initials": "PA",
+     "lastName": "Schinleber"
+    },
+    {
+     "firstName": "Matthew",
+     "fullName": "O'Brien M",
+     "initials": "M",
+     "lastName": "O'Brien"
+    },
+    {
+     "firstName": "Monica",
+     "fullName": "Hartmuller M",
+     "initials": "M",
+     "lastName": "Hartmuller"
+    },
+    {
+     "firstName": "David M",
+     "fullName": "Nathan DM",
+     "initials": "DM",
+     "lastName": "Nathan"
+    },
+    {
+     "firstName": "Charles",
+     "fullName": "McKitrick C",
+     "initials": "C",
+     "lastName": "McKitrick"
+    },
+    {
+     "firstName": "Heather",
+     "fullName": "Turgeon H",
+     "initials": "H",
+     "lastName": "Turgeon"
+    },
+    {
+     "firstName": "Mary",
+     "fullName": "Larkin M",
+     "initials": "M",
+     "lastName": "Larkin"
+    },
+    {
+     "firstName": "Marielle",
+     "fullName": "Mugford M",
+     "initials": "M",
+     "lastName": "Mugford"
+    },
+    {
+     "firstName": "Kathy",
+     "fullName": "Abbott K",
+     "initials": "K",
+     "lastName": "Abbott"
+    },
+    {
+     "firstName": "Ellen",
+     "fullName": "Anderson E",
+     "initials": "E",
+     "lastName": "Anderson"
+    },
+    {
+     "firstName": "Laurie",
+     "fullName": "Bissett L",
+     "initials": "L",
+     "lastName": "Bissett"
+    },
+    {
+     "firstName": "Kristy",
+     "fullName": "Bondi K",
+     "initials": "K",
+     "lastName": "Bondi"
+    },
+    {
+     "firstName": "Enrico",
+     "fullName": "Cagliero E",
+     "initials": "E",
+     "lastName": "Cagliero"
+    },
+    {
+     "firstName": "Jose C",
+     "fullName": "Florez JC",
+     "initials": "JC",
+     "lastName": "Florez"
+    },
+    {
+     "firstName": "Linda",
+     "fullName": "Delahanty L",
+     "initials": "L",
+     "lastName": "Delahanty"
+    },
+    {
+     "firstName": "Valerie",
+     "fullName": "Goldman V",
+     "initials": "V",
+     "lastName": "Goldman"
+    },
+    {
+     "firstName": "Elaine",
+     "fullName": "Grassa E",
+     "initials": "E",
+     "lastName": "Grassa"
+    },
+    {
+     "firstName": "Lindsery",
+     "fullName": "Gurry L",
+     "initials": "L",
+     "lastName": "Gurry"
+    },
+    {
+     "firstName": "Kali",
+     "fullName": "D'Anna K",
+     "initials": "K",
+     "lastName": "D'Anna"
+    },
+    {
+     "firstName": "Fernelle",
+     "fullName": "Leandre F",
+     "initials": "F",
+     "lastName": "Leandre"
+    },
+    {
+     "firstName": "Peter",
+     "fullName": "Lou P",
+     "initials": "P",
+     "lastName": "Lou"
+    },
+    {
+     "firstName": "Alexandra",
+     "fullName": "Poulos A",
+     "initials": "A",
+     "lastName": "Poulos"
+    },
+    {
+     "firstName": "Elyse",
+     "fullName": "Raymond E",
+     "initials": "E",
+     "lastName": "Raymond"
+    },
+    {
+     "firstName": "Valerie",
+     "fullName": "Ripley V",
+     "initials": "V",
+     "lastName": "Ripley"
+    },
+    {
+     "firstName": "Christine",
+     "fullName": "Stevens C",
+     "initials": "C",
+     "lastName": "Stevens"
+    },
+    {
+     "firstName": "Beverly",
+     "fullName": "Tseng B",
+     "initials": "B",
+     "lastName": "Tseng"
+    },
+    {
+     "firstName": "Kathy",
+     "fullName": "Chu K",
+     "initials": "K",
+     "lastName": "Chu"
+    },
+    {
+     "firstName": "Nopporn",
+     "fullName": "Thangthaeng N",
+     "initials": "N",
+     "lastName": "Thangthaeng"
+    },
+    {
+     "firstName": "David",
+     "fullName": "Altshuler D",
+     "initials": "D",
+     "lastName": "Altshuler"
+    },
+    {
+     "firstName": "Liana K",
+     "fullName": "Billings LK",
+     "initials": "LK",
+     "lastName": "Billings"
+    },
+    {
+     "firstName": "Ling",
+     "fullName": "Chen L",
+     "initials": "L",
+     "lastName": "Chen"
+    },
+    {
+     "firstName": "Maegan",
+     "fullName": "Harden M",
+     "initials": "M",
+     "lastName": "Harden"
+    },
+    {
+     "firstName": "Jerrold M",
+     "fullName": "Olefsky JM",
+     "initials": "JM",
+     "lastName": "Olefsky"
+    },
+    {
+     "firstName": "Elizabeth",
+     "fullName": "Barrett-Connor E",
+     "initials": "E",
+     "lastName": "Barrett-Connor"
+    },
+    {
+     "firstName": "Sunder",
+     "fullName": "Mudaliar S",
+     "initials": "S",
+     "lastName": "Mudaliar"
+    },
+    {
+     "firstName": "Maria",
+     "fullName": "Rosario Araneta M",
+     "initials": "M",
+     "lastName": "Rosario Araneta"
+    },
+    {
+     "firstName": "Mary Lou",
+     "fullName": "Carrion-Petersen ML",
+     "initials": "ML",
+     "lastName": "Carrion-Petersen"
+    },
+    {
+     "firstName": "Karen",
+     "fullName": "Vejvoda K",
+     "initials": "K",
+     "lastName": "Vejvoda"
+    },
+    {
+     "firstName": "Sarah",
+     "fullName": "Bassiouni S",
+     "initials": "S",
+     "lastName": "Bassiouni"
+    },
+    {
+     "firstName": "Madeline",
+     "fullName": "Beltran M",
+     "initials": "M",
+     "lastName": "Beltran"
+    },
+    {
+     "firstName": "Lauren N",
+     "fullName": "Claravall LN",
+     "initials": "LN",
+     "lastName": "Claravall"
+    },
+    {
+     "firstName": "Jonalle M",
+     "fullName": "Dowden JM",
+     "initials": "JM",
+     "lastName": "Dowden"
+    },
+    {
+     "firstName": "Steven V",
+     "fullName": "Edelman SV",
+     "initials": "SV",
+     "lastName": "Edelman"
+    },
+    {
+     "firstName": "Pranav",
+     "fullName": "Garimella P",
+     "initials": "P",
+     "lastName": "Garimella"
+    },
+    {
+     "firstName": "Robert R",
+     "fullName": "Henry RR",
+     "initials": "RR",
+     "lastName": "Henry"
+    },
+    {
+     "firstName": "Javiva",
+     "fullName": "Horne J",
+     "initials": "J",
+     "lastName": "Horne"
+    },
+    {
+     "firstName": "Marycie",
+     "fullName": "Lamkin M",
+     "initials": "M",
+     "lastName": "Lamkin"
+    },
+    {
+     "firstName": "Simona",
+     "fullName": "Szerdi S",
+     "initials": "S",
+     "lastName": "Szerdi"
+    },
+    {
+     "firstName": "Diana",
+     "fullName": "Leos D",
+     "initials": "D",
+     "lastName": "Leos"
+    },
+    {
+     "firstName": "William",
+     "fullName": "Polonsky W",
+     "initials": "W",
+     "lastName": "Polonsky"
+    },
+    {
+     "firstName": "Rosa",
+     "fullName": "Ruiz R",
+     "initials": "R",
+     "lastName": "Ruiz"
+    },
+    {
+     "firstName": "Jean",
+     "fullName": "Smith J",
+     "initials": "J",
+     "lastName": "Smith"
+    },
+    {
+     "firstName": "Jennifer",
+     "fullName": "Torio-Hurley J",
+     "initials": "J",
+     "lastName": "Torio-Hurley"
+    },
+    {
+     "firstName": "F Xavier",
+     "fullName": "Pi-Sunyer FX",
+     "initials": "FX",
+     "lastName": "Pi-Sunyer"
+    },
+    {
+     "firstName": "Blandine",
+     "fullName": "Laferrere B",
+     "initials": "B",
+     "lastName": "Laferrere"
+    },
+    {
+     "firstName": "Jane E",
+     "fullName": "Lee JE",
+     "initials": "JE",
+     "lastName": "Lee"
+    },
+    {
+     "firstName": "Susan",
+     "fullName": "Hagamen S",
+     "initials": "S",
+     "lastName": "Hagamen"
+    },
+    {
+     "firstName": "David B",
+     "fullName": "Allison DB",
+     "initials": "DB",
+     "lastName": "Allison"
+    },
+    {
+     "firstName": "Nnenna",
+     "fullName": "Agharanya N",
+     "initials": "N",
+     "lastName": "Agharanya"
+    },
+    {
+     "firstName": "Nancy J",
+     "fullName": "Aronoff NJ",
+     "initials": "NJ",
+     "lastName": "Aronoff"
+    },
+    {
+     "firstName": "Maria",
+     "fullName": "Baldo M",
+     "initials": "M",
+     "lastName": "Baldo"
+    },
+    {
+     "firstName": "Jill P",
+     "fullName": "Crandall JP",
+     "initials": "JP",
+     "lastName": "Crandall"
+    },
+    {
+     "firstName": "Sandra T",
+     "fullName": "Foo ST",
+     "initials": "ST",
+     "lastName": "Foo"
+    },
+    {
+     "firstName": "Kim",
+     "fullName": "Kelly-Dinham K",
+     "initials": "K",
+     "lastName": "Kelly-Dinham"
+    },
+    {
+     "firstName": "Jose A",
+     "fullName": "Luchsinger JA",
+     "initials": "JA",
+     "lastName": "Luchsinger"
+    },
+    {
+     "firstName": "Carmen",
+     "fullName": "Pal C",
+     "initials": "C",
+     "lastName": "Pal"
+    },
+    {
+     "firstName": "Kathy",
+     "fullName": "Parkes K",
+     "initials": "K",
+     "lastName": "Parkes"
+    },
+    {
+     "firstName": "Mary",
+     "fullName": "Beth M",
+     "initials": "M",
+     "lastName": "Beth"
+    },
+    {
+     "firstName": "Ellen S",
+     "fullName": "Rooney ES",
+     "initials": "ES",
+     "lastName": "Rooney"
+    },
+    {
+     "firstName": "Gretchen E",
+     "fullName": "VanWye GE",
+     "initials": "GE",
+     "lastName": "VanWye"
+    },
+    {
+     "firstName": "Kristine A",
+     "fullName": "Viscovich KA",
+     "initials": "KA",
+     "lastName": "Viscovich"
+    },
+    {
+     "firstName": "Mary",
+     "fullName": "de M",
+     "initials": "M",
+     "lastName": "de"
+    },
+    {
+     "firstName": "David G",
+     "fullName": "Marrero DG",
+     "initials": "DG",
+     "lastName": "Marrero"
+    },
+    {
+     "firstName": "Kieren J",
+     "fullName": "Mather KJ",
+     "initials": "KJ",
+     "lastName": "Mather"
+    },
+    {
+     "firstName": "Melvin J",
+     "fullName": "Prince MJ",
+     "initials": "MJ",
+     "lastName": "Prince"
+    },
+    {
+     "firstName": "Susie M",
+     "fullName": "Kelly SM",
+     "initials": "SM",
+     "lastName": "Kelly"
+    },
+    {
+     "firstName": "Marcia A",
+     "fullName": "Jackson MA",
+     "initials": "MA",
+     "lastName": "Jackson"
+    },
+    {
+     "firstName": "Gina",
+     "fullName": "McAtee G",
+     "initials": "G",
+     "lastName": "McAtee"
+    },
+    {
+     "firstName": "Paula",
+     "fullName": "Putenney P",
+     "initials": "P",
+     "lastName": "Putenney"
+    },
+    {
+     "firstName": "Ronald T",
+     "fullName": "Ackermann RT",
+     "initials": "RT",
+     "lastName": "Ackermann"
+    },
+    {
+     "firstName": "Carolyn M",
+     "fullName": "Cantrell CM",
+     "initials": "CM",
+     "lastName": "Cantrell"
+    },
+    {
+     "firstName": "Yolanda F",
+     "fullName": "Dotson YF",
+     "initials": "YF",
+     "lastName": "Dotson"
+    },
+    {
+     "firstName": "Edwin S",
+     "fullName": "Fineberg ES",
+     "initials": "ES",
+     "lastName": "Fineberg"
+    },
+    {
+     "firstName": "Megan",
+     "fullName": "Fultz M",
+     "initials": "M",
+     "lastName": "Fultz"
+    },
+    {
+     "firstName": "John C",
+     "fullName": "Guare JC",
+     "initials": "JC",
+     "lastName": "Guare"
+    },
+    {
+     "firstName": "Angela",
+     "fullName": "Hadden A",
+     "initials": "A",
+     "lastName": "Hadden"
+    },
+    {
+     "firstName": "James M",
+     "fullName": "Ignaut JM",
+     "initials": "JM",
+     "lastName": "Ignaut"
+    },
+    {
+     "firstName": "Marion S",
+     "fullName": "Kirkman MS",
+     "initials": "MS",
+     "lastName": "Kirkman"
+    },
+    {
+     "firstName": "Erin",
+     "fullName": "O'Kelly E",
+     "initials": "E",
+     "lastName": "O'Kelly"
+    },
+    {
+     "firstName": "Kisha L",
+     "fullName": "Pinner KL",
+     "initials": "KL",
+     "lastName": "Pinner"
+    },
+    {
+     "firstName": "Beverly D",
+     "fullName": "Porter BD",
+     "initials": "BD",
+     "lastName": "Porter"
+    },
+    {
+     "firstName": "Paris J",
+     "fullName": "Roach PJ",
+     "initials": "PJ",
+     "lastName": "Roach"
+    },
+    {
+     "firstName": "Nancy D",
+     "fullName": "Rowland ND",
+     "initials": "ND",
+     "lastName": "Rowland"
+    },
+    {
+     "firstName": "Madelyn L",
+     "fullName": "Wheeler ML",
+     "initials": "ML",
+     "lastName": "Wheeler"
+    },
+    {
+     "firstName": "Vanita",
+     "fullName": "Aroda V",
+     "initials": "V",
+     "lastName": "Aroda"
+    },
+    {
+     "firstName": "Michelle",
+     "fullName": "Magee M",
+     "initials": "M",
+     "lastName": "Magee"
+    },
+    {
+     "firstName": "Robert E",
+     "fullName": "Ratner RE",
+     "initials": "RE",
+     "lastName": "Ratner"
+    },
+    {
+     "firstName": "Gretchen",
+     "fullName": "Youssef G",
+     "initials": "G",
+     "lastName": "Youssef"
+    },
+    {
+     "firstName": "Sue",
+     "fullName": "Shapiro S",
+     "initials": "S",
+     "lastName": "Shapiro"
+    },
+    {
+     "firstName": "Natalie",
+     "fullName": "Andon N",
+     "initials": "N",
+     "lastName": "Andon"
+    },
+    {
+     "firstName": "Catherine",
+     "fullName": "Bavido-Arrage C",
+     "initials": "C",
+     "lastName": "Bavido-Arrage"
+    },
+    {
+     "firstName": "Geraldine",
+     "fullName": "Boggs G",
+     "initials": "G",
+     "lastName": "Boggs"
+    },
+    {
+     "firstName": "Marjorie",
+     "fullName": "Bronsord M",
+     "initials": "M",
+     "lastName": "Bronsord"
+    },
+    {
+     "firstName": "Ernestine",
+     "fullName": "Brown E",
+     "initials": "E",
+     "lastName": "Brown"
+    },
+    {
+     "firstName": "Holly",
+     "fullName": "Love H",
+     "initials": "H",
+     "lastName": "Love"
+    },
+    {
+     "firstName": "Wayman W",
+     "fullName": "Cheatham WW",
+     "initials": "WW",
+     "lastName": "Cheatham"
+    },
+    {
+     "firstName": "Susan",
+     "fullName": "Cola S",
+     "initials": "S",
+     "lastName": "Cola"
+    },
+    {
+     "firstName": "Cindy",
+     "fullName": "Evans C",
+     "initials": "C",
+     "lastName": "Evans"
+    },
+    {
+     "firstName": "Peggy",
+     "fullName": "Gibbs P",
+     "initials": "P",
+     "lastName": "Gibbs"
+    },
+    {
+     "firstName": "Tracy",
+     "fullName": "Kellum T",
+     "initials": "T",
+     "lastName": "Kellum"
+    },
+    {
+     "firstName": "Lilia",
+     "fullName": "Leon L",
+     "initials": "L",
+     "lastName": "Leon"
+    },
+    {
+     "firstName": "Milvia",
+     "fullName": "Lagarda M",
+     "initials": "M",
+     "lastName": "Lagarda"
+    },
+    {
+     "firstName": "Claresa",
+     "fullName": "Levatan C",
+     "initials": "C",
+     "lastName": "Levatan"
+    },
+    {
+     "firstName": "Milajurine",
+     "fullName": "Lindsay M",
+     "initials": "M",
+     "lastName": "Lindsay"
+    },
+    {
+     "firstName": "Asha K",
+     "fullName": "Nair AK",
+     "initials": "AK",
+     "lastName": "Nair"
+    },
+    {
+     "firstName": "Jean",
+     "fullName": "Park J",
+     "initials": "J",
+     "lastName": "Park"
+    },
+    {
+     "firstName": "Maureen",
+     "fullName": "Passaro M",
+     "initials": "M",
+     "lastName": "Passaro"
+    },
+    {
+     "firstName": "Angela",
+     "fullName": "Silverman A",
+     "initials": "A",
+     "lastName": "Silverman"
+    },
+    {
+     "firstName": "Gabriel",
+     "fullName": "Uwaifo G",
+     "initials": "G",
+     "lastName": "Uwaifo"
+    },
+    {
+     "firstName": "Debra",
+     "fullName": "Wells-Thayer D",
+     "initials": "D",
+     "lastName": "Wells-Thayer"
+    },
+    {
+     "firstName": "Renee",
+     "fullName": "Wiggins R",
+     "initials": "R",
+     "lastName": "Wiggins"
+    },
+    {
+     "firstName": "Mohammed F",
+     "fullName": "Saad MF",
+     "initials": "MF",
+     "lastName": "Saad"
+    },
+    {
+     "firstName": "Karol",
+     "fullName": "Watson K",
+     "initials": "K",
+     "lastName": "Watson"
+    },
+    {
+     "firstName": "Christine",
+     "fullName": "Darwin C",
+     "initials": "C",
+     "lastName": "Darwin"
+    },
+    {
+     "firstName": "Preethi",
+     "fullName": "Srikanthan P",
+     "initials": "P",
+     "lastName": "Srikanthan"
+    },
+    {
+     "firstName": "Tamara",
+     "fullName": "Horwich T",
+     "initials": "T",
+     "lastName": "Horwich"
+    },
+    {
+     "firstName": "Adrian",
+     "fullName": "Casillas A",
+     "initials": "A",
+     "lastName": "Casillas"
+    },
+    {
+     "firstName": "Arleen",
+     "fullName": "Brown A",
+     "initials": "A",
+     "lastName": "Brown"
+    },
+    {
+     "firstName": "Maria",
+     "fullName": "Budget M",
+     "initials": "M",
+     "lastName": "Budget"
+    },
+    {
+     "firstName": "Sujata",
+     "fullName": "Jinagouda S",
+     "initials": "S",
+     "lastName": "Jinagouda"
+    },
+    {
+     "firstName": "Medhat",
+     "fullName": "Botrous M",
+     "initials": "M",
+     "lastName": "Botrous"
+    },
+    {
+     "firstName": "Anthony",
+     "fullName": "Sosa A",
+     "initials": "A",
+     "lastName": "Sosa"
+    },
+    {
+     "firstName": "Sameh",
+     "fullName": "Tadros S",
+     "initials": "S",
+     "lastName": "Tadros"
+    },
+    {
+     "firstName": "Khan",
+     "fullName": "Akbar K",
+     "initials": "K",
+     "lastName": "Akbar"
+    },
+    {
+     "firstName": "Claudia",
+     "fullName": "Conzues C",
+     "initials": "C",
+     "lastName": "Conzues"
+    },
+    {
+     "firstName": "Perpetua",
+     "fullName": "Magpuri P",
+     "initials": "P",
+     "lastName": "Magpuri"
+    },
+    {
+     "firstName": "Carmen",
+     "fullName": "Muro C",
+     "initials": "C",
+     "lastName": "Muro"
+    },
+    {
+     "firstName": "Noemi",
+     "fullName": "Neira N",
+     "initials": "N",
+     "lastName": "Neira"
+    },
+    {
+     "firstName": "Kathy",
+     "fullName": "Ngo K",
+     "initials": "K",
+     "lastName": "Ngo"
+    },
+    {
+     "firstName": "Michelle",
+     "fullName": "Chan M",
+     "initials": "M",
+     "lastName": "Chan"
+    },
+    {
+     "firstName": "Veronica",
+     "fullName": "Villarreal V",
+     "initials": "V",
+     "lastName": "Villarreal"
+    },
+    {
+     "firstName": "Amer",
+     "fullName": "Rassam A",
+     "initials": "A",
+     "lastName": "Rassam"
+    },
+    {
+     "firstName": "Debra",
+     "fullName": "Waters D",
+     "initials": "D",
+     "lastName": "Waters"
+    },
+    {
+     "firstName": "Kathy",
+     "fullName": "Xapthalamous K",
+     "initials": "K",
+     "lastName": "Xapthalamous"
+    },
+    {
+     "firstName": "Julio V",
+     "fullName": "Santiago JV",
+     "initials": "JV",
+     "lastName": "Santiago"
+    },
+    {
+     "firstName": "Neil H",
+     "fullName": "White NH",
+     "initials": "NH",
+     "lastName": "White"
+    },
+    {
+     "firstName": "Angela L",
+     "fullName": "Brown AL",
+     "initials": "AL",
+     "lastName": "Brown"
+    },
+    {
+     "firstName": "Samia",
+     "fullName": "Das S",
+     "initials": "S",
+     "lastName": "Das"
+    },
+    {
+     "firstName": "Prajakta",
+     "fullName": "Khare-Ranade P",
+     "initials": "P",
+     "lastName": "Khare-Ranade"
+    },
+    {
+     "firstName": "Tamara",
+     "fullName": "Stich T",
+     "initials": "T",
+     "lastName": "Stich"
+    },
+    {
+     "firstName": "Ana",
+     "fullName": "Santiago A",
+     "initials": "A",
+     "lastName": "Santiago"
+    },
+    {
+     "firstName": "Edwin",
+     "fullName": "Fisher E",
+     "initials": "E",
+     "lastName": "Fisher"
+    },
+    {
+     "firstName": "Emma",
+     "fullName": "Hurt E",
+     "initials": "E",
+     "lastName": "Hurt"
+    },
+    {
+     "firstName": "Tracy",
+     "fullName": "Jones T",
+     "initials": "T",
+     "lastName": "Jones"
+    },
+    {
+     "firstName": "Michelle",
+     "fullName": "Kerr M",
+     "initials": "M",
+     "lastName": "Kerr"
+    },
+    {
+     "firstName": "Lucy",
+     "fullName": "Ryder L",
+     "initials": "L",
+     "lastName": "Ryder"
+    },
+    {
+     "firstName": "Cormarie",
+     "fullName": "Wernimont C",
+     "initials": "C",
+     "lastName": "Wernimont"
+    },
+    {
+     "firstName": "Sherita",
+     "fullName": "HillGolden S",
+     "initials": "S",
+     "lastName": "HillGolden"
+    },
+    {
+     "firstName": "Christopher D",
+     "fullName": "Saudek CD",
+     "initials": "CD",
+     "lastName": "Saudek"
+    },
+    {
+     "firstName": "Vanessa",
+     "fullName": "Bradley V",
+     "initials": "V",
+     "lastName": "Bradley"
+    },
+    {
+     "firstName": "Emily",
+     "fullName": "Sullivan E",
+     "initials": "E",
+     "lastName": "Sullivan"
+    },
+    {
+     "firstName": "Tracy",
+     "fullName": "Whittington T",
+     "initials": "T",
+     "lastName": "Whittington"
+    },
+    {
+     "firstName": "Caroline",
+     "fullName": "Abbas C",
+     "initials": "C",
+     "lastName": "Abbas"
+    },
+    {
+     "firstName": "Adrienne",
+     "fullName": "Allen A",
+     "initials": "A",
+     "lastName": "Allen"
+    },
+    {
+     "firstName": "Frederick L",
+     "fullName": "Brancati FL",
+     "initials": "FL",
+     "lastName": "Brancati"
+    },
+    {
+     "firstName": "Sharon",
+     "fullName": "Cappelli S",
+     "initials": "S",
+     "lastName": "Cappelli"
+    },
+    {
+     "firstName": "Jeanne M",
+     "fullName": "Clark JM",
+     "initials": "JM",
+     "lastName": "Clark"
+    },
+    {
+     "firstName": "Jeanne B",
+     "fullName": "Charleston JB",
+     "initials": "JB",
+     "lastName": "Charleston"
+    },
+    {
+     "firstName": "Janice",
+     "fullName": "Freel J",
+     "initials": "J",
+     "lastName": "Freel"
+    },
+    {
+     "firstName": "Katherine",
+     "fullName": "Horak K",
+     "initials": "K",
+     "lastName": "Horak"
+    },
+    {
+     "firstName": "Alicia",
+     "fullName": "Greene A",
+     "initials": "A",
+     "lastName": "Greene"
+    },
+    {
+     "firstName": "Dawn",
+     "fullName": "Jiggetts D",
+     "initials": "D",
+     "lastName": "Jiggetts"
+    },
+    {
+     "firstName": "Deloris",
+     "fullName": "Johnson D",
+     "initials": "D",
+     "lastName": "Johnson"
+    },
+    {
+     "firstName": "Hope",
+     "fullName": "Joseph H",
+     "initials": "H",
+     "lastName": "Joseph"
+    },
+    {
+     "firstName": "Kimberly",
+     "fullName": "Loman K",
+     "initials": "K",
+     "lastName": "Loman"
+    },
+    {
+     "firstName": "Nestoras",
+     "fullName": "Mathioudakis N",
+     "initials": "N",
+     "lastName": "Mathioudakis"
+    },
+    {
+     "firstName": "Henry",
+     "fullName": "Mosley H",
+     "initials": "H",
+     "lastName": "Mosley"
+    },
+    {
+     "firstName": "John",
+     "fullName": "Reusing J",
+     "initials": "J",
+     "lastName": "Reusing"
+    },
+    {
+     "firstName": "Richard R",
+     "fullName": "Rubin RR",
+     "initials": "RR",
+     "lastName": "Rubin"
+    },
+    {
+     "firstName": "Alafia",
+     "fullName": "Samuels A",
+     "initials": "A",
+     "lastName": "Samuels"
+    },
+    {
+     "firstName": "Thomas",
+     "fullName": "Shields T",
+     "initials": "T",
+     "lastName": "Shields"
+    },
+    {
+     "firstName": "Shawne",
+     "fullName": "Stephens S",
+     "initials": "S",
+     "lastName": "Stephens"
+    },
+    {
+     "firstName": "Kerry J",
+     "fullName": "Stewart KJ",
+     "initials": "KJ",
+     "lastName": "Stewart"
+    },
+    {
+     "firstName": "LeeLana",
+     "fullName": "Thomas L",
+     "initials": "L",
+     "lastName": "Thomas"
+    },
+    {
+     "firstName": "Evonne",
+     "fullName": "Utsey E",
+     "initials": "E",
+     "lastName": "Utsey"
+    },
+    {
+     "firstName": "Paula",
+     "fullName": "Williamson P",
+     "initials": "P",
+     "lastName": "Williamson"
+    },
+    {
+     "firstName": "David S",
+     "fullName": "Schade DS",
+     "initials": "DS",
+     "lastName": "Schade"
+    },
+    {
+     "firstName": "Karwyn S",
+     "fullName": "Adams KS",
+     "initials": "KS",
+     "lastName": "Adams"
+    },
+    {
+     "firstName": "Janene L",
+     "fullName": "Canady JL",
+     "initials": "JL",
+     "lastName": "Canady"
+    },
+    {
+     "firstName": "Carolyn",
+     "fullName": "Johannes C",
+     "initials": "C",
+     "lastName": "Johannes"
+    },
+    {
+     "firstName": "Claire",
+     "fullName": "Hemphill C",
+     "initials": "C",
+     "lastName": "Hemphill"
+    },
+    {
+     "firstName": "Penny",
+     "fullName": "Hyde P",
+     "initials": "P",
+     "lastName": "Hyde"
+    },
+    {
+     "firstName": "Leslie F",
+     "fullName": "Atler LF",
+     "initials": "LF",
+     "lastName": "Atler"
+    },
+    {
+     "firstName": "Patrick J",
+     "fullName": "Boyle PJ",
+     "initials": "PJ",
+     "lastName": "Boyle"
+    },
+    {
+     "firstName": "Mark R",
+     "fullName": "Burge MR",
+     "initials": "MR",
+     "lastName": "Burge"
+    },
+    {
+     "firstName": "Lisa",
+     "fullName": "Chai L",
+     "initials": "L",
+     "lastName": "Chai"
+    },
+    {
+     "firstName": "Kathleen",
+     "fullName": "Colleran K",
+     "initials": "K",
+     "lastName": "Colleran"
+    },
+    {
+     "firstName": "Ateka",
+     "fullName": "Fondino A",
+     "initials": "A",
+     "lastName": "Fondino"
+    },
+    {
+     "firstName": "Ysela",
+     "fullName": "Gonzales Y",
+     "initials": "Y",
+     "lastName": "Gonzales"
+    },
+    {
+     "firstName": "Doris A",
+     "fullName": "Hernandez-McGinnis DA",
+     "initials": "DA",
+     "lastName": "Hernandez-McGinnis"
+    },
+    {
+     "firstName": "Patricia",
+     "fullName": "Katz P",
+     "initials": "P",
+     "lastName": "Katz"
+    },
+    {
+     "firstName": "Carolyn",
+     "fullName": "King C",
+     "initials": "C",
+     "lastName": "King"
+    },
+    {
+     "firstName": "Julia",
+     "fullName": "Middendorf J",
+     "initials": "J",
+     "lastName": "Middendorf"
+    },
+    {
+     "firstName": "Sofya",
+     "fullName": "Rubinchik S",
+     "initials": "S",
+     "lastName": "Rubinchik"
+    },
+    {
+     "firstName": "Willette",
+     "fullName": "Senter W",
+     "initials": "W",
+     "lastName": "Senter"
+    },
+    {
+     "firstName": "Harry",
+     "fullName": "Shamoon H",
+     "initials": "H",
+     "lastName": "Shamoon"
+    },
+    {
+     "firstName": "Janet O",
+     "fullName": "Brown JO",
+     "initials": "JO",
+     "lastName": "Brown"
+    },
+    {
+     "firstName": "Gilda",
+     "fullName": "Trandafirescu G",
+     "initials": "G",
+     "lastName": "Trandafirescu"
+    },
+    {
+     "firstName": "Danielle",
+     "fullName": "Powell D",
+     "initials": "D",
+     "lastName": "Powell"
+    },
+    {
+     "firstName": "Norica",
+     "fullName": "Tomuta N",
+     "initials": "N",
+     "lastName": "Tomuta"
+    },
+    {
+     "firstName": "Elsie",
+     "fullName": "Adorno E",
+     "initials": "E",
+     "lastName": "Adorno"
+    },
+    {
+     "firstName": "Liane",
+     "fullName": "Cox L",
+     "initials": "L",
+     "lastName": "Cox"
+    },
+    {
+     "firstName": "Helena",
+     "fullName": "Duffy H",
+     "initials": "H",
+     "lastName": "Duffy"
+    },
+    {
+     "firstName": "Samuel",
+     "fullName": "Engel S",
+     "initials": "S",
+     "lastName": "Engel"
+    },
+    {
+     "firstName": "Allison",
+     "fullName": "Friedler A",
+     "initials": "A",
+     "lastName": "Friedler"
+    },
+    {
+     "firstName": "Angela",
+     "fullName": "Goldstein A",
+     "initials": "A",
+     "lastName": "Goldstein"
+    },
+    {
+     "firstName": "Crystal J",
+     "fullName": "Howard-Century CJ",
+     "initials": "CJ",
+     "lastName": "Howard-Century"
+    },
+    {
+     "firstName": "Jennifer",
+     "fullName": "Lukin J",
+     "initials": "J",
+     "lastName": "Lukin"
+    },
+    {
+     "firstName": "Stacey",
+     "fullName": "Kloiber S",
+     "initials": "S",
+     "lastName": "Kloiber"
+    },
+    {
+     "firstName": "Nadege",
+     "fullName": "Longchamp N",
+     "initials": "N",
+     "lastName": "Longchamp"
+    },
+    {
+     "firstName": "Helen",
+     "fullName": "Martinez H",
+     "initials": "H",
+     "lastName": "Martinez"
+    },
+    {
+     "firstName": "Dorothy",
+     "fullName": "Pompi D",
+     "initials": "D",
+     "lastName": "Pompi"
+    },
+    {
+     "firstName": "Jonathan",
+     "fullName": "Scheindlin J",
+     "initials": "J",
+     "lastName": "Scheindlin"
+    },
+    {
+     "firstName": "Elissa",
+     "fullName": "Violino E",
+     "initials": "E",
+     "lastName": "Violino"
+    },
+    {
+     "firstName": "Elizabeth A",
+     "fullName": "Walker EA",
+     "initials": "EA",
+     "lastName": "Walker"
+    },
+    {
+     "firstName": "Judith",
+     "fullName": "Wylie-Rosett J",
+     "initials": "J",
+     "lastName": "Wylie-Rosett"
+    },
+    {
+     "firstName": "Elise",
+     "fullName": "Zimmerman E",
+     "initials": "E",
+     "lastName": "Zimmerman"
+    },
+    {
+     "firstName": "Joel",
+     "fullName": "Zonszein J",
+     "initials": "J",
+     "lastName": "Zonszein"
+    },
+    {
+     "firstName": "Trevor",
+     "fullName": "Orchard T",
+     "initials": "T",
+     "lastName": "Orchard"
+    },
+    {
+     "firstName": "Rena R",
+     "fullName": "Wing RR",
+     "initials": "RR",
+     "lastName": "Wing"
+    },
+    {
+     "firstName": "Susan",
+     "fullName": "Jeffries S",
+     "initials": "S",
+     "lastName": "Jeffries"
+    },
+    {
+     "firstName": "Gaye",
+     "fullName": "Koenning G",
+     "initials": "G",
+     "lastName": "Koenning"
+    },
+    {
+     "firstName": "M",
+     "fullName": "KayeKramer M",
+     "initials": "M",
+     "lastName": "KayeKramer"
+    },
+    {
+     "firstName": "Marie",
+     "fullName": "Smith M",
+     "initials": "M",
+     "lastName": "Smith"
+    },
+    {
+     "firstName": "Susan",
+     "fullName": "Barr S",
+     "initials": "S",
+     "lastName": "Barr"
+    },
+    {
+     "firstName": "Catherine",
+     "fullName": "Benchoff C",
+     "initials": "C",
+     "lastName": "Benchoff"
+    },
+    {
+     "firstName": "Miriam",
+     "fullName": "Boraz M",
+     "initials": "M",
+     "lastName": "Boraz"
+    },
+    {
+     "firstName": "Lisa",
+     "fullName": "Clifford L",
+     "initials": "L",
+     "lastName": "Clifford"
+    },
+    {
+     "firstName": "Rebecca",
+     "fullName": "Culyba R",
+     "initials": "R",
+     "lastName": "Culyba"
+    },
+    {
+     "firstName": "Marlene",
+     "fullName": "Frazier M",
+     "initials": "M",
+     "lastName": "Frazier"
+    },
+    {
+     "firstName": "Ryan",
+     "fullName": "Gilligan R",
+     "initials": "R",
+     "lastName": "Gilligan"
+    },
+    {
+     "firstName": "Stephanie",
+     "fullName": "Guimond S",
+     "initials": "S",
+     "lastName": "Guimond"
+    },
+    {
+     "firstName": "Susan",
+     "fullName": "Harrier S",
+     "initials": "S",
+     "lastName": "Harrier"
+    },
+    {
+     "firstName": "Louann",
+     "fullName": "Harris L",
+     "initials": "L",
+     "lastName": "Harris"
+    },
+    {
+     "firstName": "Andrea",
+     "fullName": "Kriska A",
+     "initials": "A",
+     "lastName": "Kriska"
+    },
+    {
+     "firstName": "Qurashia",
+     "fullName": "Manjoo Q",
+     "initials": "Q",
+     "lastName": "Manjoo"
+    },
+    {
+     "firstName": "Monica",
+     "fullName": "Mullen M",
+     "initials": "M",
+     "lastName": "Mullen"
+    },
+    {
+     "firstName": "Alicia",
+     "fullName": "Noel A",
+     "initials": "A",
+     "lastName": "Noel"
+    },
+    {
+     "firstName": "Amy",
+     "fullName": "Otto A",
+     "initials": "A",
+     "lastName": "Otto"
+    },
+    {
+     "firstName": "Jessica",
+     "fullName": "Pettigrew J",
+     "initials": "J",
+     "lastName": "Pettigrew"
+    },
+    {
+     "firstName": "Bonny",
+     "fullName": "Rockette-Wagner B",
+     "initials": "B",
+     "lastName": "Rockette-Wagner"
+    },
+    {
+     "firstName": "Debra",
+     "fullName": "Rubinstein D",
+     "initials": "D",
+     "lastName": "Rubinstein"
+    },
+    {
+     "firstName": "Linda",
+     "fullName": "Semler L",
+     "initials": "L",
+     "lastName": "Semler"
+    },
+    {
+     "firstName": "Cheryl F",
+     "fullName": "Smith CF",
+     "initials": "CF",
+     "lastName": "Smith"
+    },
+    {
+     "firstName": "Valerie",
+     "fullName": "Weinzierl V",
+     "initials": "V",
+     "lastName": "Weinzierl"
+    },
+    {
+     "firstName": "Katherine V",
+     "fullName": "Williams KV",
+     "initials": "KV",
+     "lastName": "Williams"
+    },
+    {
+     "firstName": "Tara",
+     "fullName": "Wilson T",
+     "initials": "T",
+     "lastName": "Wilson"
+    },
+    {
+     "firstName": "Bonnie",
+     "fullName": "Gillis B",
+     "initials": "B",
+     "lastName": "Gillis"
+    },
+    {
+     "firstName": "Marjorie K",
+     "fullName": "Mau MK",
+     "initials": "MK",
+     "lastName": "Mau"
+    },
+    {
+     "firstName": "Narleen K",
+     "fullName": "Baker-Ladao NK",
+     "initials": "NK",
+     "lastName": "Baker-Ladao"
+    },
+    {
+     "firstName": "John S",
+     "fullName": "Melish JS",
+     "initials": "JS",
+     "lastName": "Melish"
+    },
+    {
+     "firstName": "Richard F",
+     "fullName": "Arakaki RF",
+     "initials": "RF",
+     "lastName": "Arakaki"
+    },
+    {
+     "firstName": "Renee W",
+     "fullName": "Latimer RW",
+     "initials": "RW",
+     "lastName": "Latimer"
+    },
+    {
+     "firstName": "Mae K",
+     "fullName": "Isonaga MK",
+     "initials": "MK",
+     "lastName": "Isonaga"
+    },
+    {
+     "firstName": "Ralph",
+     "fullName": "Beddow R",
+     "initials": "R",
+     "lastName": "Beddow"
+    },
+    {
+     "firstName": "Nina E",
+     "fullName": "Bermudez NE",
+     "initials": "NE",
+     "lastName": "Bermudez"
+    },
+    {
+     "firstName": "Lorna",
+     "fullName": "Dias L",
+     "initials": "L",
+     "lastName": "Dias"
+    },
+    {
+     "firstName": "Jillian",
+     "fullName": "Inouye J",
+     "initials": "J",
+     "lastName": "Inouye"
+    },
+    {
+     "firstName": "Kathy",
+     "fullName": "Mikami K",
+     "initials": "K",
+     "lastName": "Mikami"
+    },
+    {
+     "firstName": "Pharis",
+     "fullName": "Mohideen P",
+     "initials": "P",
+     "lastName": "Mohideen"
+    },
+    {
+     "firstName": "Sharon K",
+     "fullName": "Odom SK",
+     "initials": "SK",
+     "lastName": "Odom"
+    },
+    {
+     "firstName": "Raynette U",
+     "fullName": "Perry RU",
+     "initials": "RU",
+     "lastName": "Perry"
+    },
+    {
+     "firstName": "Robin E",
+     "fullName": "Yamamoto RE",
+     "initials": "RE",
+     "lastName": "Yamamoto"
+    },
+    {
+     "firstName": "William C",
+     "fullName": "Knowler WC",
+     "initials": "WC",
+     "lastName": "Knowler"
+    },
+    {
+     "firstName": "Robert L",
+     "fullName": "Hanson RL",
+     "initials": "RL",
+     "lastName": "Hanson"
+    },
+    {
+     "firstName": "Harelda",
+     "fullName": "Anderson H",
+     "initials": "H",
+     "lastName": "Anderson"
+    },
+    {
+     "firstName": "Norman",
+     "fullName": "Cooeyate N",
+     "initials": "N",
+     "lastName": "Cooeyate"
+    },
+    {
+     "firstName": "Charlotte",
+     "fullName": "Dodge C",
+     "initials": "C",
+     "lastName": "Dodge"
+    },
+    {
+     "firstName": "Mary A",
+     "fullName": "Hoskin MA",
+     "initials": "MA",
+     "lastName": "Hoskin"
+    },
+    {
+     "firstName": "Carol A",
+     "fullName": "Percy CA",
+     "initials": "CA",
+     "lastName": "Percy"
+    },
+    {
+     "firstName": "Alvera",
+     "fullName": "Enote A",
+     "initials": "A",
+     "lastName": "Enote"
+    },
+    {
+     "firstName": "Camille",
+     "fullName": "Natewa C",
+     "initials": "C",
+     "lastName": "Natewa"
+    },
+    {
+     "firstName": "Kelly J",
+     "fullName": "Acton KJ",
+     "initials": "KJ",
+     "lastName": "Acton"
+    },
+    {
+     "firstName": "Vickie L",
+     "fullName": "Andre VL",
+     "initials": "VL",
+     "lastName": "Andre"
+    },
+    {
+     "firstName": "Rosalyn",
+     "fullName": "Barber R",
+     "initials": "R",
+     "lastName": "Barber"
+    },
+    {
+     "firstName": "Shandiin",
+     "fullName": "Begay S",
+     "initials": "S",
+     "lastName": "Begay"
+    },
+    {
+     "firstName": "Peter H",
+     "fullName": "Bennett PH",
+     "initials": "PH",
+     "lastName": "Bennett"
+    },
+    {
+     "firstName": "Evelyn C",
+     "fullName": "Bird EC",
+     "initials": "EC",
+     "lastName": "Bird"
+    },
+    {
+     "firstName": "Brenda A",
+     "fullName": "Broussard BA",
+     "initials": "BA",
+     "lastName": "Broussard"
+    },
+    {
+     "firstName": "Brian C",
+     "fullName": "Bucca BC",
+     "initials": "BC",
+     "lastName": "Bucca"
+    },
+    {
+     "firstName": "Marcella",
+     "fullName": "Chavez M",
+     "initials": "M",
+     "lastName": "Chavez"
+    },
+    {
+     "firstName": "Sherron",
+     "fullName": "Cook S",
+     "initials": "S",
+     "lastName": "Cook"
+    },
+    {
+     "firstName": "Jeff",
+     "fullName": "Curtis J",
+     "initials": "J",
+     "lastName": "Curtis"
+    },
+    {
+     "firstName": "Tara",
+     "fullName": "Dacawyma T",
+     "initials": "T",
+     "lastName": "Dacawyma"
+    },
+    {
+     "firstName": "Matthew S",
+     "fullName": "Doughty MS",
+     "initials": "MS",
+     "lastName": "Doughty"
+    },
+    {
+     "firstName": "Roberta",
+     "fullName": "Duncan R",
+     "initials": "R",
+     "lastName": "Duncan"
+    },
+    {
+     "firstName": "Cyndy",
+     "fullName": "Edgerton C",
+     "initials": "C",
+     "lastName": "Edgerton"
+    },
+    {
+     "firstName": "Jacqueline M",
+     "fullName": "Ghahate JM",
+     "initials": "JM",
+     "lastName": "Ghahate"
+    },
+    {
+     "firstName": "Justin",
+     "fullName": "Glass J",
+     "initials": "J",
+     "lastName": "Glass"
+    },
+    {
+     "firstName": "Martia",
+     "fullName": "Glass M",
+     "initials": "M",
+     "lastName": "Glass"
+    },
+    {
+     "firstName": "Dorothy",
+     "fullName": "Gohdes D",
+     "initials": "D",
+     "lastName": "Gohdes"
+    },
+    {
+     "firstName": "Wendy",
+     "fullName": "Grant W",
+     "initials": "W",
+     "lastName": "Grant"
+    },
+    {
+     "firstName": "Ellie",
+     "fullName": "Horse E",
+     "initials": "E",
+     "lastName": "Horse"
+    },
+    {
+     "firstName": "Louise E",
+     "fullName": "Ingraham LE",
+     "initials": "LE",
+     "lastName": "Ingraham"
+    },
+    {
+     "firstName": "Merry",
+     "fullName": "Jackson M",
+     "initials": "M",
+     "lastName": "Jackson"
+    },
+    {
+     "firstName": "Priscilla",
+     "fullName": "Jay P",
+     "initials": "P",
+     "lastName": "Jay"
+    },
+    {
+     "firstName": "Roylen S",
+     "fullName": "Kaskalla RS",
+     "initials": "RS",
+     "lastName": "Kaskalla"
+    },
+    {
+     "firstName": "Karen",
+     "fullName": "Kavena K",
+     "initials": "K",
+     "lastName": "Kavena"
+    },
+    {
+     "firstName": "David",
+     "fullName": "Kessler D",
+     "initials": "D",
+     "lastName": "Kessler"
+    },
+    {
+     "firstName": "Kathleen M",
+     "fullName": "Kobus KM",
+     "initials": "KM",
+     "lastName": "Kobus"
+    },
+    {
+     "firstName": "Jonathan",
+     "fullName": "Krakoff J",
+     "initials": "J",
+     "lastName": "Krakoff"
+    },
+    {
+     "firstName": "Jason",
+     "fullName": "Kurland J",
+     "initials": "J",
+     "lastName": "Kurland"
+    },
+    {
+     "firstName": "Catherine",
+     "fullName": "Manus C",
+     "initials": "C",
+     "lastName": "Manus"
+    },
+    {
+     "firstName": "Cherie",
+     "fullName": "McCabe C",
+     "initials": "C",
+     "lastName": "McCabe"
+    },
+    {
+     "firstName": "Sara",
+     "fullName": "Michaels S",
+     "initials": "S",
+     "lastName": "Michaels"
+    },
+    {
+     "firstName": "Tina",
+     "fullName": "Morgan T",
+     "initials": "T",
+     "lastName": "Morgan"
+    },
+    {
+     "firstName": "Yolanda",
+     "fullName": "Nashboo Y",
+     "initials": "Y",
+     "lastName": "Nashboo"
+    },
+    {
+     "firstName": "Julie A",
+     "fullName": "Nelson JA",
+     "initials": "JA",
+     "lastName": "Nelson"
+    },
+    {
+     "firstName": "Steven",
+     "fullName": "Poirier S",
+     "initials": "S",
+     "lastName": "Poirier"
+    },
+    {
+     "firstName": "Evette",
+     "fullName": "Polczynski E",
+     "initials": "E",
+     "lastName": "Polczynski"
+    },
+    {
+     "firstName": "Christopher",
+     "fullName": "Piromalli C",
+     "initials": "C",
+     "lastName": "Piromalli"
+    },
+    {
+     "firstName": "Mike",
+     "fullName": "Reidy M",
+     "initials": "M",
+     "lastName": "Reidy"
+    },
+    {
+     "firstName": "Jeanine",
+     "fullName": "Roumain J",
+     "initials": "J",
+     "lastName": "Roumain"
+    },
+    {
+     "firstName": "Debra",
+     "fullName": "Rowse D",
+     "initials": "D",
+     "lastName": "Rowse"
+    },
+    {
+     "firstName": "Robert J",
+     "fullName": "Roy RJ",
+     "initials": "RJ",
+     "lastName": "Roy"
+    },
+    {
+     "firstName": "Sandra",
+     "fullName": "Sangster S",
+     "initials": "S",
+     "lastName": "Sangster"
+    },
+    {
+     "firstName": "Janet",
+     "fullName": "Sewenemewa J",
+     "initials": "J",
+     "lastName": "Sewenemewa"
+    },
+    {
+     "firstName": "Miranda",
+     "fullName": "Smart M",
+     "initials": "M",
+     "lastName": "Smart"
+    },
+    {
+     "firstName": "Chelsea",
+     "fullName": "Spencer C",
+     "initials": "C",
+     "lastName": "Spencer"
+    },
+    {
+     "firstName": "Darryl",
+     "fullName": "Tonemah D",
+     "initials": "D",
+     "lastName": "Tonemah"
+    },
+    {
+     "firstName": "Rachel",
+     "fullName": "Williams R",
+     "initials": "R",
+     "lastName": "Williams"
+    },
+    {
+     "firstName": "Charlton",
+     "fullName": "Wilson C",
+     "initials": "C",
+     "lastName": "Wilson"
+    },
+    {
+     "firstName": "Michelle",
+     "fullName": "Yazzie M",
+     "initials": "M",
+     "lastName": "Yazzie"
+    },
+    {
+     "firstName": "Raymond",
+     "fullName": "Bain R",
+     "initials": "R",
+     "lastName": "Bain"
+    },
+    {
+     "firstName": "Sarah",
+     "fullName": "Fowler S",
+     "initials": "S",
+     "lastName": "Fowler"
+    },
+    {
+     "firstName": "Michael D",
+     "fullName": "Larsen MD",
+     "initials": "MD",
+     "lastName": "Larsen"
+    },
+    {
+     "firstName": "Kathleen",
+     "fullName": "Jablonski K",
+     "initials": "K",
+     "lastName": "Jablonski"
+    },
+    {
+     "firstName": "Tina",
+     "fullName": "Brenneman T",
+     "initials": "T",
+     "lastName": "Brenneman"
+    },
+    {
+     "firstName": "Sharon L",
+     "fullName": "Edelstein SL",
+     "initials": "SL",
+     "lastName": "Edelstein"
+    },
+    {
+     "firstName": "Solome",
+     "fullName": "Abebe S",
+     "initials": "S",
+     "lastName": "Abebe"
+    },
+    {
+     "firstName": "Julie",
+     "fullName": "Bamdad J",
+     "initials": "J",
+     "lastName": "Bamdad"
+    },
+    {
+     "firstName": "Melanie",
+     "fullName": "Barkalow M",
+     "initials": "M",
+     "lastName": "Barkalow"
+    },
+    {
+     "firstName": "Joel",
+     "fullName": "Bethepu J",
+     "initials": "J",
+     "lastName": "Bethepu"
+    },
+    {
+     "firstName": "Tsedenia",
+     "fullName": "Bezabeh T",
+     "initials": "T",
+     "lastName": "Bezabeh"
+    },
+    {
+     "firstName": "Anna",
+     "fullName": "Bowers A",
+     "initials": "A",
+     "lastName": "Bowers"
+    },
+    {
+     "firstName": "Nicole",
+     "fullName": "Butler N",
+     "initials": "N",
+     "lastName": "Butler"
+    },
+    {
+     "firstName": "Jackie",
+     "fullName": "Callaghan J",
+     "initials": "J",
+     "lastName": "Callaghan"
+    },
+    {
+     "firstName": "Caitlin E",
+     "fullName": "Carter CE",
+     "initials": "CE",
+     "lastName": "Carter"
+    },
+    {
+     "firstName": "Costas",
+     "fullName": "Christophi C",
+     "initials": "C",
+     "lastName": "Christophi"
+    },
+    {
+     "firstName": "Gregory M",
+     "fullName": "Dwyer GM",
+     "initials": "GM",
+     "lastName": "Dwyer"
+    },
+    {
+     "firstName": "Mary",
+     "fullName": "Foulkes M",
+     "initials": "M",
+     "lastName": "Foulkes"
+    },
+    {
+     "firstName": "Yuping",
+     "fullName": "Gao Y",
+     "initials": "Y",
+     "lastName": "Gao"
+    },
+    {
+     "firstName": "Robert",
+     "fullName": "Gooding R",
+     "initials": "R",
+     "lastName": "Gooding"
+    },
+    {
+     "firstName": "Adrienne",
+     "fullName": "Gottlieb A",
+     "initials": "A",
+     "lastName": "Gottlieb"
+    },
+    {
+     "firstName": "Kristina L",
+     "fullName": "Grimes KL",
+     "initials": "KL",
+     "lastName": "Grimes"
+    },
+    {
+     "firstName": "Nisha",
+     "fullName": "Grover-Fairchild N",
+     "initials": "N",
+     "lastName": "Grover-Fairchild"
+    },
+    {
+     "firstName": "Lori",
+     "fullName": "Haffner L",
+     "initials": "L",
+     "lastName": "Haffner"
+    },
+    {
+     "firstName": "Heather",
+     "fullName": "Hoffman H",
+     "initials": "H",
+     "lastName": "Hoffman"
+    },
+    {
+     "firstName": "Steve",
+     "fullName": "Jones S",
+     "initials": "S",
+     "lastName": "Jones"
+    },
+    {
+     "firstName": "Tara L",
+     "fullName": "Jones TL",
+     "initials": "TL",
+     "lastName": "Jones"
+    },
+    {
+     "firstName": "Richard",
+     "fullName": "Katz R",
+     "initials": "R",
+     "lastName": "Katz"
+    },
+    {
+     "firstName": "Preethy",
+     "fullName": "Kolinjivadi P",
+     "initials": "P",
+     "lastName": "Kolinjivadi"
+    },
+    {
+     "firstName": "John M",
+     "fullName": "Lachin JM",
+     "initials": "JM",
+     "lastName": "Lachin"
+    },
+    {
+     "firstName": "Yong",
+     "fullName": "Ma Y",
+     "initials": "Y",
+     "lastName": "Ma"
+    },
+    {
+     "firstName": "Pamela",
+     "fullName": "Mucik P",
+     "initials": "P",
+     "lastName": "Mucik"
+    },
+    {
+     "firstName": "Robert",
+     "fullName": "Orlosky R",
+     "initials": "R",
+     "lastName": "Orlosky"
+    },
+    {
+     "firstName": "Qing",
+     "fullName": "Pan Q",
+     "initials": "Q",
+     "lastName": "Pan"
+    },
+    {
+     "firstName": "Susan",
+     "fullName": "Reamer S",
+     "initials": "S",
+     "lastName": "Reamer"
+    },
+    {
+     "firstName": "James",
+     "fullName": "Rochon J",
+     "initials": "J",
+     "lastName": "Rochon"
+    },
+    {
+     "firstName": "Alla",
+     "fullName": "Sapozhnikova A",
+     "initials": "A",
+     "lastName": "Sapozhnikova"
+    },
+    {
+     "firstName": "Hanna",
+     "fullName": "Sherif H",
+     "initials": "H",
+     "lastName": "Sherif"
+    },
+    {
+     "firstName": "Charlotte",
+     "fullName": "Stimpson C",
+     "initials": "C",
+     "lastName": "Stimpson"
+    },
+    {
+     "firstName": "Fredricka",
+     "fullName": "Walker-Murray F",
+     "initials": "F",
+     "lastName": "Walker-Murray"
+    },
+    {
+     "firstName": "Lindsay",
+     "fullName": "Doherty L",
+     "initials": "L",
+     "lastName": "Doherty"
+    },
+    {
+     "firstName": "Audrey",
+     "fullName": "McMaster A",
+     "initials": "A",
+     "lastName": "McMaster"
+    },
+    {
+     "firstName": "Rhea",
+     "fullName": "Mundra R",
+     "initials": "R",
+     "lastName": "Mundra"
+    },
+    {
+     "firstName": "Hannah",
+     "fullName": "Rapoport H",
+     "initials": "H",
+     "lastName": "Rapoport"
+    },
+    {
+     "firstName": "Nolan",
+     "fullName": "Kuenster N",
+     "initials": "N",
+     "lastName": "Kuenster"
+    },
+    {
+     "firstName": "Santica",
+     "fullName": "Marcovina S",
+     "initials": "S",
+     "lastName": "Marcovina"
+    },
+    {
+     "firstName": "F",
+     "fullName": "AlanAldrich F",
+     "initials": "F",
+     "lastName": "AlanAldrich"
+    },
+    {
+     "firstName": "Jessica",
+     "fullName": "Harting J",
+     "initials": "J",
+     "lastName": "Harting"
+    },
+    {
+     "firstName": "John",
+     "fullName": "Albers J",
+     "initials": "J",
+     "lastName": "Albers"
+    },
+    {
+     "firstName": "Greg",
+     "fullName": "Strylewicz G",
+     "initials": "G",
+     "lastName": "Strylewicz"
+    },
+    {
+     "firstName": "Robert",
+     "fullName": "Janicek R",
+     "initials": "R",
+     "lastName": "Janicek"
+    },
+    {
+     "firstName": "Anthony",
+     "fullName": "Killeen A",
+     "initials": "A",
+     "lastName": "Killeen"
+    },
+    {
+     "firstName": "Deanna",
+     "fullName": "Gabrielson D",
+     "initials": "D",
+     "lastName": "Gabrielson"
+    },
+    {
+     "firstName": "R",
+     "fullName": "Eastman R",
+     "initials": "R",
+     "lastName": "Eastman"
+    },
+    {
+     "firstName": "Judith",
+     "fullName": "Fradkin J",
+     "initials": "J",
+     "lastName": "Fradkin"
+    },
+    {
+     "firstName": "Sanford",
+     "fullName": "Garfield S",
+     "initials": "S",
+     "lastName": "Garfield"
+    },
+    {
+     "firstName": "Christine",
+     "fullName": "Lee C",
+     "initials": "C",
+     "lastName": "Lee"
+    },
+    {
+     "firstName": "Edward",
+     "fullName": "Gregg E",
+     "initials": "E",
+     "lastName": "Gregg"
+    },
+    {
+     "firstName": "Ping",
+     "fullName": "Zhang P",
+     "initials": "P",
+     "lastName": "Zhang"
+    },
+    {
+     "firstName": "Dan",
+     "fullName": "O'Leary D",
+     "initials": "D",
+     "lastName": "O'Leary"
+    },
+    {
+     "firstName": "Gregory",
+     "fullName": "Evans G",
+     "initials": "G",
+     "lastName": "Evans"
+    },
+    {
+     "firstName": "Matthew",
+     "fullName": "Budoff M",
+     "initials": "M",
+     "lastName": "Budoff"
+    },
+    {
+     "firstName": "Chris",
+     "fullName": "Dailing C",
+     "initials": "C",
+     "lastName": "Dailing"
+    },
+    {
+     "firstName": "Elizabeth",
+     "fullName": "Stamm E",
+     "initials": "E",
+     "lastName": "Stamm"
+    },
+    {
+     "firstName": "Ann",
+     "fullName": "Schwartz A",
+     "initials": "A",
+     "lastName": "Schwartz"
+    },
+    {
+     "firstName": "Caroline",
+     "fullName": "Navy C",
+     "initials": "C",
+     "lastName": "Navy"
+    },
+    {
+     "firstName": "Lisa",
+     "fullName": "Palermo L",
+     "initials": "L",
+     "lastName": "Palermo"
+    },
+    {
+     "firstName": "Pentti",
+     "fullName": "Rautaharju P",
+     "initials": "P",
+     "lastName": "Rautaharju"
+    },
+    {
+     "firstName": "Ronald J",
+     "fullName": "Prineas RJ",
+     "initials": "RJ",
+     "lastName": "Prineas"
+    },
+    {
+     "firstName": "Teresa",
+     "fullName": "Alexander T",
+     "initials": "T",
+     "lastName": "Alexander"
+    },
+    {
+     "firstName": "Charles",
+     "fullName": "Campbell C",
+     "initials": "C",
+     "lastName": "Campbell"
+    },
+    {
+     "firstName": "Sharon",
+     "fullName": "Hall S",
+     "initials": "S",
+     "lastName": "Hall"
+    },
+    {
+     "firstName": "Yabing",
+     "fullName": "Li Y",
+     "initials": "Y",
+     "lastName": "Li"
+    },
+    {
+     "firstName": "Margaret",
+     "fullName": "Mills M",
+     "initials": "M",
+     "lastName": "Mills"
+    },
+    {
+     "firstName": "Nancy",
+     "fullName": "Pemberton N",
+     "initials": "N",
+     "lastName": "Pemberton"
+    },
+    {
+     "firstName": "Farida",
+     "fullName": "Rautaharju F",
+     "initials": "F",
+     "lastName": "Rautaharju"
+    },
+    {
+     "firstName": "Zhuming",
+     "fullName": "Zhang Z",
+     "initials": "Z",
+     "lastName": "Zhang"
+    },
+    {
+     "firstName": "Elsayed Z",
+     "fullName": "Soliman EZ",
+     "initials": "EZ",
+     "lastName": "Soliman"
+    },
+    {
+     "firstName": "Julie",
+     "fullName": "Hu J",
+     "initials": "J",
+     "lastName": "Hu"
+    },
+    {
+     "firstName": "Susan",
+     "fullName": "Hensley S",
+     "initials": "S",
+     "lastName": "Hensley"
+    },
+    {
+     "firstName": "Lisa",
+     "fullName": "Keasler L",
+     "initials": "L",
+     "lastName": "Keasler"
+    },
+    {
+     "firstName": "Tonya",
+     "fullName": "Taylor T",
+     "initials": "T",
+     "lastName": "Taylor"
+    },
+    {
+     "firstName": "Barbara",
+     "fullName": "Blodi B",
+     "initials": "B",
+     "lastName": "Blodi"
+    },
+    {
+     "firstName": "Ronald",
+     "fullName": "Danis R",
+     "initials": "R",
+     "lastName": "Danis"
+    },
+    {
+     "firstName": "Matthew",
+     "fullName": "Davis M",
+     "initials": "M",
+     "lastName": "Davis"
+    },
+    {
+     "firstName": "Larry",
+     "fullName": "Hubbard L",
+     "initials": "L",
+     "lastName": "Hubbard"
+    },
+    {
+     "firstName": "Ryan",
+     "fullName": "Endres R",
+     "initials": "R",
+     "lastName": "Endres"
+    },
+    {
+     "firstName": "Deborah",
+     "fullName": "Elsas D",
+     "initials": "D",
+     "lastName": "Elsas"
+    },
+    {
+     "firstName": "Samantha",
+     "fullName": "Johnson S",
+     "initials": "S",
+     "lastName": "Johnson"
+    },
+    {
+     "firstName": "Dawn",
+     "fullName": "Myers D",
+     "initials": "D",
+     "lastName": "Myers"
+    },
+    {
+     "firstName": "Nancy",
+     "fullName": "Barrett N",
+     "initials": "N",
+     "lastName": "Barrett"
+    },
+    {
+     "firstName": "Heather",
+     "fullName": "Baumhauer H",
+     "initials": "H",
+     "lastName": "Baumhauer"
+    },
+    {
+     "firstName": "Wendy",
+     "fullName": "Benz W",
+     "initials": "W",
+     "lastName": "Benz"
+    },
+    {
+     "firstName": "Holly",
+     "fullName": "Cohn H",
+     "initials": "H",
+     "lastName": "Cohn"
+    },
+    {
+     "firstName": "Ellie",
+     "fullName": "Corkery E",
+     "initials": "E",
+     "lastName": "Corkery"
+    },
+    {
+     "firstName": "Kristi",
+     "fullName": "Dohm K",
+     "initials": "K",
+     "lastName": "Dohm"
+    },
+    {
+     "firstName": "Amitha",
+     "fullName": "Domalpally A",
+     "initials": "A",
+     "lastName": "Domalpally"
+    },
+    {
+     "firstName": "Vonnie",
+     "fullName": "Gama V",
+     "initials": "V",
+     "lastName": "Gama"
+    },
+    {
+     "firstName": "Anne",
+     "fullName": "Goulding A",
+     "initials": "A",
+     "lastName": "Goulding"
+    },
+    {
+     "firstName": "Andy",
+     "fullName": "Ewen A",
+     "initials": "A",
+     "lastName": "Ewen"
+    },
+    {
+     "firstName": "Cynthia",
+     "fullName": "Hurtenbach C",
+     "initials": "C",
+     "lastName": "Hurtenbach"
+    },
+    {
+     "firstName": "Daniel",
+     "fullName": "Lawrence D",
+     "initials": "D",
+     "lastName": "Lawrence"
+    },
+    {
+     "firstName": "Kyle",
+     "fullName": "McDaniel K",
+     "initials": "K",
+     "lastName": "McDaniel"
+    },
+    {
+     "firstName": "Jeong",
+     "fullName": "Pak J",
+     "initials": "J",
+     "lastName": "Pak"
+    },
+    {
+     "firstName": "James",
+     "fullName": "Reimers J",
+     "initials": "J",
+     "lastName": "Reimers"
+    },
+    {
+     "firstName": "Ruth",
+     "fullName": "Shaw R",
+     "initials": "R",
+     "lastName": "Shaw"
+    },
+    {
+     "firstName": "Maria",
+     "fullName": "Swift M",
+     "initials": "M",
+     "lastName": "Swift"
+    },
+    {
+     "firstName": "Pamela",
+     "fullName": "Vargo P",
+     "initials": "P",
+     "lastName": "Vargo"
+    },
+    {
+     "firstName": "Sheila",
+     "fullName": "Watson S",
+     "initials": "S",
+     "lastName": "Watson"
+    },
+    {
+     "firstName": "Jennifer",
+     "fullName": "Manly J",
+     "initials": "J",
+     "lastName": "Manly"
+    },
+    {
+     "firstName": "Elizabeth",
+     "fullName": "Mayer-Davis E",
+     "initials": "E",
+     "lastName": "Mayer-Davis"
+    },
+    {
+     "firstName": "Robert R",
+     "fullName": "Moran RR",
+     "initials": "RR",
+     "lastName": "Moran"
+    },
+    {
+     "firstName": "Ted",
+     "fullName": "Ganiats T",
+     "initials": "T",
+     "lastName": "Ganiats"
+    },
+    {
+     "firstName": "Kristin",
+     "fullName": "David K",
+     "initials": "K",
+     "lastName": "David"
+    },
+    {
+     "firstName": "Andrew J",
+     "fullName": "Sarkin AJ",
+     "initials": "AJ",
+     "lastName": "Sarkin"
+    },
+    {
+     "firstName": "Erik",
+     "fullName": "Groessl E",
+     "initials": "E",
+     "lastName": "Groessl"
+    },
+    {
+     "firstName": "Naomi",
+     "fullName": "Katzir N",
+     "initials": "N",
+     "lastName": "Katzir"
+    },
+    {
+     "firstName": "Helen",
+     "fullName": "Chong H",
+     "initials": "H",
+     "lastName": "Chong"
+    },
+    {
+     "firstName": "William H",
+     "fullName": "Herman WH",
+     "initials": "WH",
+     "lastName": "Herman"
+    },
+    {
+     "firstName": "Michael",
+     "fullName": "Brändle M",
+     "initials": "M",
+     "lastName": "Brändle"
+    },
+    {
+     "firstName": "Morton B",
+     "fullName": "Brown MB",
+     "initials": "MB",
+     "lastName": "Brown"
+    },
+    {
+     "firstName": "Toni I",
+     "fullName": "Pollin TI",
+     "initials": "TI",
+     "lastName": "Pollin"
+    },
+    {
+     "firstName": "Alan R",
+     "fullName": "Shuldiner AR",
+     "initials": "AR",
+     "lastName": "Shuldiner"
+    },
+    {
+     "firstName": "Paul W",
+     "fullName": "Franks PW",
+     "initials": "PW",
+     "lastName": "Franks"
+    },
+    {
+     "firstName": "Marie-France",
+     "fullName": "Hivert MF",
+     "initials": "MF",
+     "lastName": "Hivert"
+    }
+   ]
+  },
+  "isOpenAccess": "N",
+  "journalInfo": {
+   "dateOfPublication": "2026 Jun",
+   "journal": {
+    "essn": "1538-3598",
+    "isoabbreviation": "JAMA",
+    "issn": "0098-7484",
+    "medlineAbbreviation": "JAMA",
+    "nlmid": "7501160",
+    "title": "JAMA"
+   },
+   "journalIssueId": 4204478,
+   "monthOfPublication": 6,
+   "printPublicationDate": "2026-06-01",
+   "yearOfPublication": 2026
+  },
+  "language": "eng",
+  "nihAuthMan": "N",
+  "pmid": "42295772",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+   "pubType": [
+    "Journal Article"
+   ]
+  },
+  "pubYear": "2026",
+  "publicationStatus": "aheadofprint",
+  "source": "MED",
+  "subsetList": {
+   "subset": [
+    {
+     "code": "IM",
+     "name": "Index Medicus"
+    }
+   ]
+  },
+  "title": "Lifestyle and Metformin Interventions and Risk of Multimorbidity in Adults With Prediabetes.",
+  "tmAccessionTypeList": {
+   "accessionType": [
+    "nct"
+   ]
+  }
+ }
+}

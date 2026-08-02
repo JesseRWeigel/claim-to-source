@@ -196,6 +196,11 @@ class SourceProfile:
     reports_absolute: bool = False
     null_result: bool = False
     null_quote: str = ""
+    # Every sentence that reports a null finding, not only the first. An abstract can
+    # report a null result for one arm and a positive result for another, and picking the
+    # first one made the tool accuse an NIH press release of contradicting its own source
+    # when the null sentence was about the arm the release never mentioned.
+    null_quotes: tuple = ()
     notes: tuple = field(default_factory=tuple)
 
     @property
@@ -357,10 +362,10 @@ def profile_source(record: SourceRecord) -> SourceProfile:
         _PER_N_RE.search(text)
     )
 
-    null_q = ""
-    m = NULL_RESULT_RE.search(text)
-    if m:
-        null_q = quote_for(text, NULL_RESULT_RE.pattern)
+    null_qs = tuple(
+        sent for sent in sentences(text) if NULL_RESULT_RE.search(sent)
+    )
+    null_q = null_qs[0] if null_qs else ""
 
     return SourceProfile(
         record=record,
@@ -379,4 +384,5 @@ def profile_source(record: SourceRecord) -> SourceProfile:
         reports_absolute=reports_absolute,
         null_result=bool(null_q),
         null_quote=null_q,
+        null_quotes=null_qs,
     )
