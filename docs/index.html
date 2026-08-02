@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>claim-to-source: does the study actually say that?</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #fbfaf7; --fg: #1a1a19; --muted: #5d5c57; --line: #d9d6cd;
+  --card: #ffffff; --quote: #f2efe8;
+  --ok: #1f6b3a; --bad: #a3271f; --unk: #8a6100;
+  --okbg: #e7f2e9; --badbg: #fbe9e7; --unkbg: #fdf3dd;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14161a; --fg: #e9e7e2; --muted: #a2a49f; --line: #2f333a;
+    --card: #1b1e23; --quote: #22262c;
+    --ok: #7fce9a; --bad: #ff9c90; --unk: #e8c265;
+    --okbg: #1a2a20; --badbg: #2c1c1a; --unkbg: #2b2415;
+  }
+}
+:root[data-theme="light"] {
+  --bg: #fbfaf7; --fg: #1a1a19; --muted: #5d5c57; --line: #d9d6cd;
+  --card: #ffffff; --quote: #f2efe8;
+  --ok: #1f6b3a; --bad: #a3271f; --unk: #8a6100;
+  --okbg: #e7f2e9; --badbg: #fbe9e7; --unkbg: #fdf3dd;
+}
+:root[data-theme="dark"] {
+  --bg: #14161a; --fg: #e9e7e2; --muted: #a2a49f; --line: #2f333a;
+  --card: #1b1e23; --quote: #22262c;
+  --ok: #7fce9a; --bad: #ff9c90; --unk: #e8c265;
+  --okbg: #1a2a20; --badbg: #2c1c1a; --unkbg: #2b2415;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 1.4rem 1rem 4rem; background: var(--bg); color: var(--fg);
+  font: 16px/1.6 ui-serif, Georgia, "Times New Roman", serif;
+}
+main { max-width: 46rem; margin: 0 auto; }
+h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 .3rem; }
+h2 { font-size: 1.15rem; margin: 2.4rem 0 .6rem; border-bottom: 1px solid var(--line);
+     padding-bottom: .3rem; }
+h3 { font-size: 1rem; margin: 1.6rem 0 .4rem; }
+p, li { max-width: 42rem; }
+/* A single unbroken URL sets a min-content width wider than the viewport. The element's
+   own rect still fits, so a getBoundingClientRect probe sees nothing while the root
+   scroll area grows. Found at 390px: scrollWidth 703 against clientWidth 390. */
+p, li, blockquote, .meta, dd { overflow-wrap: anywhere; }
+a { color: inherit; }
+code, .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+              font-size: .86em; }
+.sub { color: var(--muted); margin-top: 0; }
+.bar { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center;
+       margin: 1rem 0 1.6rem; }
+button {
+  font: inherit; padding: .35rem .8rem; border: 1px solid var(--line);
+  border-radius: 999px; background: var(--card); color: var(--fg); cursor: pointer;
+}
+.legend { display: grid; gap: .5rem; margin: 1rem 0; padding: 0; list-style: none; }
+.legend li { display: flex; gap: .6rem; align-items: baseline; }
+.tag {
+  display: inline-block; font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: .72rem; letter-spacing: .06em; padding: .12rem .5rem; border-radius: .3rem;
+  border: 1px solid currentColor; white-space: nowrap; flex: none;
+}
+.tag.ok { color: var(--ok); background: var(--okbg); }
+.tag.bad { color: var(--bad); background: var(--badbg); }
+.tag.unk { color: var(--unk); background: var(--unkbg); }
+.article { border: 1px solid var(--line); border-radius: .6rem; background: var(--card);
+           padding: .9rem 1rem; margin: 1rem 0; }
+.article > h3 { margin-top: 0; }
+.counts { color: var(--muted); font-size: .9rem; margin: .2rem 0 .8rem; }
+.claim { border-left: 3px solid var(--line); padding: .1rem 0 .1rem .8rem;
+         margin: .9rem 0; }
+.claim.bad { border-left-color: var(--bad); border-left-style: solid; }
+.claim.unk { border-left-color: var(--unk); border-left-style: dashed; }
+.claim.ok { border-left-color: var(--ok); border-left-style: double; border-left-width: 4px; }
+.claim p { margin: .35rem 0; }
+.said { font-style: italic; }
+blockquote { margin: .4rem 0; padding: .5rem .7rem; background: var(--quote);
+             border-radius: .35rem; font-size: .92rem; }
+.meta { color: var(--muted); font-size: .85rem; overflow-wrap: anywhere; }
+.numbers { overflow-x: auto; }
+.numbers table { border-collapse: collapse; font-size: .88rem; min-width: 24rem; }
+.numbers th, .numbers td { border: 1px solid var(--line); padding: .3rem .55rem;
+                           text-align: left; white-space: nowrap; }
+.footnote { color: var(--muted); font-size: .9rem; }
+#totals { font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+<h1>Does the study actually say that?</h1>
+<p class="sub">claim-to-source reads a health article, resolves the studies it cites
+through Europe PMC, and reports what each cited paper does and does not support.</p>
+
+<div class="bar">
+  <button id="theme" type="button">switch theme</button>
+  <span class="meta" id="sources">&hellip;</span>
+</div>
+
+<h2>The distinction the tool exists to protect</h2>
+<p>Three outcomes, and only one of them is a criticism of the article.</p>
+<ul class="legend">
+  <li><span class="tag ok">= SUPPORTED</span>
+      <span>the cited paper says this, and none of the named failure modes fired.</span></li>
+  <li><span class="tag bad">x NOT SUPPORTED</span>
+      <span>the tool read the source and found a specific, named mismatch. Every one of
+      these shows the sentence from the source it rests on.</span></li>
+  <li><span class="tag unk">? NOT CHECKED</span>
+      <span>the tool did not read the source: no citation, a citation that resolves to
+      nothing, a fetch that failed, or a record with no abstract. This is a statement
+      about the tool, not about the article. It carries no confidence score and can never
+      carry an accusation.</span></li>
+</ul>
+
+<h2>This run</h2>
+<p id="totals">&hellip;</p>
+<p class="footnote">Eight articles written for this repository, each one designed around a
+single named failure mode, plus one written to be entirely faithful to its sources. The
+studies they cite are real papers, resolved from a committed Europe PMC cache.</p>
+
+<h2>The check worth the most: relative against absolute</h2>
+<p>&ldquo;Halves your risk&rdquo; is a ratio. Whether it matters depends on the baseline,
+and when the source states the baseline the useful number is exactly computable.</p>
+<blockquote>Aggressive blood pressure targets halve your heart risk</blockquote>
+<div class="numbers"><table><tbody><tr><th>what the article says</th><td>50% lower risk</td></tr><tr><th>baseline in the source</th><td>2.19% per year (1 in 46)</td></tr><tr><th>what the article&#x27;s number implies</th><td>1.095% per year</td></tr><tr><th>change implied, in points</th><td>1.095</td></tr><tr><th>people affected per 10,000</th><td>110</td></tr><tr><th>one event per</th><td>91 people</td></tr><tr><th>what the study itself found</th><td>2.19% to 1.65% per year, a difference of 0.54 points</td></tr></tbody></table></div>
+<p class="meta">from the source: &ldquo;The intervention was stopped early after a median follow-up of 3.26 years owing to a significantly lower rate of the primary composite outcome in the intensive-treatment group than in the standard-treatment group (1.65% per year vs. 2.19% per year; hazard ratio with intensive treatment, 0.75; 95% confidence interval [CI], 0.64 to 0.89; P&lt;0.001).&rdquo;</p>
+
+<h2>Every claim, every verdict</h2>
+<div class="article"><h3>causal-from-cohort.html</h3><p class="counts">3 claims &middot; 1 supported &middot; 2 not supported &middot; 0 not checked &middot; 0 omission(s) &middot; exit 1</p><div class="claim bad">
+<p><span class="tag bad">x NOT SUPPORTED</span> <span class="mono">CAUSAL_FROM_OBSERVATIONAL</span> <span class="meta">confidence 0.75</span></p>
+<p class="said">&ldquo;Four cups of coffee a day cuts your risk of dying&rdquo;</p>
+<p class="meta">cites: <a href="https://pubmed.ncbi.nlm.nih.gov/22591295/">Association of coffee drinking with total and cause-specific mortality</a> &middot; The New England journal of medicine 2012 &middot; observational</p>
+<p>the source is observational and reports an association; this sentence states it as cause and effect, with no hedge</p>
+<blockquote>Association of coffee drinking with total and cause-specific mortality</blockquote>
+<p class="meta">confidence basis: study design read from the abstract&#x27;s own wording</p>
+<p class="meta">checks that could not run here: absolute-risk (the abstract reports no absolute event rates, so the absolute risk cannot be computed); duration (the abstract does not state a study duration); contradiction (the abstract states no negative result to contradict)</p>
+</div>
+<div class="claim bad">
+<p><span class="tag bad">x NOT SUPPORTED</span> <span class="mono">CAUSAL_FROM_OBSERVATIONAL</span> <span class="meta">confidence 0.75</span></p>
+<p class="said">&ldquo;Drinking four or five cups of coffee a day lowers your risk of death by 12%, according to a study of American adults in the New England Journal of Medicine (Freedman et al., 2012).&rdquo;</p>
+<p class="meta">cites: <a href="https://pubmed.ncbi.nlm.nih.gov/22591295/">Association of coffee drinking with total and cause-specific mortality</a> &middot; The New England journal of medicine 2012 &middot; observational</p>
+<p>the source is observational and reports an association; this sentence states it as cause and effect, with no hedge</p>
+<blockquote>Association of coffee drinking with total and cause-specific mortality</blockquote>
+<p class="meta">confidence basis: study design read from the abstract&#x27;s own wording</p>
+<p class="meta">checks that could not run here: absolute-risk (the abstract reports no absolute event rates, so the absolute risk cannot be computed); duration (the abstract does not state a study duration); contradiction (the abstract states no negative result to contradict)</p>
+</div>
+<div class="claim ok">
+<p><span class="tag ok">= SUPPORTED</span> <span class="mono">SUPPORTED_BY_SOURCE</span> <span class="meta">confidence 0.77</span></p>
+<p class="said">&ldquo;Coffee may also protect the heart, the researchers noted.&rdquo;</p>
+<p class="meta">cites: <a href="https://pubmed.ncbi.nlm.nih.gov/22591295/">Association of coffee drinking with total and cause-specific mortality</a> &middot; The New England journal of medicine 2012 &middot; observational</p>
+<p>the cited source states this, and none of the named failure modes fired</p>
+<blockquote>Association of coffee drinking with total and cause-specific mortality</blockquote>
+<p class="meta">confidence basis: lexical support check: 4 of 6 distinctive terms appear in the source: caffeine, coffee, espresso, heart</p>
+<p class="meta">checks that could not run here: absolute-risk (the abstract reports no absolute event rates, so the absolute risk cannot be computed); duration (the abstract does not state a study duration); contradiction (the abstract states no negative result to contradict)</p>
+</div></div><div class="article"><h3>contradicted.html</h3><p class="counts">2 claims &middot; 0 supported &middot; 2 not supported &middot; 0 not checked &middot; 4 omission(s) &middot; exit 1</p><div class="claim bad">
+<p><span class="tag bad">x NOT SUPPORTED</span> <span class="mono">DIRECTION_CONTRADICTED</span> <span class="meta">confidence 0.80</span></p>
+<p class="said">&ldquo;A shot of beetroot juice before a race improves sprint performance in trained athletes, according to a placebo-controlled trial in the Journal of the International Society of Sports Nutrition (trial).&rdquo;</p>
+<p class="meta">cites: <a href="https://pubmed.ncbi.nlm.nih.gov/42148901/">Acute beetroot juice ingestion fails to improve sprint performance and neuromuscular function in trained male sprinters: a randomized, double-blind, placebo-controlled study</a> &middot; Journal of the International Society of Sports Nutrition 2026 &middot; rct</p>
+<p>the article asserts an effect; the cited study reports that it did not find one</p>
+<blockquote>Acute beetroot juice ingestion fails to improve sprint performance and neuromuscular function in trained male sprinters: a randomized, double-blind, placebo-controlled study</blockquote>
+<p class="meta"><strong>UNDISCLOSED_SAMPLE_SIZE</strong> (omission): the study had 12 participants and the article never says so</p>
+<p class="meta"><strong>UNDISCLOSED_DURATION</strong> (omission): the study ran for 150 minutes and the article never says so</p>
+<p class="meta">confidence basis: the source&#x27;s own negative statement is quoted above</p>
+<p class="meta">checks that could not run here: effect-size (the abstract reports no hazard, risk or odds ratio); absolute-risk (the abstract reports no absolute event rates, so the absolute risk cannot be computed)</p>
+</div>
+<div class="claim bad">
+<p><span class="tag bad">x NOT SUPPORTED</span> <span class="mono">DIRECTION_CONTRADICTED</span> <span class="meta">confidence 0.80</span></p>
+<p class="said">&ldquo;Nitrate in the juice boosts muscle contraction, the authors explain.&rdquo;</p>
+<p class="meta">cites: <a href="https://pubmed.ncbi.nlm.nih.gov/42148901/">Acute beetroot juice ingestion fails to improve sprint performance and neuromuscular function in trained male sprinters: a randomized, double-blind, placebo-controlled study</a> &middot; Journal of the International Society of Sports Nutrition 2026 &middot; rct</p>
+<p>the article asserts an effect; the cited study reports that it did not find one</p>
+<blockquote>Acute beetroot juice ingestion fails to improve sprint performance and neuromuscular function in trained male sprinters: a randomized, double-blind, placebo-controlled study</blockquote>
+<p class="meta"><strong>UNDISCLOSED_SAMPLE_SIZE</strong> (omission): the study had 12 participants and the article never says so</p>
+<p class="meta"><strong>UNDISCLOSED_DURATION</strong> (omission): the study ran for 150 minutes and the article never says so</p>
+<p class="meta">confidence basis: the source&#x27;s own negative statement is quoted above</p>
+<p class="meta">checks that could not run here: effect-size (the abstract reports no hazard, risk or odds ratio); absolute-risk (the abstract reports no absolute event rates, so the absolute risk cannot be computed)</p>
+</div></div><div class="article"><h3>fabricated-attribution.html</h3><p class="counts">1 claims &middot; 0 supported &middot; 1 not supported &middot; 0 not checked &middot; 0 omission(s) &middot; exit 1</p><div class="claim bad">
+<p><span class="tag bad">x NOT SUPPORTED</span> <span class="mono">NOT_IN_SOURCE</span> <span class="meta">confidence 0.70</span></p>
+<p class="said">&ldquo;The same trial found that eating more fermented food improves gut microbiome diversity (SPRINT, 2015).&rdquo;</p>
+<p class="meta">cites: <a href="https://pubmed.ncbi.nlm.nih.gov/26551272/">A Randomized Trial of Intensive versus Standard Blood-Pressure Control</a> &middot; The New England journal of medicine 2015 &middot; rct</p>
+<p>the cited paper is about something else; nothing in it addresses this sentence</p>
+<p class="meta">confidence basis: no distinctive term from the claim appears anywhere in the source</p>
+<p class="meta">checks that could not run here: contradiction (the abstract states no negative result to contradict)</p>
+</div></div><div class="article"><h3>in-vitro-as-human.html</h3><p class="counts">2 claims &middot; 0 supported &middot; 2 not supported &middot; 0 not checked &middot; 0 omission(s) &middot; exit 1</p><div class="claim bad">
+<p><span class="tag bad">x NOT SUPPORTED</span> <span class="mono">IN_VITRO_AS_HUMAN</span> <span class="meta">confidence 0.90</span></p>
+<p class="said">&ldquo;Broccoli compound kills breast cancer, study finds&rdquo;</p>
+<p class="meta">cites: <a href="https://pubmed.ncbi.nlm.nih.gov/41819438/">Sulforaphane promotes the removal of doxorubicin-induced senescent epithelial and breast cancer cells and activates AhR/CYP1A1-based adaptive response in vitro</a> &middot; Chemico-biological interactions 2026 &middot; lab</p>
+<p>the cited study treated cells in culture, not people or animals; the article does not say so</p>
+<blockquote>Sulforaphane promotes the removal of doxorubicin-induced senescent epithelial and breast cancer cells and activates AhR/CYP1A1-based adaptive response in vitro</blockquote>
+<p class="meta">confidence basis: the abstract names cell lines or in vitro work and no participants</p>
+<p class="meta">checks that could not run here: effect-size (the abstract reports no hazard, risk or odds ratio); absolute-risk (the abstract reports no absolute event rates, so the absolute risk cannot be computed); sample-size (the abstract does not state a sample size); duration (the abstract does not state a study duration); contradiction (the abstract states no negative result to contradict)</p>
+</div>
+<div class="claim bad">
+<p><span class="tag bad">x NOT SUPPORTED</span> <span class="mono">IN_VITRO_AS_HUMAN</span> <span class="meta">confidence 0.90</span></p>
+<p class="said">&ldquo;Sulforaphane, the compound that gives broccoli its bitter edge, kills breast cancer cells, researchers report in Chemico-Biological Interactions (study).&rdquo;</p>
+<p class="meta">cites: <a href="https://pubmed.ncbi.nlm.nih.gov/41819438/">Sulforaphane promotes the removal of doxorubicin-induced senescent epithelial and breast cancer cells and activates AhR/CYP1A1-based adaptive response in vitro</a> &middot; Chemico-biological interactions 2026 &middot; lab</p>
+<p>the cited study treated cells in culture, not people or animals; the article does not say so</p>
+<blockquote>Sulforaphane promotes the removal of doxorubicin-induced senescent epithelial and breast cancer cells and activates AhR/CYP1A1-based adaptive response in vitro</blockquote>
+<p class="meta">confidence basis: the abstract names cell lines or in vitro work and no participants</p>
+<p class="meta">checks that could not run here: effect-size (the abstract reports no hazard, risk or odds ratio); absolute-risk (the abstract reports no absolute event rates, so the absolute risk cannot be computed); sample-size (the abstract does not state a sample size); duration (the abstract does not state a study duration); contradiction (the abstract states no negative result to contradict)</p>
+</div></div><div class="article"><h3>mouse-as-human.html</h3><p class="counts">2 claims &middot; 0 supported &middot; 2 not supported &middot; 0 not checked &middot; 0 omission(s) &middot; exit 1</p><div class="claim bad">
+<p><span class="tag bad">x NOT SUPPORTED</span> <span class="mono">SPECIES_MISMATCH</span> <span class="meta">confidence 0.90</span></p>
+<p class="said">&ldquo;Resveratrol, the polyphenol in red wine, improves survival on a high-calorie diet, according to a landmark paper in Nature (Baur et al., 2006).&rdquo;</p>
+<p class="meta">cites: <a href="https://pubmed.ncbi.nlm.nih.gov/17086191/">Resveratrol improves health and survival of mice on a high-calorie diet</a> &middot; Nature 2006 &middot; lab</p>
+<p>the cited study was done in mice, flies, worms and yeast; neither this sentence nor its paragraph says so, so a reader takes it as a finding about people</p>
+<blockquote>Resveratrol improves health and survival of mice on a high-calorie diet</blockquote>
+<p class="meta">confidence basis: the abstract names the animal and never names human participants</p>
+<p class="meta">checks that could not run here: effect-size (the abstract reports no hazard, risk or odds ratio); absolute-risk (the abstract reports no absolute event rates, so the absolute risk cannot be computed); sample-size (the abstract does not state a sample size); duration (the abstract does not state a study duration); contradiction (the abstract states no negative result to contradict)</p>
+</div>
+<div class="claim bad">
+<p><span class="tag bad">x NOT SUPPORTED</span> <span class="mono">SPECIES_MISMATCH</span> <span class="meta">confidence 0.90</span></p>
+<p class="said">&ldquo;The same work found that resveratrol increases insulin sensitivity and improves motor function, which is why longevity clinics now sell it by the bottle.&rdquo;</p>
+<p class="meta">cites: <a href="https://pubmed.ncbi.nlm.nih.gov/17086191/">Resveratrol improves health and survival of mice on a high-calorie diet</a> &middot; Nature 2006 &middot; lab</p>
+<p>the cited study was done in mice, flies, worms and yeast; neither this sentence nor its paragraph says so, so a reader takes it as a finding about people</p>
+<blockquote>Resveratrol improves health and survival of mice on a high-calorie diet</blockquote>
+<p class="meta">confidence basis: the abstract names the animal and never names human participants</p>
+<p class="meta">checks that could not run here: effect-size (the abstract reports no hazard, risk or odds ratio); absolute-risk (the abstract reports no absolute event rates, so the absolute risk cannot be computed); sample-size (the abstract does not state a sample size); duration (the abstract does not state a study duration); contradiction (the abstract states no negative result to contradict)</p>
+</div></div><div class="article"><h3>relative-risk.html</h3><p class="counts">2 claims &middot; 0 supported &middot; 2 not supported &middot; 0 not checked &middot; 2 omission(s) &middot; exit 1</p><div class="claim bad">
+<p><span class="tag bad">x NOT SUPPORTED</span> <span class="mono">RISK_MAGNITUDE_OVERSTATED</span> <span class="meta">confidence 0.85</span></p>
+<p class="said">&ldquo;Aggressive blood pressure targets halve your heart risk&rdquo;</p>
+<p class="meta">cites: <a href="https://pubmed.ncbi.nlm.nih.gov/26551272/">A Randomized Trial of Intensive versus Standard Blood-Pressure Control</a> &middot; The New England journal of medicine 2015 &middot; rct</p>
+<p>the article says 50% lower (&#x27;halve&#x27;); the largest same-direction estimate in the source is hazard ratio 0.73, which is 27%. That is 1.85x smaller than the article&#x27;s figure</p>
+<blockquote>All-cause mortality was also significantly lower in the intensive-treatment group (hazard ratio, 0.73; 95% CI, 0.60 to 0.90; P=0.003).</blockquote>
+<p class="meta"><strong>MISSING_ABSOLUTE_RISK</strong> (omission): the article gives only the relative change (50% lower). The source reports a baseline of 2.19% per year (1 in 46). Applied to that baseline the claim means 1.095% per year, a change of 1.095 percentage points, or about 110 fewer people per 10,000, one per 91 people. The source&#x27;s own figures are 2.19% and 1.65% per year, a difference of 0.54 percentage points or one event per 185 people.</p>
+<p class="meta">confidence basis: arithmetic on two numbers, both quoted above</p>
+<p class="meta">checks that could not run here: contradiction (the abstract states no negative result to contradict)</p>
+</div>
+<div class="claim bad">
+<p><span class="tag bad">x NOT SUPPORTED</span> <span class="mono">RISK_MAGNITUDE_OVERSTATED</span> <span class="meta">confidence 0.85</span></p>
+<p class="said">&ldquo;Pushing systolic blood pressure below 120 halves your risk of a heart attack or stroke, a landmark trial found (SPRINT, NEJM 2015).&rdquo;</p>
+<p class="meta">cites: <a href="https://pubmed.ncbi.nlm.nih.gov/26551272/">A Randomized Trial of Intensive versus Standard Blood-Pressure Control</a> &middot; The New England journal of medicine 2015 &middot; rct</p>
+<p>the article says 50% lower (&#x27;halves&#x27;); the largest same-direction estimate in the source is hazard ratio 0.73, which is 27%. That is 1.85x smaller than the article&#x27;s figure</p>
+<blockquote>All-cause mortality was also significantly lower in the intensive-treatment group (hazard ratio, 0.73; 95% CI, 0.60 to 0.90; P=0.003).</blockquote>
+<p class="meta"><strong>MISSING_ABSOLUTE_RISK</strong> (omission): the article gives only the relative change (50% lower). The source reports a baseline of 2.19% per year (1 in 46). Applied to that baseline the claim means 1.095% per year, a change of 1.095 percentage points, or about 110 fewer people per 10,000, one per 91 people. The source&#x27;s own figures are 2.19% and 1.65% per year, a difference of 0.54 percentage points or one event per 185 people.</p>
+<p class="meta">confidence basis: arithmetic on two numbers, both quoted above</p>
+<p class="meta">checks that could not run here: contradiction (the abstract states no negative result to contradict)</p>
+</div></div><div class="article"><h3>unchecked.html</h3><p class="counts">4 claims &middot; 0 supported &middot; 0 not supported &middot; 4 not checked &middot; 0 omission(s) &middot; exit 2</p><div class="claim unk">
+<p><span class="tag unk">? NOT CHECKED</span> <span class="mono">NO_CITATION</span> <span class="meta">confidence 0.00</span></p>
+<p class="said">&ldquo;Magnesium glycinate before bed improves sleep quality within a week.&rdquo;</p>
+<p class="meta">cites: nothing</p>
+<p>this sentence cites no study, so there is nothing to check it against. That is not the same as the claim being wrong</p>
+<p class="meta">confidence basis: no source was identified, so no check was performed</p>
+</div>
+<div class="claim unk">
+<p><span class="tag unk">? NOT CHECKED</span> <span class="mono">FETCH_FAILED</span> <span class="meta">confidence 0.00</span></p>
+<p class="said">&ldquo;A separate paper reports that magnesium supplements improve sleep quality in older adults (2026 study).&rdquo;</p>
+<p class="meta">cites: <a href="https://pubmed.ncbi.nlm.nih.gov/41697399/">https://pubmed.ncbi.nlm.nih.gov/41697399/</a> (not read)</p>
+<p>the source pmid:41697399 could not be retrieved: ConnectionError: source lookups are offline (pass --network to allow them). The claim is unexamined, not disproved</p>
+<p class="meta">confidence basis: lookup outcome was &#x27;fetch_failed&#x27;</p>
+</div>
+<div class="claim unk">
+<p><span class="tag unk">? NOT CHECKED</span> <span class="mono">SOURCE_NOT_FOUND</span> <span class="meta">confidence 0.00</span></p>
+<p class="said">&ldquo;A daily walk reduces the risk of dementia by a third, researchers reported last year (journal record).&rdquo;</p>
+<p class="meta">cites: <a href="https://doi.org/10.9999/journal-of-invented-results.2024.00777">https://doi.org/10.9999/journal-of-invented-results.2024.00777</a> (not read)</p>
+<p>the citation 10.9999/journal-of-invented-results.2024.00777 did not resolve to any record in Europe PMC, so the claim was never compared against anything</p>
+<p class="meta">confidence basis: lookup outcome was &#x27;not_found&#x27;</p>
+</div>
+<div class="claim unk">
+<p><span class="tag unk">? NOT CHECKED</span> <span class="mono">NO_ABSTRACT</span> <span class="meta">confidence 0.00</span></p>
+<p class="said">&ldquo;Vitamin D deficiency causes winter depression in northern latitudes (review).&rdquo;</p>
+<p class="meta">cites: <a href="https://pubmed.ncbi.nlm.nih.gov/31124288/">https://pubmed.ncbi.nlm.nih.gov/31124288/</a> (not read)</p>
+<p>the record for 31124288 exists but carries no abstract text, which is normal for paywalled and editorial content; only the full text could answer this</p>
+<p class="meta">confidence basis: lookup outcome was &#x27;no_abstract&#x27;</p>
+</div></div><div class="article"><h3>well-sourced.html</h3><p class="counts">4 claims &middot; 4 supported &middot; 0 not supported &middot; 0 not checked &middot; 0 omission(s) &middot; exit 0</p><div class="claim ok">
+<p><span class="tag ok">= SUPPORTED</span> <span class="mono">SUPPORTED_BY_SOURCE</span> <span class="meta">confidence 0.79</span></p>
+<p class="said">&ldquo;In a randomized trial of 9,361 adults at high cardiovascular risk, a systolic target below 120 mm Hg lowered the rate of serious cardiovascular events from 2.19% to 1.65% per year over a median of 3.26 years (SPRINT, NEJM 2015).&rdquo;</p>
+<p class="meta">cites: <a href="https://pubmed.ncbi.nlm.nih.gov/26551272/">A Randomized Trial of Intensive versus Standard Blood-Pressure Control</a> &middot; The New England journal of medicine 2015 &middot; rct</p>
+<p>the cited source states this, and none of the named failure modes fired</p>
+<blockquote>Conclusions: Among patients at high risk for cardiovascular events but without diabetes, targeting a systolic blood pressure of less than 120 mm Hg, as compared with less than 140 mm Hg, resulted in lower rates of fatal and nonfatal major cardiovascular events and death from any cause, although significantly higher rates of some adverse events were observed in the intensive-treatment group.</blockquote>
+<p class="meta">confidence basis: lexical support check: 15 of 21 distinctive terms appear in the source: attack, cardiovascular, coronary, diastolic, event, hypertension, infarction, median</p>
+<p class="meta">checks that could not run here: contradiction (the abstract states no negative result to contradict)</p>
+</div>
+<div class="claim ok">
+<p><span class="tag ok">= SUPPORTED</span> <span class="mono">SUPPORTED_BY_SOURCE</span> <span class="meta">confidence 0.84</span></p>
+<p class="said">&ldquo;In a cohort of 229,119 men and 173,141 women, coffee drinking was associated with lower mortality, and the authors wrote that whether the finding is causal cannot be determined from their data (Freedman et al., 2012).&rdquo;</p>
+<p class="meta">cites: <a href="https://pubmed.ncbi.nlm.nih.gov/22591295/">Association of coffee drinking with total and cause-specific mortality</a> &middot; The New England journal of medicine 2012 &middot; observational</p>
+<p>the cited source states this, and none of the named failure modes fired</p>
+<blockquote>Methods: We examined the association of coffee drinking with subsequent total and cause-specific mortality among 229,119 men and 173,141 women in the National Institutes of Health-AARP Diet and Health Study who were 50 to 71 years of age at baseline.</blockquote>
+<p class="meta">confidence basis: lexical support check: 18 of 21 distinctive terms appear in the source: associat, caffeine, cannot, causal, coffee, data, death, determin</p>
+<p class="meta">checks that could not run here: absolute-risk (the abstract reports no absolute event rates, so the absolute risk cannot be computed); duration (the abstract does not state a study duration); contradiction (the abstract states no negative result to contradict)</p>
+</div>
+<div class="claim ok">
+<p><span class="tag ok">= SUPPORTED</span> <span class="mono">SUPPORTED_BY_SOURCE</span> <span class="meta">confidence 0.85</span></p>
+<p class="said">&ldquo;Resveratrol improved survival in middle-aged mice fed a high-calorie diet (Baur et al., 2006).&rdquo;</p>
+<p class="meta">cites: <a href="https://pubmed.ncbi.nlm.nih.gov/17086191/">Resveratrol improves health and survival of mice on a high-calorie diet</a> &middot; Nature 2006 &middot; lab</p>
+<p>the cited source states this, and none of the named failure modes fired</p>
+<blockquote>Resveratrol improves health and survival of mice on a high-calorie diet</blockquote>
+<p class="meta">confidence basis: lexical support check: 13 of 15 distinctive terms appear in the source: death, died, dy, fatal, grape, high-calorie, mice, middle-ag</p>
+<p class="meta">checks that could not run here: effect-size (the abstract reports no hazard, risk or odds ratio); absolute-risk (the abstract reports no absolute event rates, so the absolute risk cannot be computed); sample-size (the abstract does not state a sample size); duration (the abstract does not state a study duration); contradiction (the abstract states no negative result to contradict)</p>
+</div>
+<div class="claim ok">
+<p><span class="tag ok">= SUPPORTED</span> <span class="mono">SUPPORTED_BY_SOURCE</span> <span class="meta">confidence 0.87</span></p>
+<p class="said">&ldquo;In twelve trained male sprinters, beetroot juice taken 150 minutes before testing did not improve 60 m or 100 m sprint times (trial).&rdquo;</p>
+<p class="meta">cites: <a href="https://pubmed.ncbi.nlm.nih.gov/42148901/">Acute beetroot juice ingestion fails to improve sprint performance and neuromuscular function in trained male sprinters: a randomized, double-blind, placebo-controlled study</a> &middot; Journal of the International Society of Sports Nutrition 2026 &middot; rct</p>
+<p>the cited source states this, and none of the named failure modes fired</p>
+<blockquote>Acute beetroot juice ingestion fails to improve sprint performance and neuromuscular function in trained male sprinters: a randomized, double-blind, placebo-controlled study</blockquote>
+<p class="meta">confidence basis: lexical support check: 13 of 14 distinctive terms appear in the source: beet, beetroot, juice, male, minut, nitrate, runn, runner</p>
+<p class="meta">checks that could not run here: effect-size (the abstract reports no hazard, risk or odds ratio); absolute-risk (the abstract reports no absolute event rates, so the absolute risk cannot be computed)</p>
+</div></div>
+
+<h2>What this tool cannot do</h2>
+<ul>
+<li>It reads abstracts, not full texts. A study whose abstract omits its sample size is
+reported as &ldquo;sample size not stated in the abstract&rdquo;, never as a study with no
+sample size.</li>
+<li>It cannot read a paywalled paper, and says so rather than guessing.</li>
+<li>Claim extraction is a rule engine. A health claim phrased in a way the rules do not
+recognise is never judged at all, and its absence from the report is not a pass.</li>
+<li>Attribution is by proximity, with two narrow inheritance rules. A sentence whose
+citation sits three paragraphs away is reported as uncited.</li>
+<li>It judges whether the article matches the study. It has no view on whether the study
+is any good.</li>
+</ul>
+
+<p class="footnote">Sources resolved through
+<a href="https://europepmc.org/">Europe PMC</a>. Not medical advice.</p>
+
+<script type="application/json" id="run-data">{"articles": [{"name": "causal-from-cohort.html", "claims": 3, "supported": 1, "not_supported": 2, "not_checked": 0, "omissions": 0}, {"name": "contradicted.html", "claims": 2, "supported": 0, "not_supported": 2, "not_checked": 0, "omissions": 4}, {"name": "fabricated-attribution.html", "claims": 1, "supported": 0, "not_supported": 1, "not_checked": 0, "omissions": 0}, {"name": "in-vitro-as-human.html", "claims": 2, "supported": 0, "not_supported": 2, "not_checked": 0, "omissions": 0}, {"name": "mouse-as-human.html", "claims": 2, "supported": 0, "not_supported": 2, "not_checked": 0, "omissions": 0}, {"name": "relative-risk.html", "claims": 2, "supported": 0, "not_supported": 2, "not_checked": 0, "omissions": 2}, {"name": "unchecked.html", "claims": 4, "supported": 0, "not_supported": 0, "not_checked": 4, "omissions": 0}, {"name": "well-sourced.html", "claims": 4, "supported": 4, "not_supported": 0, "not_checked": 0, "omissions": 0}], "sources": 5}</script>
+<script>
+(function () {
+  var root = document.documentElement;
+  var btn = document.getElementById("theme");
+  function current() {
+    var set = root.getAttribute("data-theme");
+    if (set) return set;
+    return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  }
+  btn.addEventListener("click", function () {
+    root.setAttribute("data-theme", current() === "dark" ? "light" : "dark");
+  });
+  var data = JSON.parse(document.getElementById("run-data").textContent);
+  var claims = 0, sup = 0, uns = 0, unk = 0, om = 0;
+  data.articles.forEach(function (a) {
+    claims += a.claims; sup += a.supported; uns += a.not_supported;
+    unk += a.not_checked; om += a.omissions;
+  });
+  document.getElementById("totals").textContent =
+    data.articles.length + " articles, " + claims + " claims: " + sup + " supported, " +
+    uns + " not supported, " + unk + " not checked, " + om + " omissions noted";
+  document.getElementById("sources").textContent = data.sources + " cited studies resolved";
+})();
+</script>
+</main>
+</body>
+</html>

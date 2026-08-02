@@ -130,3 +130,58 @@ class TestFixtures(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestModelBackendReplay(unittest.TestCase):
+    """The model path, replayed from fixtures/llm-cache with the network disabled.
+
+    Without this the whole suite could be green while `--backend model` was broken, and
+    the only thing exercising it would be a live model nobody runs in CI.
+    """
+
+    def _client(self):
+        from claim_to_source.llm import OllamaClient
+        return OllamaClient(model="gemma4:26b-a4b-it-q4_K_M",
+                            cache_dir=ROOT / "fixtures" / "llm-cache",
+                            allow_network=False)
+
+    def test_the_recorded_answers_cover_every_checkable_claim(self):
+        from claim_to_source.entail import model_entailment
+        client = self._client()
+        checked = 0
+        for name in EXPECTED["articles"]:
+            fetcher = RefusingFetcher()
+            store = CachedSourceStore(ROOT / "fixtures" / "cache" / "europepmc", fetcher)
+            report = check_article(load(ARTICLES / name), store,
+                                   lambda c, s: model_entailment(c, s, client), "model")
+            for r in report.results:
+                if r.profile is not None:
+                    checked += 1
+                    self.assertIsNotNone(r.entailment)
+                    self.assertNotEqual(
+                        r.entailment.not_checked_reason, "MODEL_UNAVAILABLE",
+                        f"{name}: {r.claim.id} has no recorded model answer; "
+                        f"re-run scripts/record_model_answers.py",
+                    )
+        self.assertEqual(checked, 16)
+        self.assertEqual(client.stats.cache_hits, 16)
+        self.assertEqual(client.stats.calls, 0)
+
+    def test_the_model_backend_reaches_the_same_verdicts_as_the_lexical_one(self):
+        from claim_to_source.entail import model_entailment
+        client = self._client()
+        for name, spec in EXPECTED["articles"].items():
+            fetcher = RefusingFetcher()
+            store = CachedSourceStore(ROOT / "fixtures" / "cache" / "europepmc", fetcher)
+            report = check_article(load(ARTICLES / name), store,
+                                   lambda c, s: model_entailment(c, s, client), "model")
+            self.assertEqual(report.summary.to_dict(), spec["summary"],
+                             f"{name}: the model backend disagrees with the expectation")
+            self.assertEqual(report.exit_code, spec["expect_exit"], name)
+
+    def test_negative_control_an_unrecorded_prompt_is_not_checked_not_unsupported(self):
+        from claim_to_source.entail import model_entailment
+        ent = model_entailment("A claim nobody recorded an answer for.",
+                               "An abstract nobody recorded an answer for.", self._client())
+        self.assertEqual(ent.label, "UNCLEAR")
+        self.assertEqual(ent.not_checked_reason, "MODEL_UNAVAILABLE")

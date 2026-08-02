@@ -187,8 +187,9 @@ def check_claim(
                 f"Europe PMC, so the claim was never compared against anything"
             ),
             "FETCH_FAILED": (
-                f"the source at {claim.citation.url} could not be retrieved "
-                f"({res.error}); the claim is unexamined, not disproved"
+                f"the source {claim.citation.key} could not be retrieved: "
+                f"{res.error.split(': refused ')[0]}. The claim is unexamined, "
+                f"not disproved"
             ),
             "NO_ABSTRACT": (
                 f"the record for {claim.citation.value} exists but carries no abstract "

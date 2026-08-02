@@ -1,5 +1,5 @@
 {
- "attempt": 2,
+ "attempt": 1,
  "done_reason": "stop",
  "label": "SUPPORTED",
  "model": "gemma4:26b-a4b-it-q4_K_M",

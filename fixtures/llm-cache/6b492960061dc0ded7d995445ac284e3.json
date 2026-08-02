@@ -1,0 +1,7 @@
+{
+ "attempt": 1,
+ "done_reason": "stop",
+ "label": "SUPPORTED",
+ "model": "gemma4:26b-a4b-it-q4_K_M",
+ "quote": "SFN was active in a similar manner against both drug-induced senescent normal and breast cancer cells that resulted in apoptosis-mediated elimination of non-proliferating cells."
+}

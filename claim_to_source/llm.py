@@ -7,13 +7,18 @@ Reasoning-capable models can spend the whole token budget thinking and return
 string as a label silently scores every such claim as whatever the empty string maps to.
 So ``OllamaClient.judge``:
 
-* sends ``"think": "low"`` on ``/api/chat``, which Ollama honours (``"think": false`` on
-  ``/api/generate`` does not have the same effect on these models),
 * checks ``content.strip()`` before anything else,
-* retries with a larger ``num_predict`` and then with thinking disabled entirely,
+* walks a retry ladder whose rungs change the thinking setting and the token budget,
 * records every attempt's ``done_reason`` and eval counts,
 * and raises ``ModelEmptyResponse`` if all attempts come back empty, which the caller
   turns into NOT CHECKED / MODEL_EMPTY_RESPONSE and prints. It is never a verdict.
+
+Measured here, not assumed: with gemma4:26b-a4b-it-q4_K_M on ``/api/chat`` and
+``num_predict`` 120, ``"think": "low"`` produced 398 characters of thinking, zero
+characters of answer and ``done_reason`` "length". Omitting ``think`` behaved identically.
+Only an explicit ``"think": false`` returned an answer, in 15 tokens. So the ladder starts
+with thinking off and keeps a ``"low"`` rung at the end, where it exercises the gate rather
+than the answer.
 
 Responses are cached on disk by prompt hash so a run can be replayed without a model.
 """
@@ -121,9 +126,19 @@ def extract_json(text: str) -> Optional[dict]:
 class OllamaClient:
     """A thin, deliberately paranoid client."""
 
-    # Attempt ladder. Each retry changes something that could plausibly cause an empty
-    # reply: more room to answer, then no thinking budget at all.
-    LADDER = (("low", 320), ("low", 900), (None, 900))
+    # Attempt ladder. Each rung changes something that could plausibly cause an empty
+    # reply. ``think`` is sent as-is when it is not None, so False means an explicit
+    # "think": false and "low" means a small thinking budget.
+    #
+    # Measured on this box with gemma4:26b-a4b-it-q4_K_M, /api/chat, num_predict 120:
+    #   "think": false  -> content 32 chars, eval_count 15,  done_reason "stop"
+    #   "think": "low"  -> content 0 chars,  eval_count 120, done_reason "length",
+    #                      398 characters of thinking and no answer at all
+    #   think omitted   -> identical to "low"
+    # So thinking off is the first rung, not the last. The "low" rung stays at the end
+    # because other models answer fine with it, and because the gate below has to keep
+    # working when a rung comes back empty.
+    LADDER = ((False, 400), (False, 1200), ("low", 1200))
 
     def __init__(
         self,

@@ -1,0 +1,7 @@
+{
+ "attempt": 1,
+ "done_reason": "stop",
+ "label": "SUPPORTED",
+ "model": "gemma4:26b-a4b-it-q4_K_M",
+ "quote": "The intervention was stopped early after a median follow-up of 3.26 years owing to a significantly lower rate of the primary composite outcome in the intensive-treatment group than in the standard-treatment group (1.65% per year vs. 2.19% per year; hazard ratio with intensive treatment, 0.75; 95% confidence interval [CI], 0.64 to 0.89; P<0.001)."
+}

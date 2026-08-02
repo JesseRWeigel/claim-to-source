@@ -248,12 +248,21 @@ def main():
         else:
             bad(f"{name}: tool found {theirs} claims, independent count {mine}")
 
-        # 2. the three buckets must add up
+        # 2. the three buckets, recounted from the per-claim statuses.
+        # Checking only that they sum correctly is not enough: a summary that moved every
+        # NOT CHECKED claim into the NOT SUPPORTED bucket still sums correctly, and that
+        # exact sabotage slipped past an earlier version of this script.
         s = report["summary"]
-        if s["supported"] + s["not_supported"] + s["not_checked"] == s["claims"]:
-            ok(f"{name}: the three status buckets sum to {s['claims']}")
+        tally = {"SUPPORTED": 0, "NOT SUPPORTED": 0, "NOT CHECKED": 0}
+        for claim in report["claims"]:
+            tally[claim["verdict"]["status"]] += 1
+        want = {"supported": tally["SUPPORTED"], "not_supported": tally["NOT SUPPORTED"],
+                "not_checked": tally["NOT CHECKED"], "claims": sum(tally.values())}
+        got = {k: s[k] for k in want}
+        if got == want:
+            ok(f"{name}: the summary matches a recount of the claims ({want['claims']} claims)")
         else:
-            bad(f"{name}: buckets {s} do not sum to {s['claims']}")
+            bad(f"{name}: summary says {got}, recount of the claims says {want}")
 
         # 3. the links the tool says it followed are the links in the file
         mine_ids = {v for _, v in our_links(raw)}

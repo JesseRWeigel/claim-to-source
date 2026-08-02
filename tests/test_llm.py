@@ -60,8 +60,10 @@ class TestEmptyResponseGate(unittest.TestCase):
         c = Scripted([empty(), empty(), empty()])
         with self.assertRaises(ModelEmptyResponse):
             c.judge(CLAIM, SOURCE)
-        self.assertEqual([p["think"] for p in c.posts], ["low", "low", None])
-        self.assertEqual([p["num_predict"] for p in c.posts], [320, 900, 900])
+        self.assertEqual([p["think"] for p in c.posts], [False, False, "low"])
+        self.assertEqual([p["num_predict"] for p in c.posts], [400, 1200, 1200])
+        # every rung must differ from the one before it, or a "retry" is a repeat
+        self.assertEqual(len({(p["think"], p["num_predict"]) for p in c.posts}), 3)
 
     def test_a_retry_that_answers_is_used(self):
         c = Scripted([empty(), answer("SUPPORTED")])

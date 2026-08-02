@@ -1,0 +1,7 @@
+{
+ "attempt": 1,
+ "done_reason": "stop",
+ "label": "SUPPORTED",
+ "model": "gemma4:26b-a4b-it-q4_K_M",
+ "quote": "Beetroot juice ingestion did not affect countermovement jump height (44.12 ± 6.14 vs 43.6 ± 6.29 cm; p = 0.400; ES = -0.25), squat jump height (42.02 ± 4.92 vs 41.91 cm; p = 0.911; ES = 0.04), 60 m sprint time (7.55 ± 0.32 vs 7.58 ± 0.32 seconds; p = 0.407; ES = -0.24), or 100 m sprint time (12.57 ± 0.65 vs 12.51 ± 0.62 seconds; p = 0.343; ES = 0.29)."
+}
