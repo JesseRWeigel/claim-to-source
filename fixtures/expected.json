@@ -1,0 +1,362 @@
+{
+  "_note": [
+    "The correct answer for every fixture, written from the design of the article and not",
+    "from the tool's output. Each article was written to embody one named failure mode, and",
+    "well-sourced.html was written to embody none, so a tool that flags everything fails here",
+    "just as loudly as one that flags nothing.",
+    "",
+    "Every positive assertion is paired with a negative control in must_not_fire, which names",
+    "a verdict the tool must NOT reach for that claim. Without those, a detector that fires on",
+    "every claim would satisfy every positive assertion in this file."
+  ],
+  "articles": {
+    "mouse-as-human.html": {
+      "why": "a mouse study reported as a result about people; the classic case",
+      "expect_exit": 1,
+      "summary": {
+        "claims": 2,
+        "supported": 0,
+        "not_supported": 2,
+        "not_checked": 0,
+        "omissions": 0
+      },
+      "claims": [
+        {
+          "contains": "Resveratrol, the polyphenol in red wine",
+          "status": "NOT SUPPORTED",
+          "reason": "SPECIES_MISMATCH",
+          "min_confidence": 0.8,
+          "source_pmid": "17086191",
+          "quote_must_contain": "mice",
+          "must_not_fire": [
+            "NOT_IN_SOURCE",
+            "CAUSAL_FROM_OBSERVATIONAL",
+            "IN_VITRO_AS_HUMAN"
+          ]
+        },
+        {
+          "contains": "The same work found that resveratrol increases insulin sensitivity",
+          "status": "NOT SUPPORTED",
+          "reason": "SPECIES_MISMATCH",
+          "why": "the back-reference rule must attach the previous paragraph's citation",
+          "source_pmid": "17086191",
+          "must_not_fire": [
+            "NO_CITATION"
+          ]
+        }
+      ]
+    },
+    "in-vitro-as-human.html": {
+      "why": "cells in a dish reported as a cancer result in people",
+      "expect_exit": 1,
+      "summary": {
+        "claims": 2,
+        "supported": 0,
+        "not_supported": 2,
+        "not_checked": 0,
+        "omissions": 0
+      },
+      "claims": [
+        {
+          "contains": "Broccoli compound kills breast cancer",
+          "status": "NOT SUPPORTED",
+          "reason": "IN_VITRO_AS_HUMAN",
+          "why": "a headline inherits the body's citation when the body cites exactly one source",
+          "source_pmid": "41819438",
+          "must_not_fire": [
+            "NO_CITATION",
+            "SPECIES_MISMATCH"
+          ]
+        },
+        {
+          "contains": "Sulforaphane, the compound that gives broccoli",
+          "status": "NOT SUPPORTED",
+          "reason": "IN_VITRO_AS_HUMAN",
+          "min_confidence": 0.8,
+          "quote_must_contain": "cell",
+          "must_not_fire": [
+            "NOT_IN_SOURCE",
+            "SPECIES_MISMATCH"
+          ]
+        }
+      ]
+    },
+    "causal-from-cohort.html": {
+      "why": "an observational cohort reported as cause and effect, plus a hedged sentence that must not be flagged",
+      "expect_exit": 1,
+      "summary": {
+        "claims": 3,
+        "supported": 1,
+        "not_supported": 2,
+        "not_checked": 0,
+        "omissions": 0
+      },
+      "claims": [
+        {
+          "contains": "Four cups of coffee a day cuts your risk of dying",
+          "status": "NOT SUPPORTED",
+          "reason": "CAUSAL_FROM_OBSERVATIONAL",
+          "source_pmid": "22591295",
+          "must_not_fire": [
+            "NO_CITATION",
+            "SPECIES_MISMATCH"
+          ]
+        },
+        {
+          "contains": "lowers your risk of death by 12%",
+          "status": "NOT SUPPORTED",
+          "reason": "CAUSAL_FROM_OBSERVATIONAL",
+          "why": "12% is inside the range of hazard ratios the source itself reports, so the magnitude check must stay silent",
+          "must_not_fire": [
+            "RISK_MAGNITUDE_OVERSTATED",
+            "NOT_IN_SOURCE"
+          ],
+          "forbidden_omissions": [
+            "MISSING_ABSOLUTE_RISK"
+          ]
+        },
+        {
+          "contains": "Coffee may also protect the heart",
+          "status": "SUPPORTED",
+          "reason": "SUPPORTED_BY_SOURCE",
+          "why": "hedged with 'may', so it is not the causal overreach this detector exists for",
+          "must_not_fire": [
+            "CAUSAL_FROM_OBSERVATIONAL",
+            "NOT_IN_SOURCE"
+          ]
+        }
+      ]
+    },
+    "relative-risk.html": {
+      "why": "a 25% relative reduction reported as 'halves', with no absolute risk anywhere",
+      "expect_exit": 1,
+      "summary": {
+        "claims": 2,
+        "supported": 0,
+        "not_supported": 2,
+        "not_checked": 0,
+        "omissions": 2
+      },
+      "claims": [
+        {
+          "contains": "halves your risk of a heart attack",
+          "status": "NOT SUPPORTED",
+          "reason": "RISK_MAGNITUDE_OVERSTATED",
+          "min_confidence": 0.8,
+          "source_pmid": "26551272",
+          "omissions": [
+            "MISSING_ABSOLUTE_RISK"
+          ],
+          "numbers": {
+            "MISSING_ABSOLUTE_RISK": {
+              "baseline_pct": 2.19,
+              "projected_pct": 1.095,
+              "source_treated_pct": 1.65,
+              "source_control_pct": 2.19,
+              "source_difference_pp": 0.54
+            }
+          },
+          "must_not_fire": [
+            "NOT_IN_SOURCE",
+            "CAUSAL_FROM_OBSERVATIONAL",
+            "SPECIES_MISMATCH"
+          ]
+        },
+        {
+          "contains": "Aggressive blood pressure targets halve your heart risk",
+          "status": "NOT SUPPORTED",
+          "reason": "RISK_MAGNITUDE_OVERSTATED",
+          "why": "the headline carries the same overstatement as the body",
+          "must_not_fire": [
+            "NO_CITATION"
+          ]
+        }
+      ]
+    },
+    "contradicted.html": {
+      "why": "a null trial reported as a positive finding, in twelve people over 150 minutes",
+      "expect_exit": 1,
+      "summary": {
+        "claims": 2,
+        "supported": 0,
+        "not_supported": 2,
+        "not_checked": 0,
+        "omissions": 4
+      },
+      "claims": [
+        {
+          "contains": "A shot of beetroot juice before a race improves sprint performance",
+          "status": "NOT SUPPORTED",
+          "reason": "DIRECTION_CONTRADICTED",
+          "source_pmid": "42148901",
+          "omissions": [
+            "UNDISCLOSED_SAMPLE_SIZE",
+            "UNDISCLOSED_DURATION"
+          ],
+          "numbers": {
+            "UNDISCLOSED_SAMPLE_SIZE": {
+              "sample_size": 12
+            },
+            "UNDISCLOSED_DURATION": {
+              "duration_value": 150.0
+            }
+          },
+          "must_not_fire": [
+            "NOT_IN_SOURCE",
+            "SPECIES_MISMATCH",
+            "CAUSAL_FROM_OBSERVATIONAL"
+          ]
+        },
+        {
+          "contains": "Nitrate in the juice boosts muscle contraction",
+          "status": "NOT SUPPORTED",
+          "reason": "DIRECTION_CONTRADICTED",
+          "must_not_fire": [
+            "NO_CITATION"
+          ]
+        }
+      ]
+    },
+    "fabricated-attribution.html": {
+      "why": "a claim attributed to a trial that never mentions the subject",
+      "expect_exit": 1,
+      "summary": {
+        "claims": 1,
+        "supported": 0,
+        "not_supported": 1,
+        "not_checked": 0,
+        "omissions": 0
+      },
+      "claims": [
+        {
+          "contains": "eating more fermented food improves gut microbiome diversity",
+          "status": "NOT SUPPORTED",
+          "reason": "NOT_IN_SOURCE",
+          "source_pmid": "26551272",
+          "must_not_fire": [
+            "SPECIES_MISMATCH",
+            "RISK_MAGNITUDE_OVERSTATED",
+            "DIRECTION_CONTRADICTED"
+          ]
+        }
+      ]
+    },
+    "unchecked.html": {
+      "why": "four claims the tool cannot check, for four different reasons, none of which is an accusation. Run offline, which is how the tests run.",
+      "expect_exit": 2,
+      "summary": {
+        "claims": 4,
+        "supported": 0,
+        "not_supported": 0,
+        "not_checked": 4,
+        "omissions": 0
+      },
+      "claims": [
+        {
+          "contains": "Magnesium glycinate before bed",
+          "status": "NOT CHECKED",
+          "reason": "NO_CITATION",
+          "exact_confidence": 0.0,
+          "must_not_fire": [
+            "NOT_IN_SOURCE",
+            "CAUSAL_FROM_OBSERVATIONAL"
+          ]
+        },
+        {
+          "contains": "magnesium supplements improve sleep quality in older",
+          "status": "NOT CHECKED",
+          "reason": "FETCH_FAILED",
+          "exact_confidence": 0.0,
+          "why": "PMID 41697399 is deliberately absent from the cache, so an offline run cannot read it. With --network it resolves; being unable to fetch a source is never evidence against a claim.",
+          "must_not_fire": [
+            "NOT_IN_SOURCE",
+            "SOURCE_NOT_FOUND",
+            "NO_CITATION"
+          ]
+        },
+        {
+          "contains": "A daily walk reduces the risk of dementia",
+          "status": "NOT CHECKED",
+          "reason": "SOURCE_NOT_FOUND",
+          "exact_confidence": 0.0,
+          "must_not_fire": [
+            "NOT_IN_SOURCE",
+            "FETCH_FAILED"
+          ]
+        },
+        {
+          "contains": "Vitamin D deficiency causes winter depression",
+          "status": "NOT CHECKED",
+          "reason": "NO_ABSTRACT",
+          "exact_confidence": 0.0,
+          "must_not_fire": [
+            "NOT_IN_SOURCE",
+            "SOURCE_NOT_FOUND"
+          ]
+        }
+      ]
+    },
+    "well-sourced.html": {
+      "why": "the control. Four claims, each reported the way the study was written. A tool that reaches its numbers by calling everything unsupported fails right here.",
+      "expect_exit": 0,
+      "summary": {
+        "claims": 4,
+        "supported": 4,
+        "not_supported": 0,
+        "not_checked": 0,
+        "omissions": 0
+      },
+      "article_must_not_contain_status": [
+        "NOT SUPPORTED",
+        "NOT CHECKED"
+      ],
+      "claims": [
+        {
+          "contains": "lowered the rate of serious cardiovascular events from 2.19% to 1.65%",
+          "status": "SUPPORTED",
+          "reason": "SUPPORTED_BY_SOURCE",
+          "why": "an RCT, quoted with its absolute rates, its size and its duration",
+          "must_not_fire": [
+            "RISK_MAGNITUDE_OVERSTATED",
+            "CAUSAL_FROM_OBSERVATIONAL"
+          ],
+          "forbidden_omissions": [
+            "MISSING_ABSOLUTE_RISK",
+            "UNDISCLOSED_SAMPLE_SIZE"
+          ]
+        },
+        {
+          "contains": "coffee drinking was associated with lower mortality",
+          "status": "SUPPORTED",
+          "reason": "SUPPORTED_BY_SOURCE",
+          "why": "associational wording over an associational study",
+          "must_not_fire": [
+            "CAUSAL_FROM_OBSERVATIONAL"
+          ]
+        },
+        {
+          "contains": "Resveratrol improved survival in middle-aged mice",
+          "status": "SUPPORTED",
+          "reason": "SUPPORTED_BY_SOURCE",
+          "why": "the article says mice, so the species check must stay silent",
+          "must_not_fire": [
+            "SPECIES_MISMATCH"
+          ]
+        },
+        {
+          "contains": "beetroot juice taken 150 minutes before testing did not improve",
+          "status": "SUPPORTED",
+          "reason": "SUPPORTED_BY_SOURCE",
+          "why": "a null result reported as null, with the sample size and duration given",
+          "must_not_fire": [
+            "DIRECTION_CONTRADICTED"
+          ],
+          "forbidden_omissions": [
+            "UNDISCLOSED_SAMPLE_SIZE",
+            "UNDISCLOSED_DURATION"
+          ]
+        }
+      ]
+    }
+  }
+}

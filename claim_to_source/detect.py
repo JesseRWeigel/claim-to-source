@@ -209,7 +209,7 @@ def detect_overstated_magnitude(
         code="RISK_MAGNITUDE_OVERSTATED",
         severity=Severity.MISREPRESENTATION,
         detail=(
-            f"the article says {rel.as_percent()} ("{rel.phrase}"); the largest "
+            f"the article says {rel.as_percent()} ('{rel.phrase}'); the largest "
             f"same-direction estimate in the source is {best.label} {best.value:g}, "
             f"which is {abs(best.value - 1) * 100:.4g}%. That is "
             f"{cmp.ratio:.2f}x smaller than the article's figure"
