@@ -1,5 +1,7 @@
 # claim-to-source
 
+**[Open the live page](https://jesserweigel.github.io/claim-to-source/)**
+
 Health journalism cites studies. Often the article's claim is not what the study found.
 
 Point this at an article. It pulls out the health claims, resolves the studies they cite
@@ -419,3 +421,5 @@ VERIFY OK
 ## Licence
 
 MIT. Source metadata comes from [Europe PMC](https://europepmc.org/). Not medical advice.
+
+Part of [722 things to build](https://github.com/JesseRWeigel/722-things-to-build).
