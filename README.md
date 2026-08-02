@@ -236,6 +236,14 @@ Stated plainly, because a checker that hides its limits is worse than no checker
 * **Synonyms are a hand-written table.** Journalism says "heart attack", abstracts say
   "myocardial infarction"; a pair not in `entail.SYNONYM_ROWS` can produce a spurious
   `NOT_IN_SOURCE`.
+* **A multi-group sample size is reported as the largest single group.** The coffee cohort
+  abstract says "229,119 men and 173,141 women"; the tool reports 229,119 rather than
+  summing two numbers it has no grounds to add. So the sample size it prints is a floor,
+  not a total.
+* **Ratio extraction is regex over prose.** The magnitude check only ever accuses when the
+  article's figure exceeds the source's *largest* same-direction estimate, so a missed
+  ratio makes the check silent rather than wrong. A ratio picked up from the wrong subgroup
+  would still weaken it.
 * **It judges the article against the study, not the study.** A faithfully reported bad
   study comes out `SUPPORTED`.
 * **It is not medical advice**, and a `SUPPORTED` verdict is not an endorsement of the
