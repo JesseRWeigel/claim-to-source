@@ -1,0 +1,383 @@
+{
+ "query": "EXT_ID:41819438 AND SRC:MED",
+ "result": {
+  "abstractText": "Sulforaphane (SFN), an isothiocyanate derived from cruciferous vegetables, is characterized by antioxidant, anti-inflammatory, and anticancer properties by activating NRF2 pathway, suppressing NFκB pathway, and promoting apoptotic cell death signals and epigenetic changes, respectively. However, SFN-based action against drug-induced senescent cells has never been addressed. In the present study, three breast cancer cell lines with different receptor status, namely triple negative BT-549 and HCC38, and MDA-MB-361 (ER-positive, HER2-positive) along with normal epithelial MCF-10F cells were subjected to 5 μM SFN treatment at both proliferating and non-proliferating (doxorubicin-induced senescence) state. BT-549 proliferating cells were more prone to SFN stimulation than normal ones that was accompanied by oxidative stress-based apoptosis. In contrast, SFN was active in a similar manner against both drug-induced senescent normal and breast cancer cells that resulted in apoptosis-mediated elimination of non-proliferating cells. SFN also stimulated adaptive responses in doxorubicin-induced senescent cells as judged by the activation of aryl hydrocarbon receptor (AhR)/cytochrome P450 1A1 (CYP1A1) pathway and upregulation of heat shock protein 90 (HSP90). In silico analysis with molecular docking also predicted SFN interactions with selected proteins involved in drug detoxification and cell death that warrants further investigation. We postulate that SFN may have senotherapeutic potential, especially against apoptosis resistant chemotherapy-induced senescent normal and breast cancer cells.",
+  "affiliation": "Department of Biotechnology, University of Rzeszow, Pigonia 1, 35-310, Rzeszow, Poland.",
+  "authMan": "N",
+  "authorIdList": {
+   "authorId": [
+    {
+     "type": "ORCID",
+     "value": "0000-0002-8518-6670"
+    }
+   ]
+  },
+  "authorList": {
+   "author": [
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Department of Biotechnology, University of Rzeszow, Pigonia 1, 35-310, Rzeszow, Poland."
+       }
+      ]
+     },
+     "firstName": "Katarzyna",
+     "fullName": "Solarska-Ściuk K",
+     "initials": "K",
+     "lastName": "Solarska-Ściuk"
+    },
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Doctoral School, University of Rzeszow, Pigonia 1, 35-310, Rzeszow, Poland."
+       }
+      ]
+     },
+     "firstName": "Ravikumar",
+     "fullName": "Kapavarapu R",
+     "initials": "R",
+     "lastName": "Kapavarapu"
+    },
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Department of Biotechnology, University of Rzeszow, Pigonia 1, 35-310, Rzeszow, Poland."
+       }
+      ]
+     },
+     "firstName": "Zuzanna",
+     "fullName": "Poliszak Z",
+     "initials": "Z",
+     "lastName": "Poliszak"
+    },
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Department of Biotechnology, University of Rzeszow, Pigonia 1, 35-310, Rzeszow, Poland."
+       }
+      ]
+     },
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-8518-6670"
+     },
+     "firstName": "Maciej",
+     "fullName": "Wnuk M",
+     "initials": "M",
+     "lastName": "Wnuk"
+    },
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Department of Biotechnology, University of Rzeszow, Pigonia 1, 35-310, Rzeszow, Poland. Electronic address: alewinska@ur.edu.pl."
+       }
+      ]
+     },
+     "firstName": "Anna",
+     "fullName": "Lewińska A",
+     "initials": "A",
+     "lastName": "Lewińska"
+    }
+   ]
+  },
+  "authorString": "Solarska-Ściuk K, Kapavarapu R, Poliszak Z, Wnuk M, Lewińska A.",
+  "chemicalList": {
+   "chemical": [
+    {
+     "name": "Sulfoxides",
+     "registryNumber": "0"
+    },
+    {
+     "name": "Cytochrome P-450 CYP1A1",
+     "registryNumber": "EC 1.14.14.1"
+    },
+    {
+     "name": "Isothiocyanates",
+     "registryNumber": "0"
+    },
+    {
+     "name": "Receptors, Aryl Hydrocarbon",
+     "registryNumber": "0"
+    },
+    {
+     "name": "Doxorubicin",
+     "registryNumber": "80168379AG"
+    },
+    {
+     "name": "sulforaphane",
+     "registryNumber": "GA49J4310U"
+    }
+   ]
+  },
+  "citedByCount": 0,
+  "dateOfCompletion": "2026-07-11",
+  "dateOfCreation": "2026-03-12",
+  "dateOfRevision": "2026-07-11",
+  "doi": "10.1016/j.cbi.2026.112033",
+  "electronicPublicationDate": "2026-03-10",
+  "epmcAuthMan": "N",
+  "firstIndexDate": "2026-03-13",
+  "firstPublicationDate": "2026-03-10",
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Subscription required",
+     "availabilityCode": "S",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.1016/j.cbi.2026.112033"
+    }
+   ]
+  },
+  "grantsList": {
+   "grant": [
+    {
+     "agency": "National Science Centre Poland",
+     "grantId": "2021 /43/B/NZ7/02129",
+     "orderIn": 0
+    }
+   ]
+  },
+  "hasBook": "N",
+  "hasData": "N",
+  "hasDbCrossReferences": "N",
+  "hasEvaluations": "N",
+  "hasLabsLinks": "N",
+  "hasPDF": "N",
+  "hasReferences": "Y",
+  "hasSuppl": "N",
+  "hasTMAccessionNumbers": "N",
+  "hasTextMinedTerms": "Y",
+  "id": "41819438",
+  "inEPMC": "N",
+  "inPMC": "N",
+  "isOpenAccess": "N",
+  "journalInfo": {
+   "dateOfPublication": "2026 Jun",
+   "journal": {
+    "essn": "1872-7786",
+    "isoabbreviation": "Chem Biol Interact",
+    "issn": "0009-2797",
+    "medlineAbbreviation": "Chem Biol Interact",
+    "nlmid": "0227276",
+    "title": "Chemico-biological interactions"
+   },
+   "journalIssueId": 4185665,
+   "monthOfPublication": 6,
+   "printPublicationDate": "2026-06-01",
+   "volume": "432",
+   "yearOfPublication": 2026
+  },
+  "keywordList": {
+   "keyword": [
+    "Apoptosis",
+    "Oxidative stress",
+    "Breast cancer",
+    "Molecular docking",
+    "sulforaphane",
+    "Drug-induced Senescence"
+   ]
+  },
+  "language": "eng",
+  "meshHeadingList": {
+   "meshHeading": [
+    {
+     "descriptorName": "Cell Line, Tumor",
+     "majorTopic_YN": "N"
+    },
+    {
+     "descriptorName": "Epithelial Cells",
+     "majorTopic_YN": "N",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "abbreviation": "DE",
+        "majorTopic_YN": "N",
+        "qualifierName": "drug effects"
+       },
+       {
+        "abbreviation": "ME",
+        "majorTopic_YN": "N",
+        "qualifierName": "metabolism"
+       }
+      ]
+     }
+    },
+    {
+     "descriptorName": "Humans",
+     "majorTopic_YN": "N"
+    },
+    {
+     "descriptorName": "Breast Neoplasms",
+     "majorTopic_YN": "N",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "abbreviation": "DT",
+        "majorTopic_YN": "N",
+        "qualifierName": "drug therapy"
+       },
+       {
+        "abbreviation": "ME",
+        "majorTopic_YN": "N",
+        "qualifierName": "metabolism"
+       },
+       {
+        "abbreviation": "PA",
+        "majorTopic_YN": "N",
+        "qualifierName": "pathology"
+       }
+      ]
+     }
+    },
+    {
+     "descriptorName": "Isothiocyanates",
+     "majorTopic_YN": "Y",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "abbreviation": "PD",
+        "majorTopic_YN": "N",
+        "qualifierName": "pharmacology"
+       },
+       {
+        "abbreviation": "CH",
+        "majorTopic_YN": "N",
+        "qualifierName": "chemistry"
+       }
+      ]
+     }
+    },
+    {
+     "descriptorName": "Sulfoxides",
+     "majorTopic_YN": "N"
+    },
+    {
+     "descriptorName": "Doxorubicin",
+     "majorTopic_YN": "Y",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "abbreviation": "PD",
+        "majorTopic_YN": "N",
+        "qualifierName": "pharmacology"
+       }
+      ]
+     }
+    },
+    {
+     "descriptorName": "Cytochrome P-450 CYP1A1",
+     "majorTopic_YN": "Y",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "abbreviation": "ME",
+        "majorTopic_YN": "N",
+        "qualifierName": "metabolism"
+       }
+      ]
+     }
+    },
+    {
+     "descriptorName": "Receptors, Aryl Hydrocarbon",
+     "majorTopic_YN": "Y",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "abbreviation": "ME",
+        "majorTopic_YN": "N",
+        "qualifierName": "metabolism"
+       }
+      ]
+     }
+    },
+    {
+     "descriptorName": "Apoptosis",
+     "majorTopic_YN": "N",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "abbreviation": "DE",
+        "majorTopic_YN": "N",
+        "qualifierName": "drug effects"
+       }
+      ]
+     }
+    },
+    {
+     "descriptorName": "Cell Proliferation",
+     "majorTopic_YN": "N",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "abbreviation": "DE",
+        "majorTopic_YN": "N",
+        "qualifierName": "drug effects"
+       }
+      ]
+     }
+    },
+    {
+     "descriptorName": "Oxidative Stress",
+     "majorTopic_YN": "N",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "abbreviation": "DE",
+        "majorTopic_YN": "N",
+        "qualifierName": "drug effects"
+       }
+      ]
+     }
+    },
+    {
+     "descriptorName": "Female",
+     "majorTopic_YN": "N"
+    },
+    {
+     "descriptorName": "Molecular Docking Simulation",
+     "majorTopic_YN": "N"
+    },
+    {
+     "descriptorName": "Cellular Senescence",
+     "majorTopic_YN": "Y",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "abbreviation": "DE",
+        "majorTopic_YN": "N",
+        "qualifierName": "drug effects"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "nihAuthMan": "N",
+  "pageInfo": "112033",
+  "pmid": "41819438",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+   "pubType": [
+    "Journal Article"
+   ]
+  },
+  "pubYear": "2026",
+  "publicationStatus": "ppublish",
+  "source": "MED",
+  "subsetList": {
+   "subset": [
+    {
+     "code": "IM",
+     "name": "Index Medicus"
+    }
+   ]
+  },
+  "title": "Sulforaphane promotes the removal of doxorubicin-induced senescent epithelial and breast cancer cells and activates AhR/CYP1A1-based adaptive response in vitro."
+ }
+}

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claim-to-source"
+version = "0.1.0"
+description = "Check whether a health article's claims match the studies it cites"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+claim-to-source = "claim_to_source.cli:main"
+
+[tool.setuptools]
+packages = ["claim_to_source"]

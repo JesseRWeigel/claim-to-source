@@ -1,0 +1,343 @@
+{
+ "query": "EXT_ID:22591295 AND SRC:MED",
+ "result": {
+  "abstractText": "<h4>Background</h4>Coffee is one of the most widely consumed beverages, but the association between coffee consumption and the risk of death remains unclear.<h4>Methods</h4>We examined the association of coffee drinking with subsequent total and cause-specific mortality among 229,119 men and 173,141 women in the National Institutes of Health-AARP Diet and Health Study who were 50 to 71 years of age at baseline. Participants with cancer, heart disease, and stroke were excluded. Coffee consumption was assessed once at baseline.<h4>Results</h4>During 5,148,760 person-years of follow-up between 1995 and 2008, a total of 33,731 men and 18,784 women died. In age-adjusted models, the risk of death was increased among coffee drinkers. However, coffee drinkers were also more likely to smoke, and, after adjustment for tobacco-smoking status and other potential confounders, there was a significant inverse association between coffee consumption and mortality. Adjusted hazard ratios for death among men who drank coffee as compared with those who did not were as follows: 0.99 (95% confidence interval [CI], 0.95 to 1.04) for drinking less than 1 cup per day, 0.94 (95% CI, 0.90 to 0.99) for 1 cup, 0.90 (95% CI, 0.86 to 0.93) for 2 or 3 cups, 0.88 (95% CI, 0.84 to 0.93) for 4 or 5 cups, and 0.90 (95% CI, 0.85 to 0.96) for 6 or more cups of coffee per day (P<0.001 for trend); the respective hazard ratios among women were 1.01 (95% CI, 0.96 to 1.07), 0.95 (95% CI, 0.90 to 1.01), 0.87 (95% CI, 0.83 to 0.92), 0.84 (95% CI, 0.79 to 0.90), and 0.85 (95% CI, 0.78 to 0.93) (P<0.001 for trend). Inverse associations were observed for deaths due to heart disease, respiratory disease, stroke, injuries and accidents, diabetes, and infections, but not for deaths due to cancer. Results were similar in subgroups, including persons who had never smoked and persons who reported very good to excellent health at baseline.<h4>Conclusions</h4>In this large prospective study, coffee consumption was inversely associated with total and cause-specific mortality. Whether this was a causal or associational finding cannot be determined from our data. (Funded by the Intramural Research Program of the National Institutes of Health, National Cancer Institute, Division of Cancer Epidemiology and Genetics.).",
+  "affiliation": "Division of Cancer Epidemiology and Genetics, National Cancer Institute, National Institutes of Health, Department of Health and Human Services, Rockville, MD 20852, USA. freedmanne@mail.nih.gov",
+  "authMan": "Y",
+  "authorIdList": {
+   "authorId": [
+    {
+     "type": "ORCID",
+     "value": "0000-0002-3008-7843"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-6281-489X"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0003-0074-1098"
+    }
+   ]
+  },
+  "authorList": {
+   "author": [
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Division of Cancer Epidemiology and Genetics, National Cancer Institute, National Institutes of Health, Department of Health and Human Services, Rockville, MD 20852, USA. freedmanne@mail.nih.gov"
+       }
+      ]
+     },
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0003-0074-1098"
+     },
+     "firstName": "Neal D",
+     "fullName": "Freedman ND",
+     "initials": "ND",
+     "lastName": "Freedman"
+    },
+    {
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-6281-489X"
+     },
+     "firstName": "Yikyung",
+     "fullName": "Park Y",
+     "initials": "Y",
+     "lastName": "Park"
+    },
+    {
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-3008-7843"
+     },
+     "firstName": "Christian C",
+     "fullName": "Abnet CC",
+     "initials": "CC",
+     "lastName": "Abnet"
+    },
+    {
+     "firstName": "Albert R",
+     "fullName": "Hollenbeck AR",
+     "initials": "AR",
+     "lastName": "Hollenbeck"
+    },
+    {
+     "firstName": "Rashmi",
+     "fullName": "Sinha R",
+     "initials": "R",
+     "lastName": "Sinha"
+    }
+   ]
+  },
+  "authorString": "Freedman ND, Park Y, Abnet CC, Hollenbeck AR, Sinha R.",
+  "chemicalList": {
+   "chemical": [
+    {
+     "name": "Coffee",
+     "registryNumber": "0"
+    }
+   ]
+  },
+  "citedByCount": 372,
+  "commentCorrectionList": {
+   "commentCorrection": [
+    {
+     "orderIn": 1,
+     "reference": "N Engl J Med. 2012 Jul 19;367(3):285",
+     "source": "MED",
+     "type": "Erratum in"
+    },
+    {
+     "id": "22873544",
+     "orderIn": 2,
+     "reference": "N Engl J Med. 2012 Aug 9;367(6):575; author reply 576-7. doi: 10.1056/NEJMc1207172.",
+     "source": "MED",
+     "type": "Comment in"
+    },
+    {
+     "id": "22873545",
+     "orderIn": 3,
+     "reference": "N Engl J Med. 2012 Aug 9;367(6):575-6; author reply 576-7. doi: 10.1056/NEJMc1207172.",
+     "source": "MED",
+     "type": "Comment in"
+    },
+    {
+     "id": "22873546",
+     "orderIn": 4,
+     "reference": "N Engl J Med. 2012 Aug 9;367(6):576; author reply 576-7. doi: 10.1056/NEJMc1207172.",
+     "source": "MED",
+     "type": "Comment in"
+    },
+    {
+     "id": "22923704",
+     "orderIn": 5,
+     "reference": "Evid Based Med. 2013 Jun;18(3):116-7. doi: 10.1136/eb-2012-100878.",
+     "source": "MED",
+     "type": "Comment in"
+    },
+    {
+     "id": "23052284",
+     "orderIn": 6,
+     "reference": "Z Gerontol Geriatr. 2012 Oct;45(7):673-4. doi: 10.1007/s00391-012-0378-3.",
+     "source": "MED",
+     "type": "Comment in"
+    }
+   ]
+  },
+  "dataLinksTagsList": {
+   "dataLinkstag": [
+    "supporting_data",
+    "recommended_reviews",
+    "wikipedia"
+   ]
+  },
+  "dateOfCompletion": "2012-05-24",
+  "dateOfCreation": "2012-05-18",
+  "dateOfRevision": "2025-05-29",
+  "doi": "10.1056/nejmoa1112010",
+  "epmcAuthMan": "N",
+  "firstIndexDate": "2012-05-19",
+  "firstPublicationDate": "2012-05-01",
+  "fullTextIdList": {
+   "fullTextId": [
+    "PMC3439152"
+   ]
+  },
+  "fullTextReceivedDate": "2025-02-05",
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Subscription required",
+     "availabilityCode": "S",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.1056/NEJMoa1112010"
+    },
+    {
+     "availability": "Free",
+     "availabilityCode": "F",
+     "documentStyle": "html",
+     "site": "Europe_PMC",
+     "url": "https://europepmc.org/articles/PMC3439152"
+    },
+    {
+     "availability": "Free",
+     "availabilityCode": "F",
+     "documentStyle": "pdf",
+     "site": "Europe_PMC",
+     "url": "https://europepmc.org/articles/PMC3439152?pdf=render"
+    },
+    {
+     "availability": "Free",
+     "availabilityCode": "F",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.1056/nejmoa1112010"
+    }
+   ]
+  },
+  "grantsList": {
+   "grant": [
+    {
+     "acronym": "ImNIH",
+     "agency": "Intramural NIH HHS",
+     "grantId": "Z01 CP010196",
+     "orderIn": 0
+    }
+   ]
+  },
+  "hasBook": "N",
+  "hasData": "Y",
+  "hasDbCrossReferences": "N",
+  "hasEvaluations": "N",
+  "hasLabsLinks": "Y",
+  "hasPDF": "Y",
+  "hasReferences": "Y",
+  "hasSuppl": "Y",
+  "hasTMAccessionNumbers": "Y",
+  "hasTextMinedTerms": "Y",
+  "id": "22591295",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "isOpenAccess": "N",
+  "journalInfo": {
+   "dateOfPublication": "2012 May",
+   "issue": "20",
+   "journal": {
+    "essn": "1533-4406",
+    "isoabbreviation": "N Engl J Med",
+    "issn": "0028-4793",
+    "medlineAbbreviation": "N Engl J Med",
+    "nlmid": "0255562",
+    "title": "The New England journal of medicine"
+   },
+   "journalIssueId": 1933238,
+   "monthOfPublication": 5,
+   "printPublicationDate": "2012-05-01",
+   "volume": "366",
+   "yearOfPublication": 2012
+  },
+  "language": "eng",
+  "manuscriptId": "NIHMS398070",
+  "meshHeadingList": {
+   "meshHeading": [
+    {
+     "descriptorName": "Humans",
+     "majorTopic_YN": "N"
+    },
+    {
+     "descriptorName": "Mortality",
+     "majorTopic_YN": "Y"
+    },
+    {
+     "descriptorName": "Cause of Death",
+     "majorTopic_YN": "N"
+    },
+    {
+     "descriptorName": "Risk",
+     "majorTopic_YN": "N"
+    },
+    {
+     "descriptorName": "Cohort Studies",
+     "majorTopic_YN": "N"
+    },
+    {
+     "descriptorName": "Follow-Up Studies",
+     "majorTopic_YN": "N"
+    },
+    {
+     "descriptorName": "Smoking",
+     "majorTopic_YN": "N",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "abbreviation": "AE",
+        "majorTopic_YN": "N",
+        "qualifierName": "adverse effects"
+       }
+      ]
+     }
+    },
+    {
+     "descriptorName": "Coffee",
+     "majorTopic_YN": "Y",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "abbreviation": "AE",
+        "majorTopic_YN": "N",
+        "qualifierName": "adverse effects"
+       }
+      ]
+     }
+    },
+    {
+     "descriptorName": "Aged",
+     "majorTopic_YN": "N"
+    },
+    {
+     "descriptorName": "Middle Aged",
+     "majorTopic_YN": "N"
+    },
+    {
+     "descriptorName": "United States",
+     "majorTopic_YN": "N",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "abbreviation": "EP",
+        "majorTopic_YN": "N",
+        "qualifierName": "epidemiology"
+       }
+      ]
+     }
+    },
+    {
+     "descriptorName": "Female",
+     "majorTopic_YN": "N"
+    },
+    {
+     "descriptorName": "Male",
+     "majorTopic_YN": "N"
+    },
+    {
+     "descriptorName": "Confounding Factors, Epidemiologic",
+     "majorTopic_YN": "N"
+    }
+   ]
+  },
+  "nihAuthMan": "Y",
+  "pageInfo": "1891-1904",
+  "pmcid": "PMC3439152",
+  "pmid": "22591295",
+  "pubModel": "Print",
+  "pubTypeList": {
+   "pubType": [
+    "Research Support, N.I.H., Intramural",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  "pubYear": "2012",
+  "publicationStatus": "ppublish",
+  "source": "MED",
+  "subsetList": {
+   "subset": [
+    {
+     "code": "IM",
+     "name": "Index Medicus"
+    }
+   ]
+  },
+  "title": "Association of coffee drinking with total and cause-specific mortality.",
+  "tmAccessionTypeList": {
+   "accessionType": [
+    "nct"
+   ]
+  }
+ }
+}

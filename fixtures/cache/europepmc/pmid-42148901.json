@@ -1,0 +1,458 @@
+{
+ "query": "EXT_ID:42148901 AND SRC:MED",
+ "result": {
+  "abstractText": "<h4>Introduction</h4>The aim of this study was to evaluate the acute effect of beetroot juice ingestion on sprint performance and neuromuscular properties of male trained sprinters.<h4>Methods</h4>Twelve male sprinters (24.3 ± 4.8 years) participated in a randomized, double-blind, and placebo-controlled study with two experimental trials after the ingestion of 70 mL beetroot juice (containing 6.4 mmol NO<sub>3</sub>-) or 70 mL placebo drink (containing 0.04 mmol NO<sub>3</sub>-). Participants performed a countermovement jump, a squat jump, and 60 and 100 m sprint tests at 150 minutes after ingestion. Before and after these performance tests, contractile properties of the rectus femoris, biceps femoris, gastrocnemius lateralis, and gastrocnemius medialis muscles were measured with tensiomyography.<h4>Results</h4>Salivary concentrations of NO<sub>3</sub>- and nitrite NO<sub>2</sub>- were also measured and in comparison to the placebo drink, the intake of beetroot juice increased salivary concentrations of NO<sub>3</sub>- (from 230 ± 435 vs 6164 ± 3370 μM; <i>p</i> = < 0.001, ES = 1.53) and NO<sub>2</sub>- (130 ± 131 vs 4509 ± 4895 μM; <i>p</i> = 0.018; ES = 1.63). Beetroot juice ingestion did not affect countermovement jump height (44.12 ± 6.14 vs 43.6 ± 6.29 cm; <i>p</i> = 0.400; ES = -0.25), squat jump height (42.02 ± 4.92 vs 41.91 cm; <i>p</i> = 0.911; ES = 0.04), 60 m sprint time (7.55 ± 0.32 vs 7.58 ± 0.32 seconds; <i>p</i> = 0.407; ES = -0.24), or 100 m sprint time (12.57 ± 0.65 vs 12.51 ± 0.62 seconds; <i>p</i> = 0.343; ES = 0.29). The tensiomyography analysis did not report any difference in the contractile properties of the muscles analyzed (<i>p</i> = 0.065-0.914), except for the biceps femoris in the relaxation time variable (<i>p</i> = 0.047).<h4>Conclusion</h4>Acute ingestion of 70 mL beetroot juice containing 6.4 mmol of NO<sub>3</sub>- did not enhance sprint performance or the neuromuscular function of male trained sprinters.Trial registration: The study was retrospectively registered in ClinicalTrials.gov with the following ID: 5-56NCT06675682 by 1 November 2024.",
+  "affiliation": "GICAF Research Group, Education, Research Methods and Evaluation Department, Faculty of Human and Social Sciences, Universidad Pontificia Comillas, Madrid, Spain.",
+  "authMan": "N",
+  "authorIdList": {
+   "authorId": [
+    {
+     "type": "ORCID",
+     "value": "0000-0001-7679-4116"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0001-9130-9182"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-3169-2041"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-3888-4150"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-4737-5534"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-5398-8951"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0002-5785-984X"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0003-0553-6210"
+    },
+    {
+     "type": "ORCID",
+     "value": "0000-0003-0721-0150"
+    }
+   ]
+  },
+  "authorList": {
+   "author": [
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "GICAF Research Group, Education, Research Methods and Evaluation Department, Faculty of Human and Social Sciences, Universidad Pontificia Comillas, Madrid, Spain."
+       }
+      ]
+     },
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0003-0721-0150"
+     },
+     "firstName": "Álvaro",
+     "fullName": "López-Samanes Á",
+     "initials": "Á",
+     "lastName": "López-Samanes"
+    },
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "GICAF Research Group, Education, Research Methods and Evaluation Department, Faculty of Human and Social Sciences, Universidad Pontificia Comillas, Madrid, Spain."
+       }
+      ]
+     },
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-4737-5534"
+     },
+     "firstName": "Diego",
+     "fullName": "Moreno-Pérez D",
+     "initials": "D",
+     "lastName": "Moreno-Pérez"
+    },
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute of Health and Sport Sciences, Faculty of Health Science, Universidad Francisco de Vitoria, Madrid, Spain."
+       }
+      ]
+     },
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0001-9130-9182"
+     },
+     "firstName": "Millán",
+     "fullName": "Aguilar-Navarro M",
+     "initials": "M",
+     "lastName": "Aguilar-Navarro"
+    },
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute of Health and Sport Sciences, Faculty of Health Science, Universidad Francisco de Vitoria, Madrid, Spain."
+       }
+      ]
+     },
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0001-7679-4116"
+     },
+     "firstName": "Alejandro",
+     "fullName": "Muñoz A",
+     "initials": "A",
+     "lastName": "Muñoz"
+    },
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute of Health and Sport Sciences, Faculty of Health Science, Universidad Francisco de Vitoria, Madrid, Spain."
+       }
+      ]
+     },
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0003-0553-6210"
+     },
+     "firstName": "Miguel",
+     "fullName": "López-Moreno M",
+     "initials": "M",
+     "lastName": "López-Moreno"
+    },
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Grupo de Investigación en Biotecnología Alimentaria, Universidad Francisco de Vitoria, Madrid, Spain."
+       }
+      ]
+     },
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-3888-4150"
+     },
+     "firstName": "Marta",
+     "fullName": "Garcés-Rimón M",
+     "initials": "M",
+     "lastName": "Garcés-Rimón"
+    },
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Departamento de Enfermería y Fisioterapia, Facultad de Ciencias de la Salud, Universidad de León, León, Spain."
+       }
+      ]
+     },
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-5398-8951"
+     },
+     "firstName": "Ignacio",
+     "fullName": "Díez-Vega I",
+     "initials": "I",
+     "lastName": "Díez-Vega"
+    },
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Cambridge Centre for Sport and Exercise Sciences, Faculty of Science and Engineering, Anglia Ruskin University, Cambridge, UK."
+       }
+      ]
+     },
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-3169-2041"
+     },
+     "firstName": "Justin",
+     "fullName": "Roberts J",
+     "initials": "J",
+     "lastName": "Roberts"
+    },
+    {
+     "authorAffiliationDetailsList": {
+      "authorAffiliation": [
+       {
+        "affiliation": "Institute of Health and Sport Sciences, Faculty of Health Science, Universidad Francisco de Vitoria, Madrid, Spain."
+       },
+       {
+        "affiliation": "Sport Sciences Research Centre, Rey Juan Carlos University, Fuenlabrada, Spain."
+       }
+      ]
+     },
+     "authorId": {
+      "type": "ORCID",
+      "value": "0000-0002-5785-984X"
+     },
+     "firstName": "Juan",
+     "fullName": "Del Coso J",
+     "initials": "J",
+     "lastName": "Del Coso"
+    }
+   ]
+  },
+  "authorString": "López-Samanes Á, Moreno-Pérez D, Aguilar-Navarro M, Muñoz A, López-Moreno M, Garcés-Rimón M, Díez-Vega I, Roberts J, Del Coso J.",
+  "chemicalList": {
+   "chemical": [
+    {
+     "name": "Nitrates",
+     "registryNumber": "0"
+    },
+    {
+     "name": "Nitrites",
+     "registryNumber": "0"
+    }
+   ]
+  },
+  "citedByCount": 0,
+  "dataLinksTagsList": {
+   "dataLinkstag": [
+    "altmetrics",
+    "supporting_data"
+   ]
+  },
+  "dateOfCompletion": "2026-07-17",
+  "dateOfCreation": "2026-05-18",
+  "dateOfRevision": "2026-07-17",
+  "doi": "10.1080/15502783.2026.2674220",
+  "electronicPublicationDate": "2026-05-18",
+  "epmcAuthMan": "N",
+  "firstIndexDate": "2026-05-19",
+  "firstPublicationDate": "2026-05-18",
+  "fullTextIdList": {
+   "fullTextId": [
+    "PMC13185055"
+   ]
+  },
+  "fullTextReceivedDate": "2026-05-20",
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Subscription required",
+     "availabilityCode": "S",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.1080/15502783.2026.2674220"
+    },
+    {
+     "availability": "Open access",
+     "availabilityCode": "OA",
+     "documentStyle": "html",
+     "site": "Europe_PMC",
+     "url": "https://europepmc.org/articles/PMC13185055"
+    },
+    {
+     "availability": "Open access",
+     "availabilityCode": "OA",
+     "documentStyle": "pdf",
+     "site": "Europe_PMC",
+     "url": "https://europepmc.org/articles/PMC13185055?pdf=render"
+    }
+   ]
+  },
+  "hasBook": "N",
+  "hasData": "Y",
+  "hasDbCrossReferences": "N",
+  "hasEvaluations": "N",
+  "hasLabsLinks": "Y",
+  "hasPDF": "Y",
+  "hasReferences": "N",
+  "hasSuppl": "N",
+  "hasTMAccessionNumbers": "Y",
+  "hasTextMinedTerms": "Y",
+  "id": "42148901",
+  "inEPMC": "Y",
+  "inPMC": "Y",
+  "isOpenAccess": "Y",
+  "journalInfo": {
+   "dateOfPublication": "2026 Dec",
+   "issue": "1",
+   "journal": {
+    "essn": "1550-2783",
+    "isoabbreviation": "J Int Soc Sports Nutr",
+    "issn": "1550-2783",
+    "medlineAbbreviation": "J Int Soc Sports Nutr",
+    "nlmid": "101234168",
+    "title": "Journal of the International Society of Sports Nutrition"
+   },
+   "journalIssueId": 4076785,
+   "monthOfPublication": 12,
+   "printPublicationDate": "2026-12-01",
+   "volume": "23",
+   "yearOfPublication": 2026
+  },
+  "keywordList": {
+   "keyword": [
+    "Nitric oxide",
+    "Dietary Supplements",
+    "Sports Performance",
+    "Sprint Athletes",
+    "Track And Field",
+    "Dietary Nitrate"
+   ]
+  },
+  "language": "eng",
+  "license": "cc by",
+  "meshHeadingList": {
+   "meshHeading": [
+    {
+     "descriptorName": "Muscle, Skeletal",
+     "majorTopic_YN": "Y",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "abbreviation": "DE",
+        "majorTopic_YN": "N",
+        "qualifierName": "drug effects"
+       },
+       {
+        "abbreviation": "PH",
+        "majorTopic_YN": "N",
+        "qualifierName": "physiology"
+       }
+      ]
+     }
+    },
+    {
+     "descriptorName": "Saliva",
+     "majorTopic_YN": "N",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "abbreviation": "CH",
+        "majorTopic_YN": "N",
+        "qualifierName": "chemistry"
+       }
+      ]
+     }
+    },
+    {
+     "descriptorName": "Humans",
+     "majorTopic_YN": "N"
+    },
+    {
+     "descriptorName": "Beta vulgaris",
+     "majorTopic_YN": "Y"
+    },
+    {
+     "descriptorName": "Nitrates",
+     "majorTopic_YN": "N",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "abbreviation": "AN",
+        "majorTopic_YN": "N",
+        "qualifierName": "analysis"
+       }
+      ]
+     }
+    },
+    {
+     "descriptorName": "Nitrites",
+     "majorTopic_YN": "N",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "abbreviation": "AN",
+        "majorTopic_YN": "N",
+        "qualifierName": "analysis"
+       }
+      ]
+     }
+    },
+    {
+     "descriptorName": "Double-Blind Method",
+     "majorTopic_YN": "N"
+    },
+    {
+     "descriptorName": "Running",
+     "majorTopic_YN": "Y",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "abbreviation": "PH",
+        "majorTopic_YN": "N",
+        "qualifierName": "physiology"
+       }
+      ]
+     }
+    },
+    {
+     "descriptorName": "Muscle Contraction",
+     "majorTopic_YN": "N"
+    },
+    {
+     "descriptorName": "Adult",
+     "majorTopic_YN": "N"
+    },
+    {
+     "descriptorName": "Male",
+     "majorTopic_YN": "N"
+    },
+    {
+     "descriptorName": "Athletic Performance",
+     "majorTopic_YN": "Y",
+     "meshQualifierList": {
+      "meshQualifier": [
+       {
+        "abbreviation": "PH",
+        "majorTopic_YN": "N",
+        "qualifierName": "physiology"
+       }
+      ]
+     }
+    },
+    {
+     "descriptorName": "Young Adult",
+     "majorTopic_YN": "N"
+    },
+    {
+     "descriptorName": "Fruit and Vegetable Juices",
+     "majorTopic_YN": "Y"
+    }
+   ]
+  },
+  "nihAuthMan": "N",
+  "pageInfo": "2674220",
+  "pmcid": "PMC13185055",
+  "pmid": "42148901",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+   "pubType": [
+    "research-article",
+    "Randomized Controlled Trial",
+    "Journal Article"
+   ]
+  },
+  "pubYear": "2026",
+  "publicationStatus": "ppublish",
+  "source": "MED",
+  "subsetList": {
+   "subset": [
+    {
+     "code": "IM",
+     "name": "Index Medicus"
+    }
+   ]
+  },
+  "title": "Acute beetroot juice ingestion fails to improve sprint performance and neuromuscular function in trained male sprinters: a randomized, double-blind, placebo-controlled study.",
+  "tmAccessionTypeList": {
+   "accessionType": [
+    "nct"
+   ]
+  }
+ }
+}

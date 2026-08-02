@@ -1,0 +1,88 @@
+{
+ "query": "EXT_ID:31124288 AND SRC:MED",
+ "result": {
+  "authMan": "N",
+  "citedByCount": 1,
+  "commentCorrectionList": {
+   "commentCorrection": [
+    {
+     "id": "21733117",
+     "orderIn": 1,
+     "reference": "J Midwifery Womens Health. 2011 Jul-Aug;56(4):421-422. doi: 10.1111/j.1542-2011.2011.00077.x",
+     "source": "MED",
+     "type": "Erratum for"
+    }
+   ]
+  },
+  "dateOfCreation": "2019-05-25",
+  "dateOfRevision": "2019-11-20",
+  "doi": "10.1111/jmwh.12971",
+  "electronicPublicationDate": "2019-03-14",
+  "epmcAuthMan": "N",
+  "firstIndexDate": "2019-05-25",
+  "firstPublicationDate": "2019-03-14",
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Free",
+     "availabilityCode": "F",
+     "documentStyle": "pdf",
+     "site": "Unpaywall",
+     "url": "https://www.onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jmwh.12971"
+    },
+    {
+     "availability": "Subscription required",
+     "availabilityCode": "S",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.1111/jmwh.12971"
+    }
+   ]
+  },
+  "hasBook": "N",
+  "hasData": "N",
+  "hasDbCrossReferences": "N",
+  "hasEvaluations": "N",
+  "hasLabsLinks": "N",
+  "hasPDF": "N",
+  "hasReferences": "N",
+  "hasSuppl": "N",
+  "hasTMAccessionNumbers": "N",
+  "hasTextMinedTerms": "Y",
+  "id": "31124288",
+  "inEPMC": "N",
+  "inPMC": "N",
+  "isOpenAccess": "N",
+  "journalInfo": {
+   "dateOfPublication": "2019 May",
+   "issue": "3",
+   "journal": {
+    "essn": "1542-2011",
+    "isoabbreviation": "J Midwifery Womens Health",
+    "issn": "1526-9523",
+    "medlineAbbreviation": "J Midwifery Womens Health",
+    "nlmid": "100909407",
+    "title": "Journal of midwifery & women's health"
+   },
+   "journalIssueId": 2819920,
+   "monthOfPublication": 5,
+   "printPublicationDate": "2019-05-01",
+   "volume": "64",
+   "yearOfPublication": 2019
+  },
+  "language": "eng",
+  "nihAuthMan": "N",
+  "pageInfo": "361-362",
+  "pmid": "31124288",
+  "pubModel": "Print-Electronic",
+  "pubTypeList": {
+   "pubType": [
+    "Published Erratum"
+   ]
+  },
+  "pubYear": "2019",
+  "publicationStatus": "ppublish",
+  "source": "MED",
+  "title": "Vitamin D."
+ }
+}
